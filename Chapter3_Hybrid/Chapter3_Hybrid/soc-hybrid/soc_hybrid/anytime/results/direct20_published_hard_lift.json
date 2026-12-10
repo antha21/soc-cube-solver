@@ -1,0 +1,55 @@
+{
+  "case": "published_hard_lift",
+  "state": "0203000106070405010101010202020200010203040506070b0a090801010101010101010101010103",
+  "pdb_sha256": {
+    "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+    "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+  },
+  "native_sha256": "fee18931961f35053d4943e896d78ee2b06185e8bd8d62631332c98883896fca",
+  "root_probes": [
+    [
+      8,
+      7,
+      8,
+      7
+    ],
+    [
+      8,
+      7,
+      8,
+      7
+    ],
+    [
+      8,
+      7,
+      8,
+      7
+    ],
+    [
+      8,
+      7,
+      8,
+      7
+    ]
+  ],
+  "external_projection_lower": 20,
+  "reference": "https://cube20.org/",
+  "contour": {
+    "bound": 20,
+    "outcome": "interrupted",
+    "seconds": 59.94809684900065,
+    "nodes": 83011848,
+    "pdb_cut": 76771714,
+    "tt_cut": 4045,
+    "canonical_cut": 29237613,
+    "expanded": 6236089,
+    "leaf": 0,
+    "trace": 13499277425121991976,
+    "solution": null
+  },
+  "upper_at_start": null,
+  "search_seconds": 60.00118641000063,
+  "peak_rss_bytes": 227217408,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0
+}

@@ -1,0 +1,13 @@
+{"event": "prepass", "process_elapsed": 4.801328600005945, "lower": 0, "upper": null}
+{"event": "verified_incumbent", "process_elapsed": 7.656033700011903, "source": "beam1024", "solution": ["D2", "B2", "F2", "L", "R", "F'", "D", "U'", "R2", "F2", "R", "B'", "F", "D'", "R2", "U", "B2", "D'", "U2", "R2", "F2", "R2", "U'", "R2", "F2"]}
+{"event": "verified_incumbent", "process_elapsed": 8.81167190000997, "source": "two_phase", "solution": ["R", "L'", "F", "U2", "R2", "F'", "D", "U", "R", "B", "F'", "R2", "U2", "B2", "L2", "U'", "B2", "D", "L2", "U", "B2"]}
+{"event": "contour", "process_elapsed": 13.826992600021185, "orientation": "forward", "bound": 7, "outcome": "exhausted", "credited": true, "lower": 8}
+{"event": "contour", "process_elapsed": 13.83359280001605, "orientation": "forward", "bound": 8, "outcome": "exhausted", "credited": true, "lower": 9}
+{"event": "contour", "process_elapsed": 13.838566200021887, "orientation": "forward", "bound": 9, "outcome": "exhausted", "credited": true, "lower": 10}
+{"event": "contour", "process_elapsed": 13.843092800001614, "orientation": "forward", "bound": 10, "outcome": "exhausted", "credited": true, "lower": 11}
+{"event": "contour", "process_elapsed": 13.848733699996956, "orientation": "forward", "bound": 11, "outcome": "exhausted", "credited": true, "lower": 12}
+{"event": "contour", "process_elapsed": 13.86167850001948, "orientation": "forward", "bound": 12, "outcome": "exhausted", "credited": true, "lower": 13}
+{"event": "contour", "process_elapsed": 13.966945499996655, "orientation": "forward", "bound": 13, "outcome": "exhausted", "credited": true, "lower": 14}
+{"event": "contour", "process_elapsed": 15.293707200005883, "orientation": "forward", "bound": 14, "outcome": "exhausted", "credited": true, "lower": 15}
+{"event": "contour", "process_elapsed": 32.82096929999534, "orientation": "forward", "bound": 15, "outcome": "exhausted", "credited": true, "lower": 16}
+{"event": "contour", "process_elapsed": 58.50142360001337, "orientation": "forward", "bound": 16, "outcome": "interrupted", "credited": false, "lower": 16}

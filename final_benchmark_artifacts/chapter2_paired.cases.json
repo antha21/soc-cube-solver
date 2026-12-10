@@ -1,0 +1,247 @@
+[
+  {
+    "k": 4,
+    "sample": 0,
+    "scramble": "F' B' F2 L'",
+    "case_id": "chapter1_000",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 4,
+    "sample": 1,
+    "scramble": "D2 L2 F D2",
+    "case_id": "chapter1_001",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 4,
+    "sample": 2,
+    "scramble": "F B' L F'",
+    "case_id": "chapter1_002",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 4,
+    "sample": 3,
+    "scramble": "F2 U2 F U",
+    "case_id": "chapter1_003",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 4,
+    "sample": 4,
+    "scramble": "F2 L2 U2 D'",
+    "case_id": "chapter1_004",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 0,
+    "scramble": "R U2 L2 D' L U' R B'",
+    "case_id": "chapter1_005",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 1,
+    "scramble": "D L' F2 L R F2 B2 F2",
+    "case_id": "chapter1_006",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 2,
+    "scramble": "F2 B D' B2 U' L B L2",
+    "case_id": "chapter1_007",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 3,
+    "scramble": "R2 L D' B' F R' U R2",
+    "case_id": "chapter1_008",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 4,
+    "scramble": "B' F2 R2 D2 U' F' U R2",
+    "case_id": "chapter1_009",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 0,
+    "scramble": "L B' F2 D' F' R L2 R D' F2 R' D",
+    "case_id": "chapter1_010",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 1,
+    "scramble": "F' R D' F' L' D R' D2 F2 L U' L'",
+    "case_id": "chapter1_011",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 2,
+    "scramble": "D F D2 R' D' F' U' D2 L2 F R2 U2",
+    "case_id": "chapter1_012",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 3,
+    "scramble": "D' B' L U' B2 R B2 L' D B F' L2",
+    "case_id": "chapter1_013",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 4,
+    "scramble": "B2 F L' F R' L' D2 L F R' D' F",
+    "case_id": "chapter1_014",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 0,
+    "scramble": "R' D2 L2 D' U2 B2 U2 D' R2 U L' U2 R F'",
+    "case_id": "chapter1_015",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 1,
+    "scramble": "B2 F' B2 L F2 R' D U2 L' B2 L' U' B' R2",
+    "case_id": "chapter1_016",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 2,
+    "scramble": "F' B' U' L2 R B2 D' R B' D F2 R B' U",
+    "case_id": "chapter1_017",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 3,
+    "scramble": "D U2 D' B U2 B2 F D2 L' U D2 L D' U",
+    "case_id": "chapter1_018",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 4,
+    "scramble": "B' U B D' F2 L' B D B' D' F2 U D U'",
+    "case_id": "chapter1_019",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 0,
+    "scramble": "U' D L F U2 B U D' F U' D' L F2 B' R2 B'",
+    "case_id": "chapter1_020",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 1,
+    "scramble": "D U B U2 R D' F2 B' D R2 U2 F2 B2 R D2 L2",
+    "case_id": "chapter1_021",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 2,
+    "scramble": "R B' R' U2 F2 U' D B F2 L2 U' F R2 F' B' U'",
+    "case_id": "chapter1_022",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 3,
+    "scramble": "F U B' R F2 L' R2 D B D2 F2 U2 D' F' B2 L'",
+    "case_id": "chapter1_023",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 4,
+    "scramble": "B2 F' U D' L D F' B' D F2 U' B' R L2 B' R'",
+    "case_id": "chapter1_024",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 0,
+    "scramble": "R' U' B' L F2 U R' B2 L B2 L' F2 D2 F2 B' L2 R2 F'",
+    "case_id": "chapter1_025",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 1,
+    "scramble": "B2 R' D2 U' R U2 D' F' R B' U' L F' D' R' F L U",
+    "case_id": "chapter1_026",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 2,
+    "scramble": "U2 L2 U2 L' B D R2 B' R2 B' R L' U L' R2 D' L' R2",
+    "case_id": "chapter1_027",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 3,
+    "scramble": "F R2 U R' D F2 B D B2 L B L2 U L B' R' F' L'",
+    "case_id": "chapter1_028",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 4,
+    "scramble": "D' R L2 D' R F U' F2 L' U L U B U' L2 U' F2 D2",
+    "case_id": "chapter1_029",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 0,
+    "scramble": "L2 U2 B2 U' B2 D' R2 F U D L2 F' B R2 U2 B2 R D' L' U",
+    "case_id": "chapter1_030",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 1,
+    "scramble": "U2 R B' L' U' F' D' B' F2 R2 F2 R B2 U B2 F R2 F2 B2 F2",
+    "case_id": "chapter1_031",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 2,
+    "scramble": "F' U' L F2 D2 R2 B R L2 D2 B2 D' R2 U F B2 U' B L U'",
+    "case_id": "chapter1_032",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 3,
+    "scramble": "F U2 F R2 L' F D2 B D2 U D' B' R' U' L2 R F2 R' B' D2",
+    "case_id": "chapter1_033",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 4,
+    "scramble": "D2 L F L' U' D2 F' R F' D' U D L2 R2 U F B2 R F U2",
+    "case_id": "chapter1_034",
+    "dataset": "chapter1"
+  }
+]

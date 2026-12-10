@@ -1,0 +1,44 @@
+{
+  "hybrid_fixed": {
+    "trials": 1,
+    "errors": 0,
+    "solutions": 1,
+    "certificates": 1,
+    "total_process_seconds": 50.261011411000254,
+    "depths": {
+      "14": {
+        "observed": 1,
+        "solutions": 1,
+        "certified": 1,
+        "mean_length_solved": 14,
+        "improved_vs_neural": 1,
+        "jointly_certified_cases": [
+          "chapter1_017"
+        ],
+        "ida_visits": 18143695,
+        "archived_dual_visits": 18176665,
+        "reduction_percent": 0.18138640944309614
+      }
+    }
+  },
+  "hybrid_ordered": {
+    "trials": 1,
+    "errors": 0,
+    "solutions": 1,
+    "certificates": 0,
+    "total_process_seconds": 62.71042123299958,
+    "depths": {
+      "14": {
+        "observed": 1,
+        "solutions": 1,
+        "certified": 0,
+        "mean_length_solved": 25,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "config": {
+    "pdb": "/workspace/scratch/fc2f4efc077b/work/ch3pdb",
+    "weights": "/workspace/scratch/fc2f4efc077b/work/Chapter2_Machine_Learning/deepcube_soc_checkpoint.pt",
+    "device": "cpu",
+    "seconds": 60.0,
+    "width": 1024,
+    "ordering_levels": 2,
+    "yaw_root": false,
+    "tt_slots": 65536,
+    "nodes": 500000000,
+    "bwas_batch": 256,
+    "bwas_weight": 0.8,
+    "threads": 4
+  },
+  "case_sha256": "35a35d3cd3acb34861c0f13c8035f5a110ffdc91527cfa5b99e7120caf3127e4",
+  "cases": [
+    "chapter1_017"
+  ],
+  "modes": [
+    "hybrid_fixed"
+  ],
+  "order_seed": 20261119,
+  "host": "Linux-6.18.57-x86_64-with-glibc2.41"
+}

@@ -1,0 +1,3 @@
+{"event": "prepass", "process_elapsed": 4.799104999983683, "lower": 0, "upper": null}
+{"event": "verified_incumbent", "process_elapsed": 7.149801999999909, "source": "beam1024", "solution": ["R2", "U'", "F", "U", "D2", "R2", "F2", "B"]}
+{"event": "contour", "process_elapsed": 13.762544900004286, "orientation": "forward", "bound": 7, "outcome": "exhausted", "credited": true, "lower": 8}

@@ -1,0 +1,84 @@
+{
+  "mode": "dual",
+  "state": "000305060204070100000000000000000603000501020704090a080b00000000000000000000000002",
+  "solution": [
+    "D",
+    "U2",
+    "L2",
+    "F2"
+  ],
+  "upper": 4,
+  "lower": 4,
+  "optimal": true,
+  "proof": {
+    "root_probes": [
+      [
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": null,
+    "tt_slots": 0,
+    "orders_hex": "",
+    "native_sha256": "27a7b2ea32da0c5f717a6f383426074e3faa3cf149db67220c3a3397f55f1377",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 4,
+        "outcome": "found",
+        "seconds": 3.50000336766243e-05,
+        "nodes": 29,
+        "pdb_cut": 23,
+        "tt_cut": 0,
+        "canonical_cut": 18,
+        "expanded": 5,
+        "leaf": 0,
+        "trace": 11454633999936788134,
+        "solution": [
+          "D",
+          "U2",
+          "L2",
+          "F2"
+        ],
+        "credited": true
+      }
+    ],
+    "lower": 4,
+    "upper": 4,
+    "solution": [
+      "D",
+      "U2",
+      "L2",
+      "F2"
+    ],
+    "optimal": true
+  },
+  "search_seconds": 0.017149199964478612,
+  "wall_cap_seconds": 60.0,
+  "cap_overrun_seconds": 0.0,
+  "first_verified_seconds": 0.0115962999407202,
+  "initialization_seconds": 0.34883100003935397,
+  "worker_seconds": 0.36607970006298274,
+  "neural_search_seconds": null,
+  "ordering_seconds": 0.0,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "peak_rss_bytes": 240467968,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "network_evaluations": 0,
+  "hardware": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_version": null,
+  "checkpoint_sha256": null,
+  "id": "chapter1_004",
+  "k": 4,
+  "process_seconds": 0.597382599953562
+}

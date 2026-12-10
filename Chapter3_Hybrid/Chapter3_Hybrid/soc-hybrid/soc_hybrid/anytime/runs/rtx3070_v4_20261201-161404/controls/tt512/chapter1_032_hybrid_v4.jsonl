@@ -1,0 +1,5 @@
+{"event": "prepass", "process_elapsed": 5.308415599982254, "lower": 15, "upper": null}
+{"event": "verified_incumbent", "process_elapsed": 8.09189709997736, "source": "beam1024", "solution": ["F", "B", "U", "R", "B2", "R", "B", "D'", "F", "D", "B", "L'", "B'", "U", "R2", "B", "F'", "D", "L", "D", "L'", "B'", "R'", "D"]}
+{"event": "verified_incumbent", "process_elapsed": 9.317127699992852, "source": "two_phase", "solution": ["U2", "R", "U'", "B'", "D2", "F'", "R", "B2", "D", "L'", "D2", "F'", "B2", "D'", "U2", "R2", "F2", "D2", "U'", "R2", "F2"]}
+{"event": "contour", "process_elapsed": 20.979777999978978, "orientation": "inverse", "bound": 15, "outcome": "exhausted", "credited": true, "lower": 16}
+{"event": "contour", "process_elapsed": 58.50100679998286, "orientation": "inverse", "bound": 16, "outcome": "interrupted", "credited": false, "lower": 16}

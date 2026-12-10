@@ -1,0 +1,154 @@
+{
+  "mode": "hybrid_fixed",
+  "state": "0602030701000504020002020102000003080b070a0502000104060901010000010001000000000000",
+  "solution": [
+    "F'",
+    "D",
+    "R",
+    "F'",
+    "L'",
+    "D2",
+    "L",
+    "R",
+    "F'",
+    "L",
+    "F'",
+    "B2"
+  ],
+  "upper": 12,
+  "lower": 12,
+  "optimal": true,
+  "proof": {
+    "root_probes": [
+      [
+        9,
+        6,
+        9,
+        8
+      ],
+      [
+        9,
+        6,
+        9,
+        7
+      ],
+      [
+        9,
+        8,
+        9,
+        7
+      ],
+      [
+        9,
+        7,
+        9,
+        8
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": [
+      "F'",
+      "D",
+      "R",
+      "F'",
+      "L'",
+      "D2",
+      "L",
+      "R",
+      "F'",
+      "L",
+      "F'",
+      "B2"
+    ],
+    "tt_slots": 65536,
+    "orders_hex": "",
+    "native_sha256": "27a7b2ea32da0c5f717a6f383426074e3faa3cf149db67220c3a3397f55f1377",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 9,
+        "outcome": "exhausted",
+        "seconds": 0.0006742000114172697,
+        "nodes": 166,
+        "pdb_cut": 154,
+        "tt_cut": 0,
+        "canonical_cut": 51,
+        "expanded": 12,
+        "leaf": 0,
+        "trace": 6274903420803932356,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 10,
+        "outcome": "exhausted",
+        "seconds": 0.0016578000504523516,
+        "nodes": 2212,
+        "pdb_cut": 2049,
+        "tt_cut": 0,
+        "canonical_cut": 723,
+        "expanded": 163,
+        "leaf": 0,
+        "trace": 6888100263230913323,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 11,
+        "outcome": "exhausted",
+        "seconds": 0.011791100027039647,
+        "nodes": 25951,
+        "pdb_cut": 24013,
+        "tt_cut": 0,
+        "canonical_cut": 8934,
+        "expanded": 1938,
+        "leaf": 0,
+        "trace": 16465692906962045653,
+        "solution": null,
+        "credited": true
+      }
+    ],
+    "lower": 12,
+    "upper": 12,
+    "solution": [
+      "F'",
+      "D",
+      "R",
+      "F'",
+      "L'",
+      "D2",
+      "L",
+      "R",
+      "F'",
+      "L",
+      "F'",
+      "B2"
+    ],
+    "optimal": true
+  },
+  "search_seconds": 0.6099938000552356,
+  "wall_cap_seconds": 60.0,
+  "cap_overrun_seconds": 0.0,
+  "first_verified_seconds": 0.5579590999986976,
+  "initialization_seconds": 2.2867249998962507,
+  "worker_seconds": 2.896885999944061,
+  "neural_search_seconds": 0.5579590999986976,
+  "ordering_seconds": 0.0,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "peak_rss_bytes": 1253584896,
+  "peak_cuda_allocated_bytes": 200920064,
+  "peak_cuda_reserved_bytes": 320864256,
+  "network_evaluations": 123411,
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "device": "cuda",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_version": "2.14.1+cu126",
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "id": "chapter1_014",
+  "k": 12,
+  "process_seconds": 3.4843950000358745
+}

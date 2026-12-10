@@ -1,0 +1,716 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261116190719
+Username: ANTHONY\anthp
+RunAs User: ANTHONY\anthp
+Configuration Name: 
+Machine: ANTHONY (Microsoft Windows NT 10.0.26200.0)
+Host Application: powershell
+Process ID: 32544
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is logs\console_20261116_190719.txt
+Test project E:/soc_cube/Chapter1_Optimizer/Chapter1_Optimizer/build
+    Start 1: physics
+1/1 Test #1: physics ..........................   Passed    0.09 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.14 sec
+RUN DIRECTORY: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_selftest.exe
+PASS: 2000 independent geometry, inverse and coordinate cases; full sticker/U-center replay
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --signature
+01020300040506070000000000000000010203000405060708090a0b0000000000000000000000000102030001040506070000000000000000020300010405060708090a0b0000000000000000000000000203000102040506070000000000000000030001020405060708090a0b00000000000000000
+00000000300010203070405060000000000000000000102030704050608090a0b0000000000000000000000000000010203060704050000000000000000000102030607040508090a0b0000000000000000000000000000010203050607040000000000000000000102030506070408090a0b00000000
+000000000000000000000501030406020700010200000201000001090304050a070806020b00000000000000000000000000000605030402010700000000000000000001060304050207080a090b000000000000000000000000000002060304010507000102000002010000010a03040509070802060
+b00000000000000000000000000030102070005060402000001010000020b0102030805060700090a04000000000000000000000000000701020403050600000000000000000004010203000506070b090a080000000000000000000000000004010200070506030200000101000002080102030b0506
+0704090a000000000000000000000000000004000203050106070102000002010000000802030409060705010a0b0001000000010000010100000005040203010006070000000000000000000502030401060709080a0b000000000000000000000000000105020300040607010200000201000000090
+2030408060701050a0b00010000000100000101000000000106020405070300000102000002010001020a0405060b080907030000000100000001000001010000010706040503020000000000000000000102070405060308090b0a000000000000000000000000000001030704050206000001020000
+02010001020b0405060a0809030700000001000000010000010100
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_pdb_generate.exe --signature
+01020300040506070000000000000000010203000405060708090a0b0000000000000000000000000102030001040506070000000000000000020300010405060708090a0b0000000000000000000000000203000102040506070000000000000000030001020405060708090a0b00000000000000000
+00000000300010203070405060000000000000000000102030704050608090a0b0000000000000000000000000000010203060704050000000000000000000102030607040508090a0b0000000000000000000000000000010203050607040000000000000000000102030506070408090a0b00000000
+000000000000000000000501030406020700010200000201000001090304050a070806020b00000000000000000000000000000605030402010700000000000000000001060304050207080a090b000000000000000000000000000002060304010507000102000002010000010a03040509070802060
+b00000000000000000000000000030102070005060402000001010000020b0102030805060700090a04000000000000000000000000000701020403050600000000000000000004010203000506070b090a080000000000000000000000000004010200070506030200000101000002080102030b0506
+0704090a000000000000000000000000000004000203050106070102000002010000000802030409060705010a0b0001000000010000010100000005040203010006070000000000000000000502030401060709080a0b000000000000000000000000000105020300040607010200000201000000090
+2030408060701050a0b00010000000100000101000000000106020405070300000102000002010001020a0405060b080907030000000100000001000001010000010706040503020000000000000000000102070405060308090b0a000000000000000000000000000001030704050206000001020000
+02010001020b0405060a0809030700000001000000010000010100
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_pdb_generate.exe
+corners depth 1 new 18 total 19
+corners depth 2 new 243 total 262
+corners depth 3 new 3000 total 3262
+corners depth 4 new 33303 total 36565
+corners depth 5 new 319870 total 356435
+corners depth 6 new 2579011 total 2935446
+corners depth 7 new 16487100 total 19422546
+corners depth 8 new 77357574 total 96780120
+corners depth 9 new 188874112 total 285654232
+corners depth 10 new 66792408 total 352446640
+corners depth 11 new 272720 total 352719360
+Coverage: 352719360/352719360; zero entries: 1; unknown/sentinel entries: 0
+edges depth 1 new 18 total 19
+edges depth 2 new 230 total 249
+edges depth 3 new 2747 total 2996
+edges depth 4 new 30847 total 33843
+edges depth 5 new 308783 total 342626
+edges depth 6 new 2508618 total 2851244
+edges depth 7 new 13189082 total 16040326
+edges depth 8 new 23497569 total 39537895
+edges depth 9 new 3039786 total 42577681
+edges depth 10 new 239 total 42577920
+Coverage: 42577920/42577920; zero entries: 1; unknown/sentinel entries: 0
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --check-pdb
+U cc=1 e6=1
+U2 cc=1 e6=1
+U' cc=1 e6=1
+D cc=1 e6=1
+D2 cc=1 e6=1
+D' cc=1 e6=1
+L cc=1 e6=1
+L2 cc=1 e6=1
+L' cc=1 e6=1
+R cc=1 e6=1
+R2 cc=1 e6=1
+R' cc=1 e6=1
+F cc=1 e6=1
+F2 cc=1 e6=1
+F' cc=1 e6=1
+B cc=1 e6=1
+B2 cc=1 e6=1
+B' cc=1 e6=1
+STATUS: pdb_verified
+All 18 moves: both PDB lookups == 1
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F' B' F2 L'" --max-depth 24 --seconds 60.0 --nodes
+ 10000000
+BOUND: 3
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":45,"elapsed_seconds":7.1799999999999997e-05,"moves":["L","B","F'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F' B' F2 L'" --max-depth 24 --seconds 60.0 --nodes
+ 10000000 --dual
+BOUND: 3
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":45,"elapsed_seconds":8.53e-05,"moves":["L","B","F'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D2 L2 F D2" --max-depth 24 --seconds 60.0 --nodes
+10000000 --dual
+BOUND: 4
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":31,"elapsed_seconds":7.8100000000000001e-05,"moves":["D2","F'","L2","D2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D2 L2 F D2" --max-depth 24 --seconds 60.0 --nodes
+10000000
+BOUND: 4
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":31,"elapsed_seconds":6.0600000000000003e-05,"moves":["D2","F'","L2","D2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F B' L F'" --max-depth 24 --seconds 60.0 --nodes 1
+0000000
+BOUND: 4
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":60,"elapsed_seconds":7.8100000000000001e-05,"moves":["F","L'","B","F'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F B' L F'" --max-depth 24 --seconds 60.0 --nodes 1
+0000000 --dual
+BOUND: 4
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":60,"elapsed_seconds":8.8999999999999995e-05,"moves":["F","L'","B","F'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F2 U2 F U" --max-depth 24 --seconds 60.0 --nodes 1
+0000000 --dual
+BOUND: 4
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":23,"elapsed_seconds":6.6600000000000006e-05,"moves":["U'","F'","U2","F2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F2 U2 F U" --max-depth 24 --seconds 60.0 --nodes 1
+0000000
+BOUND: 4
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":23,"elapsed_seconds":6.0300000000000002e-05,"moves":["U'","F'","U2","F2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F2 L2 U2 D'" --max-depth 24 --seconds 60.0 --nodes
+ 10000000
+BOUND: 4
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":29,"elapsed_seconds":6.7399999999999998e-05,"moves":["D","U2","L2","F2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F2 L2 U2 D'" --max-depth 24 --seconds 60.0 --nodes
+ 10000000 --dual
+BOUND: 4
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":29,"elapsed_seconds":6.7399999999999998e-05,"moves":["D","U2","L2","F2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R U2 L2 D' L U' R B'" --max-depth 24 --seconds 60.
+0 --nodes 10000000 --dual
+BOUND: 8
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":92,"elapsed_seconds":0.0001115,"moves":["B","R'","U","L'","D","L2","U2","R'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R U2 L2 D' L U' R B'" --max-depth 24 --seconds 60.
+0 --nodes 10000000
+BOUND: 8
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":116,"elapsed_seconds":0.000101,"moves":["B","R'","U","L'","D","L2","U2","R'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D L' F2 L R F2 B2 F2" --max-depth 24 --seconds 60.
+0 --nodes 10000000
+BOUND: 5
+BOUND: 6
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":106,"elapsed_seconds":8.7700000000000004e-05,"moves":["B2","R'","L'","F2","L","D'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D L' F2 L R F2 B2 F2" --max-depth 24 --seconds 60.
+0 --nodes 10000000 --dual
+BOUND: 6
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":87,"elapsed_seconds":0.00010459999999999999,"moves":["B2","R'","L'","F2","L","D'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F2 B D' B2 U' L B L2" --max-depth 24 --seconds 60.
+0 --nodes 10000000 --dual
+BOUND: 8
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":150,"elapsed_seconds":0.00015579999999999999,"moves":["L2","B'","L'","U","B2","D","B'","F2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F2 B D' B2 U' L B L2" --max-depth 24 --seconds 60.
+0 --nodes 10000000
+BOUND: 8
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":150,"elapsed_seconds":9.7e-05,"moves":["L2","B'","L'","U","B2","D","B'","F2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R2 L D' B' F R' U R2" --max-depth 24 --seconds 60.
+0 --nodes 10000000
+BOUND: 6
+BOUND: 7
+BOUND: 8
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":559,"elapsed_seconds":0.0002162,"moves":["R2","U'","R","B","F'","D","R2","L'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R2 L D' B' F R' U R2" --max-depth 24 --seconds 60.
+0 --nodes 10000000 --dual
+BOUND: 8
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":134,"elapsed_seconds":0.00013349999999999999,"moves":["R2","U'","R","B","F'","D","R2","L'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B' F2 R2 D2 U' F' U R2" --max-depth 24 --seconds 6
+0.0 --nodes 10000000 --dual
+BOUND: 6
+BOUND: 7
+BOUND: 8
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":377,"elapsed_seconds":0.00027779999999999998,"moves":["R2","U'","F","D2","U","R2","B","F2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B' F2 R2 D2 U' F' U R2" --max-depth 24 --seconds 6
+0.0 --nodes 10000000
+BOUND: 6
+BOUND: 7
+BOUND: 8
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":494,"elapsed_seconds":0.0002097,"moves":["R2","U'","F","D2","U","R2","B","F2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "L B' F2 D' F' R L2 R D' F2 R' D" --max-depth 24 --
+seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":40583,"elapsed_seconds":0.0089192999999999998,"moves":["D'","R","F2","D","R2","L2","F","D","B","F2","L'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "L B' F2 D' F' R L2 R D' F2 R' D" --max-depth 24 --
+seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":20765,"elapsed_seconds":0.011206600000000001,"moves":["D'","R","F2","D","R2","L2","F","D","B","F2","L'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F' R D' F' L' D R' D2 F2 L U' L'" --max-depth 24 -
+-seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":120364,"elapsed_seconds":0.051906000000000001,"moves":["L","U","L'","F2","D2","R","D'","L","F","D","R'","F"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F' R D' F' L' D R' D2 F2 L U' L'" --max-depth 24 -
+-seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":170617,"elapsed_seconds":0.0366159,"moves":["L","U","L'","F2","D2","R","D'","L","F","D","R'","F"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D F D2 R' D' F' U' D2 L2 F R2 U2" --max-depth 24 -
+-seconds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":54138,"elapsed_seconds":0.012600399999999999,"moves":["U2","R2","F'","L2","D2","U","F","D","R","D2","F'","D'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D F D2 R' D' F' U' D2 L2 F R2 U2" --max-depth 24 -
+-seconds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":39585,"elapsed_seconds":0.019429800000000001,"moves":["U2","R2","F'","L2","D2","U","F","D","R","D2","F'","D'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D' B' L U' B2 R B2 L' D B F' L2" --max-depth 24 --
+seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":159442,"elapsed_seconds":0.071260000000000004,"moves":["L2","B'","F","D'","L","B2","R'","B2","U","L'","B","D"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D' B' L U' B2 R B2 L' D B F' L2" --max-depth 24 --
+seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":228781,"elapsed_seconds":0.050298900000000001,"moves":["L2","B'","F","D'","L","B2","R'","B2","U","L'","B","D"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B2 F L' F R' L' D2 L F R' D' F" --max-depth 24 --s
+econds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":408874,"elapsed_seconds":0.086822899999999995,"moves":["F'","D","R","F'","L'","D2","R","L","F'","L","B2","F'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B2 F L' F R' L' D2 L F R' D' F" --max-depth 24 --s
+econds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":277162,"elapsed_seconds":0.116075,"moves":["F'","D","R","F'","L'","D2","R","L","F'","L","B2","F'"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R' D2 L2 D' U2 B2 U2 D' R2 U L' U2 R F'" --max-dep
+th 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2021756999999997,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R' D2 L2 D' U2 B2 U2 D' R2 U L' U2 R F'" --max-dep
+th 24 --seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.1279954999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B2 F' B2 L F2 R' D U2 L' B2 L' U' B' R2" --max-dep
+th 24 --seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":818347,"elapsed_seconds":0.16961619999999999,"moves":["R2","B","U","L","B2","L","D'","U2","R","F2","L'","F"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B2 F' B2 L F2 R' D U2 L' B2 L' U' B' R2" --max-dep
+th 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":492700,"elapsed_seconds":0.20525060000000001,"moves":["R2","B","U","L","B2","L","D'","U2","R","F2","L'","F"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F' B' U' L2 R B2 D' R B' D F2 R B' U" --max-depth
+24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2290295000000002,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F' B' U' L2 R B2 D' R B' D F2 R B' U" --max-depth
+24 --seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0497510999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D U2 D' B U2 B2 F D2 L' U D2 L D' U" --max-depth 2
+4 --seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":460361,"elapsed_seconds":0.096164200000000005,"moves":["D","U'","L'","D2","U'","L","D2","B2","F'","U2","B'","U2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D U2 D' B U2 B2 F D2 L' U D2 L D' U" --max-depth 2
+4 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":269753,"elapsed_seconds":0.1155934,"moves":["D","U'","L'","D2","U'","L","D2","B2","F'","U2","B'","U2"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B' U B D' F2 L' B D B' D' F2 U D U'" --max-depth 2
+4 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":true,"nodes":193529,"elapsed_seconds":0.081544699999999998,"moves":["D'","F2","D","B","D'","B'","L","F2","D","B'","U'","B"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B' U B D' F2 L' B D B' D' F2 U D U'" --max-depth 2
+4 --seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+STATUS: solved
+OPTIMAL: true; INDEPENDENT_REPLAY: passed
+RESULT_JSON: {"status":"solved","reason":"goal","optimal":true,"dual":false,"nodes":312983,"elapsed_seconds":0.067615599999999998,"moves":["D'","F2","D","B","D'","B'","L","F2","D","B'","U'","B"]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "U' D L F U2 B U D' F U' D' L F2 B' R2 B'" --max-de
+pth 24 --seconds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0848906999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "U' D L F U2 B U D' F U' D' L F2 B' R2 B'" --max-de
+pth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2364622000000001,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D U B U2 R D' F2 B' D R2 U2 F2 B2 R D2 L2" --max-d
+epth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2051904000000002,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D U B U2 R D' F2 B' D R2 U2 F2 B2 R D2 L2" --max-d
+epth 24 --seconds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.1166434999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R B' R' U2 F2 U' D B F2 L2 U' F R2 F' B' U'" --max
+-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0813978999999998,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R B' R' U2 F2 U' D B F2 L2 U' F R2 F' B' U'" --max
+-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2410664999999996,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F U B' R F2 L' R2 D B D2 F2 U2 D' F' B2 L'" --max-
+depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.3531971,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F U B' R F2 L' R2 D B D2 F2 U2 D' F' B2 L'" --max-
+depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0704647999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B2 F' U D' L D F' B' D F2 U' B' R L2 B' R'" --max-
+depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0866741000000002,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B2 F' U D' L D F' B' D F2 U' B' R L2 B' R'" --max-
+depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2042358000000002,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R' U' B' L F2 U R' B2 L B2 L' F2 D2 F2 B' L2 R2 F'
+" --max-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.4240602999999998,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "R' U' B' L F2 U R' B2 L B2 L' F2 D2 F2 B' L2 R2 F'
+" --max-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.1701419999999998,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B2 R' D2 U' R U2 D' F' R B' U' L F' D' R' F L U" -
+-max-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0740294000000001,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "B2 R' D2 U' R U2 D' F' R B' U' L F' D' R' F L U" -
+-max-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2443945999999997,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "U2 L2 U2 L' B D R2 B' R2 B' R L' U L' R2 D' L' R2"
+ --max-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2806024999999996,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "U2 L2 U2 L' B D R2 B' R2 B' R L' U L' R2 D' L' R2"
+ --max-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.1356079000000001,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F R2 U R' D F2 B D B2 L B L2 U L B' R' F' L'" --ma
+x-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 7
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":1.986712,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F R2 U R' D F2 B D B2 L B L2 U L B' R' F' L'" --ma
+x-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 7
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.0927876000000003,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D' R L2 D' R F U' F2 L' U L U B U' L2 U' F2 D2" --
+max-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2280476,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D' R L2 D' R F U' F2 L' U L U B U' L2 U' F2 D2" --
+max-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0628405999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "L2 U2 B2 U' B2 D' R2 F U D L2 F' B R2 U2 B2 R D' L
+' U" --max-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0945895999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "L2 U2 B2 U' B2 D' R2 F U D L2 F' B R2 U2 B2 R D' L
+' U" --max-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.1602395000000003,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "U2 R B' L' U' F' D' B' F2 R2 F2 R B2 U B2 F R2 F2
+B2 F2" --max-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.2018450999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "U2 R B' L' U' F' D' B' F2 R2 F2 R B2 U B2 F R2 F2
+B2 F2" --max-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0822729,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F' U' L F2 D2 R2 B R L2 D2 B2 D' R2 U F B2 U' B L
+U'" --max-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0733535999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F' U' L F2 D2 R2 B R L2 D2 B2 D' R2 U F B2 U' B L
+U'" --max-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.1877358999999998,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F U2 F R2 L' F D2 B D2 U D' B' R' U' L2 R F2 R' B'
+ D2" --max-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.1621532999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "F U2 F R2 L' F D2 B D2 U D' B' R' U' L2 R F2 R' B'
+ D2" --max-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 8
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.0804147999999998,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D2 L F L' U' D2 F' R F' D' U D L2 R2 U F B2 R F U2
+" --max-depth 24 --seconds 60.0 --nodes 10000000
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":false,"nodes":10000000,"elapsed_seconds":2.1218650999999999,"moves":[]}
+COMMAND: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe --pdb-dir E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z --scramble "D2 L F L' U' D2 F' R F' D' U D L2 R2 U F B2 R F U2
+" --max-depth 24 --seconds 60.0 --nodes 10000000 --dual
+BOUND: 9
+BOUND: 10
+BOUND: 11
+BOUND: 12
+BOUND: 13
+BOUND: 14
+STATUS: timeout
+RESULT_JSON: {"status":"timeout","reason":"node_budget","optimal":false,"dual":true,"nodes":10000000,"elapsed_seconds":4.1295539999999997,"moves":[]}
+COMPLETE: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000719_788382Z
+**********************
+Windows PowerShell transcript end
+End time: 20261116190957
+**********************

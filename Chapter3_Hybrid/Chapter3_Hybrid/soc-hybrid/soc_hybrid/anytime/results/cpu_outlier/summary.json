@@ -1,0 +1,22 @@
+{
+  "hybrid_fixed": {
+    "trials": 1,
+    "errors": 0,
+    "solutions": 0,
+    "certificates": 0,
+    "total_process_seconds": 73.07650469700002,
+    "depths": {
+      "14": {
+        "observed": 1,
+        "solutions": 0,
+        "certified": 0,
+        "mean_length_solved": null,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      }
+    }
+  }
+}

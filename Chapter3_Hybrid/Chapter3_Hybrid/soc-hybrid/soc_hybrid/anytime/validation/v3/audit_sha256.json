@@ -1,0 +1,9 @@
+{
+  "evidence/final_benchmark_artifacts.zip": "aac86382f8e5a1b994a0508b4a865b384e7817792944aad6d2a325a51316ea91",
+  "cases.json": "35a35d3cd3acb34861c0f13c8035f5a110ffdc91527cfa5b99e7120caf3127e4",
+  "validation/v3/fibers8.json": "4fe604685dd59f0d186357ba6254b36b5831f39bc6f75b05aaa2bdb7bbf99591",
+  "validation/v3/exact_k16_posthoc.json": "95b576a8f707693d0c11e99c26febfc98bec62a901e1b17f643d5f1e972976fc",
+  "runs/v3_cpu_reference/protocol.json": "a6a9c37dd1b320bd569a67b536518a38c18338307dc6ac6e7325713b0c5a15f9",
+  "runs/v3_cpu_reference/comparisons_v3.json": "a1befa46ca18d52f14e1174e9b53608e0a821879ccbd478ad43dff138f78ed3a",
+  "validation/v3/public20.json": "e6371cd3bf9c93cb30d29213569d39337768e7c53a3fa3b5eb44306da5e8091d"
+}

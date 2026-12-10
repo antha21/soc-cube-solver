@@ -1,0 +1,100 @@
+{
+  "mode": "hybrid_v3",
+  "state": "040302070500010601020102020102010008030b0409010a0502060700010101000101010100000100",
+  "proof": {
+    "root_probes": [
+      [
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        3
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": [
+      "L",
+      "F'",
+      "B"
+    ],
+    "tt_slots": 0,
+    "orders_hex": "",
+    "native_sha256": "fbf44522923fe614d5827a9da4e2c6f9073c3fdba9c1b22a0177629fa400482f",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [],
+    "perimeter": {
+      "format": "SOC-V3-prefix2",
+      "radius": 7,
+      "sha256": "ae27a04ec136c75573d863dc8910649994da58623b7252a009cfc50163687dbf",
+      "threads": 8,
+      "boundary_sha256": "ea10ed90a96d7282b20b0a28a57d80535b9bc4ba54caaf819fbd5bbc4d13f5e4",
+      "tt_mib": 512
+    },
+    "lower": 3,
+    "upper": 3,
+    "solution": [
+      "L",
+      "F'",
+      "B"
+    ],
+    "optimal": true
+  },
+  "device": "cuda",
+  "hardware": "AMD64",
+  "backend": "native",
+  "search_seconds": 0.015736999979708344,
+  "process_origin_seconds": 135317.4715121,
+  "initialization_seconds": 5.06947030001902,
+  "wall_cap_seconds": 60.0,
+  "search_deadline_seconds": 58.5,
+  "first_verified_seconds": 5.070195000007516,
+  "stage1_seconds": 0.012404599983710796,
+  "transport": {},
+  "incumbents": [
+    [
+      "exact_root_ball",
+      3
+    ]
+  ],
+  "bidirectional": {},
+  "phase_visits": 0,
+  "network_evaluations": 0,
+  "peak_rss_bytes": 3462868992,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "torch_version": null,
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "lower": 3,
+  "upper": 3,
+  "solution": [
+    "L",
+    "F'",
+    "B"
+  ],
+  "optimal": true,
+  "id": "chapter1_000",
+  "k": 4,
+  "process_seconds": 5.263879400008591
+}

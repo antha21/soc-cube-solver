@@ -1,0 +1,93 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\ZZ}{\mathbb Z}
+\begin{document}
+{\small SOC CUBE RESEARCH \hfill CHAPTER III}\\[6pt]
+{\LARGE\bfseries Anytime optimal hybrid search}\\[3pt]
+{\large Constructive Superflip certificates and bounded-search experiments}
+\medskip
+
+A neural solution gives an upper bound as soon as it passes replay. A pattern database (PDB) gives a lower bound before search begins. This chapter measures how much of the interval between the two can be closed on the single-oriented-center (SOC) cube. The local experiments used a Linux CPU, the frozen Chapter II model, and byte-identical copies of both Chapter I PDBs. The workstation protocol specifies the fresh RTX 3070 comparison. Its results remain to be measured.
+
+\section*{Four exact distances}
+Let $g_{\rm sf}$ be ordinary Superflip and let $s_\omega=(g_{\rm sf},\omega)$ for $\omega\in\ZZ_4$. In the Chapter I half-turn metric,
+\[
+                      d^*_{\rm SOC}(s_\omega)=20\quad\text{for every }\omega\in\ZZ_4.
+\]
+Indeed, forgetting the marked center sends each SOC face turn to one ordinary face turn. A shorter SOC solution would contradict the known ordinary Superflip distance of 20 [1]. For the reverse inequality, start with the verified 20-turn word from Chapter II. Relabel its faces by proper rotations of the ordinary cube and also consider inverse words. Superflip's cubie configuration is invariant under each rotation. Relabeling changes which face contributes to the marked $U$ coordinate and yields all four residues. This argument transports ordinary words to different SOC lifts. Only rotations fixing the marked face may be used as symmetries of a general SOC search.
+
+The following are \emph{solutions from} each stated lift, in \texttt{env-v2} notation. The audit initializes the target cubies and center explicitly, applies each word, and checks all labeled stickers and the center as well as the cubie goal.
+\begin{center}\small
+\begin{tabular}{cl}
+\toprule $\omega$ & 20-move solution\\\midrule
+0 & \texttt{B2 U2 F2 R L' B L2 D' U' L F2 R U2 L F2 L F B L2 U}\\
+1 & \texttt{F2 D2 B2 R L' F L2 U' D' L B2 R D2 L B2 L B F L2 D}\\
+2 & \texttt{F2 L2 B2 D U' F U2 R' L' U B2 D L2 U B2 U B F U2 L}\\
+3 & \texttt{D' L2 F' B' L' B2 L' D2 R' B2 L' D U L2 F' L R' B2 D2 F2}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The odd-twist witnesses satisfy the quarter-turn parity constraint within 20 face turns. All four candidates therefore leave the project bound $20\leq\operatorname{diam}(\mathrm{SOC})\leq34$ unchanged. This is a reproducible result for $H=G\times\ZZ_4$. No priority claim is made. The familiar 26-move diameter in [2] uses the ordinary cube's quarter-turn metric. No six-center HTM diameter assumption is required here.
+
+\section*{Admissibility and the certificate}
+The finite-width beam takes a 41-byte state. Its path is checked using \texttt{env-v2} and a second simulator that places 54 labeled stickers from the input cubies, rotates positions and normals consistently, and tracks $U$ modulo four. Its verified length becomes $U$. Neither the scramble word nor an optimal reference path is an input to the fresh benchmark.
+
+The native kernel starts from $L=\max(h_{cc}(s),h_{e6}(s),h_{cc}(s^{-1}),h_{e6}(s^{-1}))$. Each projected distance bounds the cost of solving the full puzzle. Inversion preserves the word metric. An optional root lookup under the three further rotations about the marked axis can strengthen this bound. In the tree the kernel prunes when $g+h>d$, where $h$ is the forward/inverse maximum. At equality $L=U$ it returns a certificate with zero contour visits.
+
+The CPU explores contours $d=L,L+1,\ldots,U-1$ until the deadline. A completed unsuccessful contour proves $d^*>d$. Reaching the next contour does not prove its completion. A goal found on the first remaining contour attains the current lower bound and certifies equality immediately. If an iteration is interrupted, the last completed exclusion and the verified incumbent survive. The neural beam uses the same deadline as proof search. There is no second 60-second allowance for IDA*.
+
+The transposition table stores full states, the previous face, and remaining depth after a subtree is exhausted. The previous face captures the restrictions from deleting consecutive same-face moves and canonically commuting opposite faces. Reuse requires the same key and sufficient previously exhausted depth. Hash collisions can replace an entry but cannot identify unequal states. Shallow neural guidance ranks complete permutations of the 18 actions by $v(T(s,a))+0.3\log p(a\mid s)$. The default precomputes orders for the root and its 18 children. Empty or incomplete order rows fall back to fixed order or are rejected. Scoring is outside the pruning rule.
+
+A verified incumbent affects work most directly when it already has optimal length. IDA* can stop after ruling out all shorter solutions and skip its usual final goal-finding contour. If the incumbent is longer than optimal, a search restricted to $d<U$ still has to reach the optimal contour. Ordering can either accelerate or delay the first encounter with the goal. It cannot eliminate an earlier unsatisfiable contour. The use of a finite transposition table can change visit counts through entry replacement.
+
+\section*{Chapter III measurements}
+The 35-state study isolates the proof stage. Every trial began with the saved Chapter II width-1,024 path, verified from the state, and received a 60-second CPU budget. All ordered trials recomputed shallow action ranks using the frozen model. The pure symbolic reference is the archived Chapter I Dual run. The new fixed and ordered arms shared the same 65,536-entry transposition table and used the unrotated dual bound at the root. Archived incumbents make these data suitable for comparing tree work. They exclude the cost of a new beam search and must be kept separate from end-to-end results.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$K$ & States & Chapter I Dual visits & Fixed hybrid visits & Ordered hybrid visits\\
+\midrule
+12 & 5 & 617,318 & 110,141 & 110,141\\
+14 & 5 & 60,627,992 & 23,087,158 & 49,328,568\\
+\bottomrule
+\end{tabular}
+\end{center}
+All ten states in this table obtained optimality certificates. At $K=12$, both hybrid configurations reduced visits by 82.16\% relative to the archived symbolic baseline. At $K=14$, the corresponding reductions were 61.92\% and 18.64\%. The Chapter I comparison includes the effects of the incumbent and the TT. Comparing the two hybrid columns isolates ordering. In particular, on \texttt{chapter1\_017}, fixed search used 18,143,695 visits, ordered search 44,383,044 visits, and Chapter I Dual 18,176,665 visits. Both proof-stage runs replaced the 25-move incumbent with a verified 14-move solution. A second native traversal with the TT disabled confirmed exclusion of all paths through 13 for the fixed receipt.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$K$ & Cases & Certified optimal & Mean final $U$ & Paths shortened\\
+\midrule
+4&5&5&3.8&0\\8&5&5&7.6&0\\12&5&5&11.8&0\\14&5&5&12.8&1\\
+16&5&0&21.4&0\\18&5&0&23.6&0\\20&5&0&23.8&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the 15 deep paired states the ordered solver retained all incumbents and certified $L=15$ on 14 states and $L=14$ on one. These runs used concurrently scheduled CPU workers. Visit counts for fully exhausted deterministic trees are reproducible. Timing and visits at an interruption depend on resource contention. Offline, the generating word supplies a separate upper bound $K$. The intervals reported here contain only upper bounds available to the state-only solver.
+
+\paragraph{Fresh inference.} A separate six-setting CPU smoke experiment on \texttt{chapter1\_000} produced six verified three-move solutions. The symbolic and both hybrid arms certified optimality. A fresh serial fixed-order hybrid trial on \texttt{chapter1\_017} produced the 25-move beam incumbent in 38.16 seconds, then certified length 14 in 46.08 seconds total search time. The receipt records 18,143,695 visits. The ordered arm in that same serial two-arm run spent 52.49 seconds in beam search and timed out at $[13,25]$. A separate ordered trial using five inference threads spent 47.50 seconds on the beam and timed out at $[14,25]$. The archive retains additional runs, including a contended fixed-order trial that spent its search budget in the beam and returned no path. These CPU timings cannot be substituted for RTX timings.
+
+\paragraph{Antipode screening.} The frozen PDB maxima are 11 (corners plus center) and 10 (six edges). No maximum of forward, inverse or symmetry lookups into these tables can reach 13. For $s_0$, the four root probes are $(0,7,0,7)$, yielding a gap of $20-7=13$. For $s_1,s_2,s_3$ the probes are $(6,7,6,7)$. This calculation measures root underestimation, not an additive PDB penalty.
+
+We evaluated all 635 locked states and 200 additional walk/commutator constructions of lengths 22--26. The largest unrotated dual root bound was 10 in both sets. Every locked state, including \texttt{holdout\_20\_084}, has a generating word of length at most 20 and cannot witness a diameter of 21. A selected length-22 candidate, \texttt{deep\_22\_17}, completed contours through 14 and interrupted at 15. Its external constructing word and the search therefore give $15\leq d^*\leq22$.
+
+A 60-second CPU search from the archived 23-move $s_0$ incumbent completed through 13 and interrupted at 14. We also spent separate 60-second budgets directly at bound 20 on $s_0$ and on a different lift of the ordinary hard position identified by the Cube20 project [1]. Each direct contour was interrupted. Neither trace rules out length 20. The separate constructive Superflip certificate establishes the exact length without attributing its discovery to these timed searches.
+
+For an ordinary distance-20 state $g$, let $R_{20}(g)$ be the set of marked-center residues of all 20-move words from identity to $g$. An independently verified missing residue proves a distance of at least 21 for that lift. Conversely, any one verified word suffices to show that a residue is present. The Superflip witnesses establish $R_{20}(g_{\rm sf})=\ZZ_4$. The other candidate has no certified missing residue in this study.
+
+\section*{Workstation protocol and reproducibility}
+The supplied Windows launcher compares the locked artifact hashes, builds the C++17 kernel, verifies the checkpoint and PDB bytes, and dispatches isolated workers for the same 35 states and four Superflip lifts. The five requested configurations give six settings: Dual IDA*, ADI beam widths 1,024 and 8,192, BWAS with 256 parents per batch and priority $0.8g-v$, and fixed-order and ordered hybrids at width 1,024. BWAS adapts the DeepCubeA search to identical frozen weights [3]. A supplementary symbolic arm matches the hybrids' TT and root-symmetry settings to isolate the incumbent's effect. Regime order within each case is seeded. No target-side run was executed from this environment.
+
+Outputs include case/state identity, paths, both replay outcomes, $[L,U]$, directly timed search and process costs, RSS and peak CUDA allocation/reservation. A receipt records all completed and interrupted native contours, canonical and PDB pruning counts, TT hits, ordering bytes and a deterministic visit signature. An independent invocation can re-execute each logged contour using the saved visit count, check the trajectory and endpoint arithmetic, and replay a second fixed-order exclusion without the TT. CPU regeneration reproduced the two complete CUDA PDB SHA-256 digests. A separate cubie BFS enumerated and geometrically replayed all 3,502 states through depth three. The proof regression exercised 144 combinations of state, ordering, and TT capacity, and rejected an altered lower endpoint. All reference words and fresh benchmark trials are kept in separate files.
+
+{\small [1] T. Rokicki et al., Cube20 project, \url{https://cube20.org/}. See also \url{https://doi.org/10.1137/120867366}.\\
+{}[2] Cube20, ordinary quarter-turn metric, \url{https://www.cube20.org/qtm/}.\\
+{}[3] F. Agostinelli et al., \emph{Nature Machine Intelligence} 1 (2019), 356--363, \url{https://doi.org/10.1038/s42256-019-0070-z}. Reference implementation: \url{https://github.com/forestagostinelli/DeepCubeA}.}
+\end{document}

@@ -1,0 +1,52 @@
+{
+  "case": "chapter1_005",
+  "state": "0602000301040705010000000101010204020305000b090601070a0800000001000000010000010101",
+  "mode": "archived_incumbent_fresh_policy_cpu",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "seconds_cap": 60,
+  "search_seconds": 0.0020736520000355085,
+  "proof": {
+    "root_probes": [
+      [
+        8,
+        5,
+        8,
+        5
+      ]
+    ],
+    "initial_incumbent": [
+      "B",
+      "R'",
+      "U",
+      "L'",
+      "D",
+      "L2",
+      "U2",
+      "R'"
+    ],
+    "tt_slots": 65536,
+    "orders_hex": "",
+    "native_sha256": "fee18931961f35053d4943e896d78ee2b06185e8bd8d62631332c98883896fca",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [],
+    "lower": 8,
+    "upper": 8,
+    "solution": [
+      "B",
+      "R'",
+      "U",
+      "L'",
+      "D",
+      "L2",
+      "U2",
+      "R'"
+    ],
+    "optimal": true
+  },
+  "peak_rss_bytes": 571469824,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0
+}

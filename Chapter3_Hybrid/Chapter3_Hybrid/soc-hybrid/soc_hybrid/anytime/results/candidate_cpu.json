@@ -1,0 +1,129 @@
+{
+  "state": "02070501060304000002000100000000000302060705090104080a0b00000001000000000100000000",
+  "case": "deep_22_17",
+  "mode": "candidate_cpu_dual_yaw",
+  "proof": {
+    "root_probes": [
+      [
+        10,
+        6,
+        10,
+        7
+      ],
+      [
+        10,
+        7,
+        10,
+        6
+      ],
+      [
+        10,
+        8,
+        10,
+        7
+      ],
+      [
+        10,
+        6,
+        10,
+        8
+      ]
+    ],
+    "initial_incumbent": null,
+    "tt_slots": 65536,
+    "orders_hex": "",
+    "native_sha256": "fee18931961f35053d4943e896d78ee2b06185e8bd8d62631332c98883896fca",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 10,
+        "outcome": "exhausted",
+        "seconds": 0.0017654399998718873,
+        "nodes": 802,
+        "pdb_cut": 743,
+        "tt_cut": 0,
+        "canonical_cut": 261,
+        "expanded": 59,
+        "leaf": 0,
+        "trace": 11706420916524041724,
+        "solution": null
+      },
+      {
+        "bound": 11,
+        "outcome": "exhausted",
+        "seconds": 0.012088524000319012,
+        "nodes": 20263,
+        "pdb_cut": 18755,
+        "tt_cut": 0,
+        "canonical_cut": 6882,
+        "expanded": 1508,
+        "leaf": 0,
+        "trace": 16704473487264519168,
+        "solution": null
+      },
+      {
+        "bound": 12,
+        "outcome": "exhausted",
+        "seconds": 0.14084457300032227,
+        "nodes": 327820,
+        "pdb_cut": 303372,
+        "tt_cut": 10,
+        "canonical_cut": 112065,
+        "expanded": 24438,
+        "leaf": 0,
+        "trace": 10343374407293659023,
+        "solution": null
+      },
+      {
+        "bound": 13,
+        "outcome": "exhausted",
+        "seconds": 2.0002717560000747,
+        "nodes": 4709167,
+        "pdb_cut": 4356684,
+        "tt_cut": 566,
+        "canonical_cut": 1625340,
+        "expanded": 351917,
+        "leaf": 0,
+        "trace": 12357303346186247688,
+        "solution": null
+      },
+      {
+        "bound": 14,
+        "outcome": "exhausted",
+        "seconds": 37.214909674999944,
+        "nodes": 63358447,
+        "pdb_cut": 58611260,
+        "tt_cut": 7220,
+        "canonical_cut": 21960942,
+        "expanded": 4739966,
+        "leaf": 1,
+        "trace": 5789407981213160535,
+        "solution": null
+      },
+      {
+        "bound": 15,
+        "outcome": "interrupted",
+        "seconds": 20.627193760999944,
+        "nodes": 55350663,
+        "pdb_cut": 51199571,
+        "tt_cut": 6390,
+        "canonical_cut": 19253886,
+        "expanded": 4144701,
+        "leaf": 1,
+        "trace": 15812349095158288773,
+        "solution": null
+      }
+    ],
+    "lower": 15,
+    "upper": null,
+    "solution": null,
+    "optimal": false
+  },
+  "search_seconds": 60.000755121999646,
+  "peak_rss_bytes": 227328000,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0
+}

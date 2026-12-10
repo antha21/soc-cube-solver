@@ -1,0 +1,168 @@
+{
+  "mode": "hybrid_ordered",
+  "state": "0501000602070403010000000102010103090a01000504080206070b00000001010000010001000003",
+  "solution": [
+    "L",
+    "U",
+    "L'",
+    "F2",
+    "D2",
+    "R",
+    "D'",
+    "L",
+    "F",
+    "D",
+    "R'",
+    "F"
+  ],
+  "upper": 12,
+  "lower": 12,
+  "optimal": true,
+  "proof": {
+    "root_probes": [
+      [
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        7
+      ],
+      [
+        8,
+        8,
+        8,
+        7
+      ],
+      [
+        8,
+        8,
+        8,
+        8
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": [
+      "L",
+      "U",
+      "L'",
+      "F2",
+      "D2",
+      "R",
+      "D'",
+      "L",
+      "F",
+      "D",
+      "R'",
+      "F"
+    ],
+    "tt_slots": 65536,
+    "orders_hex": "06070d0c1102050f100800010e0b09030a040d0c060701020008050903100b0e0a0f0411090a0e0b01000d06021005030c080f110704100b0f0006110708050902010a030e0c0d0406100705040802010d00090e0b030a0f0c110406031007050002090801110b0d0a0c0e0f070806110d100b090203000a0e04010f0c05020006100d0e0501041108030f09070b0a0c0200050d0410030c080b0f0e01110906070a08070006010203100b0d0a090f04110c050e070b060a0d090111040c0e0805100f020300020d070a00090e06010c080b0f0511040310090c07060d0e08100b0a04030f11010500020c11050408031007010602090b0f0e0d000a0501030802040b0611000f100a09070e0c0d01000e0d0c02050603070b080f0a041110090d02110c100f010605080b070e000a0904030d0c031005110f0102080b00040609070e0a0c070d0f1105061008010309020b0e04000a",
+    "native_sha256": "27a7b2ea32da0c5f717a6f383426074e3faa3cf149db67220c3a3397f55f1377",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 8,
+        "outcome": "exhausted",
+        "seconds": 0.0006483999313786626,
+        "nodes": 19,
+        "pdb_cut": 18,
+        "tt_cut": 0,
+        "canonical_cut": 0,
+        "expanded": 1,
+        "leaf": 0,
+        "trace": 10013095558046699354,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 9,
+        "outcome": "exhausted",
+        "seconds": 0.0007087000412866473,
+        "nodes": 181,
+        "pdb_cut": 168,
+        "tt_cut": 0,
+        "canonical_cut": 54,
+        "expanded": 13,
+        "leaf": 0,
+        "trace": 1197233569522425373,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 10,
+        "outcome": "exhausted",
+        "seconds": 0.0017227999633178115,
+        "nodes": 2332,
+        "pdb_cut": 2157,
+        "tt_cut": 0,
+        "canonical_cut": 819,
+        "expanded": 175,
+        "leaf": 0,
+        "trace": 646193933329933722,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 11,
+        "outcome": "exhausted",
+        "seconds": 0.012871999992057681,
+        "nodes": 27589,
+        "pdb_cut": 25523,
+        "tt_cut": 0,
+        "canonical_cut": 9600,
+        "expanded": 2066,
+        "leaf": 0,
+        "trace": 869858070492696015,
+        "solution": null,
+        "credited": true
+      }
+    ],
+    "lower": 12,
+    "upper": 12,
+    "solution": [
+      "L",
+      "U",
+      "L'",
+      "F2",
+      "D2",
+      "R",
+      "D'",
+      "L",
+      "F",
+      "D",
+      "R'",
+      "F"
+    ],
+    "optimal": true
+  },
+  "search_seconds": 0.6565566000062972,
+  "wall_cap_seconds": 60.0,
+  "cap_overrun_seconds": 0.0,
+  "first_verified_seconds": 0.5914666000753641,
+  "initialization_seconds": 2.432664899970405,
+  "worker_seconds": 3.0893905999837443,
+  "neural_search_seconds": 0.5914666000753641,
+  "ordering_seconds": 0.004700900055468082,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "peak_rss_bytes": 1251282944,
+  "peak_cuda_allocated_bytes": 200920064,
+  "peak_cuda_reserved_bytes": 320864256,
+  "network_evaluations": 124110,
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "device": "cuda",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_version": "2.14.1+cu126",
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "id": "chapter1_011",
+  "k": 12,
+  "process_seconds": 3.716107500018552
+}

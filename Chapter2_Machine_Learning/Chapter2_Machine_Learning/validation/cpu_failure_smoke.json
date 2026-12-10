@@ -1,0 +1,97 @@
+{
+  "schema": "soc-chapter2-benchmark-v1",
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "chapter1_cases_sha256": "08d89885caf68bf4c5687d823718d6f3ca203682232b11fd337ef485c9408ac4",
+  "evaluation_cases_sha256": "3b2f46961311f25e2f2fac5a9493295f64f338ed5833f2099c96faade2a805b7",
+  "settings": {
+    "worker": false,
+    "weights": "/workspace/scratch/fc2f4efc077b/work/Chapter2_Machine_Learning/deepcube_soc_checkpoint.pt",
+    "cases": "/workspace/scratch/fc2f4efc077b/work/Chapter2_Machine_Learning/data/cases.json",
+    "output": "/tmp/chapter2_failure_smoke.json",
+    "device": "cpu",
+    "beam_depth": 28,
+    "beam_width": 1024,
+    "eval_chunk": 4096,
+    "sims": 5000,
+    "beam_only": false,
+    "seconds": 1e-06,
+    "max_evaluations": 1,
+    "heldout_per_depth": 0,
+    "seed": 20261117,
+    "regimes": [
+      "fixed",
+      "time"
+    ],
+    "limit": 1
+  },
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "rows": [
+    {
+      "k": 4,
+      "sample": 0,
+      "scramble": "F' B' F2 L'",
+      "case_id": "chapter1_000",
+      "dataset": "chapter1",
+      "regime": "fixed",
+      "status": "unsolved",
+      "solution": null,
+      "solution_length": null,
+      "independent_replay": null,
+      "initialization_wall_seconds": 2.3118895130000965,
+      "search_wall_seconds": 0.005210820000002059,
+      "evaluated_states": 1,
+      "method": null,
+      "reason": "evaluation_budget",
+      "optimality_certified": false,
+      "cap_overrun_seconds": null,
+      "peak_rss_bytes": 379666432,
+      "peak_cuda_allocated_bytes": null,
+      "peak_cuda_reserved_bytes": null,
+      "worker_wall_seconds": 2.317523317999985,
+      "torch_version": "2.15.0+cpu",
+      "device": "cpu",
+      "gpu_name": null,
+      "process_wall_seconds": 2.6353370690001157
+    },
+    {
+      "k": 4,
+      "sample": 0,
+      "scramble": "F' B' F2 L'",
+      "case_id": "chapter1_000",
+      "dataset": "chapter1",
+      "regime": "time",
+      "status": "unsolved",
+      "solution": null,
+      "solution_length": null,
+      "independent_replay": null,
+      "initialization_wall_seconds": 1.450016825000148,
+      "search_wall_seconds": 0.00011292099998172489,
+      "evaluated_states": 0,
+      "method": null,
+      "reason": "time_budget",
+      "optimality_certified": false,
+      "cap_overrun_seconds": 0.00011192099998172489,
+      "peak_rss_bytes": 379691008,
+      "peak_cuda_allocated_bytes": null,
+      "peak_cuda_reserved_bytes": null,
+      "worker_wall_seconds": 1.4503085460000875,
+      "torch_version": "2.15.0+cpu",
+      "device": "cpu",
+      "gpu_name": null,
+      "process_wall_seconds": 1.8070814299999256
+    }
+  ],
+  "total_wall_seconds": 4.44403113899989,
+  "sum_trial_wall_seconds": 4.442418499000041,
+  "summary": {
+    "fixed": {
+      "trials": 1,
+      "solved": 0
+    },
+    "time": {
+      "trials": 1,
+      "solved": 0
+    }
+  }
+}

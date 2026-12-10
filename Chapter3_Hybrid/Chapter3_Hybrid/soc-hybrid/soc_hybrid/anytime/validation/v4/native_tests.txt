@@ -1,0 +1,4 @@
+0 1
+1 18
+2 243
+PASS: pre-pass CUDA bypass, native CPU continuation, inverse-word replay, 243 canonical prefixes per side, TT epoch isolation, disabled boundary filter, forged lower-bound rejection.

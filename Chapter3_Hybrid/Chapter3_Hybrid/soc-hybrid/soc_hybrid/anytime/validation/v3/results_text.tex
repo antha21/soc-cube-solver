@@ -1,0 +1,72 @@
+\clearpage
+\section{Paired benchmark: Chapters I, II and the original hybrid}
+Each depth contains five of the 35 shared states. $K$ denotes generating length. Length averages use solutions. Mean search and summed process times include unsuccessful trials. RSS and CUDA entries are maxima in MiB; A/R denotes allocated/reserved. Visits are summed IDA* calls in millions. Dashes indicate unavailable or inapplicable observations. III Fixed is V1 with fixed child order.
+\input{\tables/historical}
+The historical 60-second rule caps search. Chapter I also imposed a 500-million-node limit. Chapter II records fresh-process wall time. Reaching a known optimal length and proving it are counted separately.
+
+\clearpage
+\section{Paired benchmark: wider beam, V2 and V3}
+\input{\tables/upgrade}
+The uploaded V2 challenge contains 15 deep paired cases and four separate Superflips. Across these 19 trials it records one native certificate, \file{chapter1_021} at 16 after 472,675,017 visits. All 18 other rows hit exactly 500,000,000 visits, with search times of 25.8--42.3 seconds. Cases 022 and 024 ended at $[15,16]$. The endpoints describe the remaining proof obligation. Combining shallow V1 certificates with a deep V2 certificate describes a portfolio across runs.
+
+\input{\tables/headline} The V3 entries here use Linux CPU inference at width 2,048, an eight-second first stage, and eight OpenMP threads. Other CPU experiments shared this host. V3 uses a fresh-process clock and reserves 1.5 seconds of 60 for serialization and return. Windows CUDA V3 measurements at width 32,768 and four seconds of optional lift transport remain outstanding. V2 and V3 count visits at different split and perimeter boundaries.
+
+\clearpage
+\section{Superflip family}
+Each $s_{\mathrm{sf},k}$ projects to the ordinary distance-20 Superflip [2]. Four explicit 20-turn marked paths replay for their respective residues. Thus every lift has exact interval $[20,20]$. Yaw about the marked axis leaves its residue unchanged. Relabeling a concrete ordinary witness and checking its up exponent supplies the four upper bounds. The Exact witness row in each panel is analytical. The Chapter I entry for residue zero is the historical 10-million-visit probe.
+\input{\tables/superflip}
+\textbf{Isolated CPU lift-transport experiment.} Two-phase search and up to three other lifts receive a 12-second allowance per state. All outputs replay from their input. This is a separate experiment from the timed matrix.
+\input{\tables/transport}
+
+\clearpage
+\section{What V3 proves on the five $K=16$ states}
+V3 completed the total-length-15 exclusion from the packed state for \emph{each} of cases 020--024. Hence $d^*\geq16$ on all five. Four have archived 16-turn paths found by state-only solvers. For case 023, inverting the 16-turn generation word supplies a positive witness after the timed study. Each path passes independent cubie and sticker replay. Consequently all five have exact distance 16. The five optimal distances are case-level mathematical results across evidence sources; the CPU V3 solver itself obtained 20 of 35 certificates within budget.
+
+\begin{center}\small\begin{tabular}{clcc}\toprule Case & One verified 16-turn witness source & V3 lower & Exact distance\\\midrule
+020 & V1 batched weighted A* & 16 & 16\\
+021 & V2 hybrid & 16 & 16\\
+022 & V2 hybrid & 16 & 16\\
+023 & Inverse construction, post-trial & 16 & 16\\
+024 & V2 hybrid & 16 & 16\\\bottomrule\end{tabular}\end{center}
+The script \file{posthoc_k16.py} joins records only after inference. The JSON lists each admissible-bound transcript and every historical solver witness used. Replaying them brings the number of known exact paired distances to at least 25 of 35. None of these five retrospectively combined results enters V3's timed certificate column.
+
+\subsection*{Contour-20 exclusions}
+A complete decision search of length 20 with no path gives $d_H(g,k)\geq21$, even if the ordinary distance of $g$ is unknown. For an ordinary distance-20 base this amounts to excluding a particular up-face exponent among \emph{all} 20-turn ordinary solutions. A witness for a different exponent is insufficient. A generating word of length 20 supplies an upper bound for its own residue.
+
+We tested the Cube20 authors' example, screened project-generated deep positions, and selected an asymmetric member of the public ordinary distance-20 catalog [4]. The initial public example has a proper rotation stabilizer of order two. The catalog sweep requires stabilizer order one. Project-generated candidates carry no presumed ordinary distance. Each row aggregates separate direct bound-20 decisions. Each CPU decision has a 60-second search allowance, six threads and a 128-MiB exact-key table. This track uses preloaded tables. Records include SHA-256 identities and individual prefix limits.
+\input{\tables/exclusions}
+Of twelve decisions, eleven timed out and one returned a replayed path. None excluded length 20. An interrupted decision supplies no distance-21 witness. The report retains the projection lower bound of 20. An improved lower bound would require a named state and an independently verified completed exclusion.
+
+\clearpage\section{Publication assessment and reproduction}
+The fiber radii, eight-turn witnesses and covering lemma support a computational mathematics note. The upper bound can be checked independently of the large census. Establishing bibliographic priority is a separate task. The engineering study establishes the V2 stopping mechanism and measures performance on fixed states. Five instances per depth and experiments developed using the paired states do not establish population-level dominance. DeepCubeA [5] studied the ordinary cube under a different evaluation protocol. Its optimal-path recovery percentages are not directly comparable to SOC certificate rates.
+
+For a systems paper, freeze V3 before collecting a fresh blinded holdout, repeat timed runs in several orders on the same hardware, and ablate lift transport, the reverse join and the wider beam under the same end-to-end clock. Report paired length differences, time to each certified bound, and gaps $U-L$. On 35 trials, $27/35=77.14\%$ is the first count meeting the 75\% target; $26/35=74.29\%$.
+
+\subsection*{Reproduction and audit records}
+The Windows runner builds C++17/OpenMP with MSVC, checks the frozen inputs, reuses a matching $B_7$, builds the pinned boundary filter if needed, and validates paths and completed contours. Its default evaluates all 35 paired states and four Superflips. The challenge option selects 15 deep paired states and four Superflips. The dated archive preserves the protocol, trial rows, proof logs, comparison JSON and SHA-256 manifest. The mathematical upper-bound verifier requires only standard Python.
+
+\begingroup\small
+\begin{tabular}{@{}ll@{}}\toprule Object & SHA-256 (concatenate each pair of lines)\\\midrule
+ADI checkpoint & \texttt{dc17dc1f98f512aeee97e735bd7db6c5}\\
+&\texttt{ba663af16d3d1e68d0f55d0aecf571f0}\\
+Corner plus center & \texttt{7ef556b457ccaa24f3afb618c2a5bee2}\\
+&\texttt{aa32c90ee93d4365d5402e38c0aaeec6}\\
+Six edges &\texttt{a17c2e113cdc363eb69578969ffa8424}\\
+&\texttt{ca58cc3361dce18dd37945d279d15d42}\\
+$B_7$ &\texttt{ae27a04ec136c75573d863dc89106499}\\
+&\texttt{94da58623b7252a009cfc50163687dbf}\\
+$B_8$ boundary &\texttt{ea10ed90a96d7282b20b0a28a57d8053}\\
+&\texttt{5b9bc4ba54caaf819fbd5bbc4d13f5e4}\\\bottomrule
+\end{tabular}\endgroup
+
+\file{validation/v3/} contains the witnesses, census rerun and tests. \file{runs/} separates original Windows V1/V2, CPU reference, targeted CPU experiments and future Windows results. Native build hashes identify execution environments. Both split ZIPs can be extracted into one directory.
+\subsection*{References}
+[1] T. Rokicki, H. Kociemba, M. Davidson and J. Dethridge, The Diameter of the Rubik's Cube Group Is Twenty, \emph{SIAM Review} 56 (2014), 645--670. \url{https://doi.org/10.1137/140973499}.
+
+[2] T. Rokicki, H. Kociemba, M. Davidson and J. Dethridge, \emph{God's Number is 20}. Ordinary HTM and Superflip history. \url{https://cube20.org/}.
+
+[3] H. Kociemba, \emph{The Two-Phase Algorithm}. Subgroup coordinates and search. \url{https://kociemba.org/twophase}.
+
+[4] Cube20 project, \emph{Known Distance-20 Positions in the Half-Turn Metric}. July 2025 catalog and ten-position sample. \url{https://www.cube20.org/distance20s/}.
+
+[5] F. Agostinelli, S. McAleer, A. Shmakov and P. Baldi, Solving the Rubik's cube with deep reinforcement learning and search, \emph{Nature Machine Intelligence} 1 (2019), 356--363. \url{https://doi.org/10.1038/s42256-019-0070-z}.

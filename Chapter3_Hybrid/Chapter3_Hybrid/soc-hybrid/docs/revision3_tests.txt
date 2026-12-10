@@ -1,0 +1,5 @@
+Updated native extension built with GNU C++ 13.3.0.
+Command: SOC_CHECKPOINT=<supplied checkpoint> OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m pytest tests -q
+Result: 17 passed in 8.10s
+CPU replay: 60/60 supplied K=0,4,8 cases solved; raw data in revision3_cpu_replay.json.
+GPU generation and Windows PowerShell execution not available in this environment.

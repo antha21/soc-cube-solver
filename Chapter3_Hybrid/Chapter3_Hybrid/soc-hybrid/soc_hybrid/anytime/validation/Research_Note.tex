@@ -1,0 +1,81 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,tabularx,xcolor,microtype,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue!60!black,linkcolor=black}
+\pagestyle{plain}\setlength{\parindent}{0pt}\setlength{\parskip}{0.48em}
+\newcommand{\SOC}{\mathrm{SOC}}
+\begin{document}
+{\small SOC CUBE RESEARCH PROJECT \hfill CHAPTER III SUPPLEMENT}\\[1em]
+{\LARGE\bfseries A 30-turn upper bound for the\\ single-oriented-center cube}\\[0.45em]
+{\large A constructive proof and an exact radius-seven census}
+
+\textbf{Setting.} The cube has one arrow on the $U$ center. Each of the 18 ordinary quarter, inverse-quarter, and half face turns costs one. Write $H=G\times\mathbb Z_4$, with $G$ the ordinary cubie group. A word lifts to the cubie transformation together with its signed $U$ exponent modulo four. The word metric uses these physical generators. Let $z$ denote a pure unit center twist.
+
+\textbf{Theorem.} In this metric, $20\leq\operatorname{diam}(H)\leq30$.
+
+\textbf{Certificate.} For each of 7,616 pairs $(t,k)$, the archive supplies a word $v$ of length at most 13. Here $t$ is an ordered triple of moves and $k\in\{1,3\}$. The ordinary sticker permutations of $v$ and $t$ agree, and their $U$ exponents differ by $k$. Call such a triple covered for $k$. The checker also verifies pure center correction words of lengths 14, 10, and 14 for residues 1, 2, and 3.
+
+\textbf{Coverage lemma.} For either odd $k$, every ordinary shortest word of length at least seven contains a triple covered for $k$.
+
+\emph{Proof.} A shortest word cannot contain neighboring turns of the same face. Three consecutive turns on one axis can also be compressed to at most two turns, since opposite faces commute. Enumerate the four-letter windows satisfying both tests. For each $k$ the checker finds exactly eight windows for which neither consecutive triple is covered. Each is of the form $abab$, where $a,b$ are half turns on different axes satisfying $(ab)^6=e$ on ordinary stickers. If every window were exceptional, overlapping windows would force the entire word to alternate between the same $a,b$. With $a^2=b^2=(ab)^6=e$, the alternating 12-step walk closes, so any of its vertices is reachable in at most six steps. This contradicts ordinary shortest length at least seven. \hfill$\square$
+
+\emph{Proof of the theorem.} Choose a shortest ordinary word for the cubies of the desired SOC state. Its length $n$ is at most 20 by Rokicki, Kociemba, Davidson, and Dethridge [1]. Let $k$ be the difference between the desired center coordinate and that word's lift. For $k=0$ the word suffices. For $k=2$ append the 10-turn correction. If $k$ is odd and $n\leq6$, appending the appropriate correction costs at most $6+14$. Otherwise the lemma supplies a covered triple. Replace it with its certified word for $k$. The cubies still agree and the new center coordinate is correct, since signed exponents add. The length is at most $n-3+13\leq30$. Projection onto $G$ gives the lower bound. \hfill$\square$
+
+\textbf{Independent reproduction.} From the update directory run \texttt{python -I verify\_diameter30.py}. The checker reads explicit words, generates face turns by rotations of 54 individual stickers, checks all substitutions, enumerates the four-letter windows, and verifies the exceptional relations. It requires only the Python standard library. The two-letter certificate supplied separately gives the simpler bound 31. The project previously recorded 34. The exact SOC diameter and publication priority for this upper bound remain open questions for this work.
+
+\newpage
+{\small SOC CUBE RESEARCH PROJECT \hfill EXACT ENUMERATION}\\[1em]
+{\Large\bfseries The reverse ball and its center fibers}
+
+The reverse BFS retained each full SOC state once. Its 16-byte slots contain an injective encoding of the 20 cubies, the marked center, and the distance. Open addressing uses a mixed hash to choose a bucket. Both key words must match. A separate traversal audited the entire table by checking the unique root, every outgoing edge from every interior state, and predecessor support at every positive distance. Closure gives coverage by induction. Descending support gives a path of the stored length, which establishes exactness together with the edge inequalities.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+Radius & SOC shell & SOC ball & One center lift & Two center lifts\\
+\midrule
+0 & 1 & 1 & 1 & 0\\
+1 & 18 & 19 & 19 & 0\\
+2 & 243 & 262 & 262 & 0\\
+3 & 3,240 & 3,502 & 3,502 & 0\\
+4 & 43,239 & 46,741 & 46,741 & 0\\
+5 & 575,024 & 621,765 & 621,533 & 116\\
+6 & 7,623,818 & 8,245,583 & 8,234,591 & 5,496\\
+7 & 100,953,138 & 109,198,721 & 108,887,525 & 155,598\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The last two columns count ordinary cubie states by the number of marked-center lifts present in the entire SOC ball. Through radius seven no fiber contains three or four lifts. The unweighted sum recovers the ordinary ball size at every radius [1]. Weighting by lift multiplicity recovers the SOC ball size. B6 occupies 256 MiB and B7 occupies 2 GiB on disk in the released format.
+
+\textbf{Exact kernel distances.} If $y=z^{-k}x$, then $x$ and $y$ have identical ordinary cubies. A shortest path of length at most 14 from $z^k$ to the identity has a midpoint $x$ with $x,y\in B_7$. Conversely, shortest paths to these two ball entries concatenate to a path from $z^k$ to the identity of length $d(x)+d(y)$. Enumerating all matching cubie fibers and taking the minimum gives
+\[
+          d(e,z)=14,\qquad d(e,z^2)=10,\qquad d(e,z^3)=14 .
+\]
+Every minimum is attained by a word independently replayed from the indicated center state. Prior work studies the related six-marked-center kernel [2]. The number of lifts in each ordinary fiber is specific to this one-mark quotient.
+
+\textbf{Native search.} For total bound $d$, an exact search needs at most $\max(0,d-7)$ forward plies before B7 decides the remaining distance. At the join the suffix may start with any generator. Canonical prefix pruning preserves a shortest representative; the reconstructed suffix is checked independently. If a node finishes at the goal earlier it supplies its own path. A negative certificate requires all root subtrees to finish under the total bound. The proof file records visits, PDB cuts, exact-ball cuts, per-root traces, dataset and binary identities. A deadline during a contour preserves the preceding certified lower bound.
+
+\newpage
+{\small SOC CUBE RESEARCH PROJECT \hfill EMPIRICAL EVIDENCE}\\[1em]
+{\Large\bfseries Workstation evidence and replication}
+
+The supplied Windows run contains 273 trials on 39 states. All 218 returned paths passed sticker and cubie replay in this review. The fixed hybrid certified all 20 paired optima with scramble lengths up to 14. Across those jointly certified cases it used 23,197,333 visits versus 61,246,338 in the archived Chapter I dual search, a 62.12\% reduction. The four fixed-hybrid Superflip lengths were 23, 27, 23, and 25. Width-8,192 beam search already achieved 23, 22, 23, and 22, an important control for the new engine.
+
+\textbf{New protocol.} A worker receives only a packed state and common solver settings. The primary GPU configuration has 60 seconds, a width-16,384 beam in each direction, up to 14 plies per direction, and eight OpenMP proof threads. The first 30 seconds are available for neural work, starting with a short fallback beam. The backward policy is evaluated relative to the target by left translation. Canonical yaw keys retain the frame needed to invert and transport each suffix. Every credited incumbent passes geometric and cubie replay inside the time budget. Initialization and whole-process times are recorded separately.
+
+\input{run_findings}
+
+\textbf{Interpretation.} The bundled 20-move witnesses for all four Superflip lifts still replay correctly. Their ordinary projection requires at least 20 moves [1,3], hence each lift has exact distance 20. These historical witnesses remain outside inference. A timed run earns a fresh 20 only by producing a new replayable path in its own output. The constructive diameter theorem on page 1 is independent of this engineering target. None of these four lifts can establish a diameter lower bound of 21.
+
+\textbf{Research context.} Exact goal perimeters predate this implementation [4]. External-memory bidirectional search has solved ordinary Superflip [5], and DeepCubeA used learned guidance for cube search [6]. The finite one-center certificate and census are the mathematical evidence here. A claim of algorithmic superiority requires matched RTX measurements on the same states, including failures, alongside the wider beam baseline.
+
+{\footnotesize
+[1] T. Rokicki, H. Kociemba, M. Davidson, and J. Dethridge. The diameter of the Rubik's cube group is twenty. \emph{SIAM J. Discrete Math.} 27 (2013), 1082--1105. \url{https://www.cube20.org/}\par
+[2] H. Kociemba. Cubes with twisted centers. \url{https://www.kociemba.org/twisted.htm}\par
+[3] M. Reid. Superflip requires 20 face turns. Cube-Lovers, January 18, 1995.\par
+[4] J. F. Dillenburg and P. C. Nelson. Perimeter search. \emph{Artificial Intelligence} 65 (1994), 165--178. DOI 10.1016/0004-3702(94)90040-X.\par
+[5] N. R. Sturtevant and J. Chen. External memory bidirectional search. IJCAI 2016. \url{https://ijcai.org/proceedings/2016/102}\par
+[6] F. Agostinelli et al. Solving the Rubik's cube with deep reinforcement learning and search. \emph{Nature Machine Intelligence} 1 (2019), 356--363.}
+\end{document}

@@ -1,0 +1,9 @@
+# Evidence provenance
+
+The directory runs/20261119-151238 is the uploaded Windows RTX 3070 run. Its summary and rows were preserved. All 273 case identities and all 218 returned paths were checked. The old certificate counts in uploaded_run_audit.json are the counts recorded in that run.
+
+The directory runs/v2_cpu_reference is a fresh experiment on the available Linux Intel Xeon CPU. CUDA and PyTorch were unavailable. The CPU worker used the exact frozen FP32 tensors via NumPy, four OpenBLAS threads, a width-128 warm start, and eight OpenMP proof threads. Every case had 60 seconds, including the 30-second neural allowance. The search timestamp, initialization time and whole process time are separate fields. Other build and audit work shared the host. Use the CPU rows as correctness and coverage evidence. Timing comparisons with the original Windows trial need the matched CUDA run.
+
+The early CPU rows used the same contour algorithm before the optional diagnostic ball-distance ABI was added. Their per-row binary hashes preserve that distinction. During CPU validation the beam gained a replay of every retained contact, including dominated contacts. Early rows had zero cross-frontier contacts. Completed exclusions and stored incumbents were checked with the final native build. Interrupted prefixes never increase the certified lower bound. The worker never imports the seed files for the diameter proof or the historical Superflip witnesses.
+
+The proof of the 30-turn bound needs only verify_diameter30.py, cover30.json.gz, and the established ordinary-cube diameter. Triple seeds provide a smaller source from which the full witness file can be regenerated. Files with B6/B7 closure counts and fiber counts report independent table validation. A reviewer can rebuild the large ball on demand.

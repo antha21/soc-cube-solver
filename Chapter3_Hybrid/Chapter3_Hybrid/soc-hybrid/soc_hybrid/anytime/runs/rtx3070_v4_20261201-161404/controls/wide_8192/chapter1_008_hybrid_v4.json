@@ -1,0 +1,196 @@
+{
+  "mode": "hybrid_v4",
+  "state": "030406000205010701010102020201020009080a0b0607020401030501000101010100010001010001",
+  "proof": {
+    "format": "SOC-anytime-v4",
+    "segments": [
+      {
+        "stage": "prepass",
+        "orientation": "forward",
+        "certificate": {
+          "root_probes": [
+            [
+              6,
+              6,
+              6,
+              8
+            ],
+            [
+              6,
+              6,
+              6,
+              8
+            ],
+            [
+              6,
+              6,
+              6,
+              8
+            ],
+            [
+              6,
+              6,
+              6,
+              8
+            ]
+          ],
+          "root_in_time": true,
+          "initial_incumbent": null,
+          "tt_slots": 0,
+          "orders_hex": "",
+          "native_sha256": "ac7e7cf20c356aed0b023be1296924eb05b74e5ab0133f53ec2a7e409176ac0b",
+          "pdb_sha256": {
+            "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+            "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+          },
+          "contours": [
+            {
+              "bound": 8,
+              "outcome": "found",
+              "solution": [
+                "R2",
+                "U'",
+                "R",
+                "F'",
+                "B",
+                "D",
+                "L'",
+                "R2"
+              ],
+              "seconds": 0.0012855000095441937,
+              "actual_threads": 8,
+              "branches": [
+                {
+                  "outcome": "found",
+                  "solution": [
+                    "R2",
+                    "U'",
+                    "R",
+                    "F'",
+                    "B",
+                    "D",
+                    "L'",
+                    "R2"
+                  ],
+                  "nodes": 12,
+                  "pdb_cut": 0,
+                  "tt_cut": 0,
+                  "canonical_cut": 0,
+                  "expanded": 1,
+                  "ball_tests": 11,
+                  "ball_cut": 10,
+                  "trace": 3464973489614705441,
+                  "filter_negative": 0,
+                  "filter_positive": 1
+                }
+              ],
+              "nodes": 12,
+              "pdb_cut": 0,
+              "tt_cut": 0,
+              "canonical_cut": 0,
+              "expanded": 1,
+              "ball_tests": 11,
+              "ball_cut": 10,
+              "filter_negative": 0,
+              "filter_positive": 1,
+              "credited": true
+            }
+          ],
+          "perimeter": {
+            "format": "SOC-V4-prefix2",
+            "radius": 7,
+            "sha256": "ae27a04ec136c75573d863dc8910649994da58623b7252a009cfc50163687dbf",
+            "threads": 8,
+            "boundary_sha256": "ea10ed90a96d7282b20b0a28a57d80535b9bc4ba54caaf819fbd5bbc4d13f5e4",
+            "tt_mib": 0,
+            "filter_enabled": true
+          },
+          "lower": 8,
+          "upper": 8,
+          "solution": [
+            "R2",
+            "U'",
+            "R",
+            "F'",
+            "B",
+            "D",
+            "L'",
+            "R2"
+          ],
+          "optimal": true
+        }
+      }
+    ],
+    "orientation_probe": null,
+    "solution": [
+      "R2",
+      "U'",
+      "R",
+      "F'",
+      "B",
+      "D",
+      "L'",
+      "R2"
+    ],
+    "upper": 8,
+    "lower": 8,
+    "optimal": true
+  },
+  "solution": [
+    "R2",
+    "U'",
+    "R",
+    "F'",
+    "B",
+    "D",
+    "L'",
+    "R2"
+  ],
+  "upper": 8,
+  "lower": 8,
+  "optimal": true,
+  "device": "cuda",
+  "backend": "native",
+  "hardware": "AMD64",
+  "torch_version": null,
+  "checkpoint_sha256": null,
+  "profile": "wide_8192",
+  "effective": {
+    "pre": 2.0,
+    "beam": 8.75,
+    "tt_mib": 2048,
+    "fp16": true,
+    "join": true,
+    "boundary": true,
+    "inverse": true,
+    "back_depth": 14,
+    "width": 8192
+  },
+  "incumbents": [
+    {
+      "source": "exact_prepass",
+      "length": 8,
+      "process_seconds": 4.713302199990721
+    }
+  ],
+  "phase": {},
+  "bidirectional": {},
+  "prepass_seconds": 0.02134399997885339,
+  "beam_seconds": 0.03494670000509359,
+  "beam_budget_seconds": 8.75,
+  "beam_overrun_seconds": 0.0,
+  "proof_stage_seconds": 0.0006797999958507717,
+  "initialization_seconds": 4.709068900003331,
+  "search_seconds": 0.05697049997979775,
+  "wall_cap_seconds": 60.0,
+  "first_verified_seconds": 4.713302199990721,
+  "peak_rss_bytes": 2927972352,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "network_evaluations": 0,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "id": "chapter1_008",
+  "k": 8,
+  "process_seconds": 4.901523599983193
+}

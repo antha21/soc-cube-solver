@@ -1,0 +1,178 @@
+{
+  "legacy_mismatching_actions": [
+    "R",
+    "R'",
+    "B",
+    "B'"
+  ],
+  "counterexamples": [
+    {
+      "move": "R",
+      "true_distance": 1,
+      "legacy_corner_pdb_value": 5
+    },
+    {
+      "move": "R'",
+      "true_distance": 1,
+      "legacy_corner_pdb_value": 5
+    },
+    {
+      "move": "B",
+      "true_distance": 1,
+      "legacy_corner_pdb_value": 5
+    },
+    {
+      "move": "B'",
+      "true_distance": 1,
+      "legacy_corner_pdb_value": 5
+    }
+  ],
+  "checkpoint": {
+    "env_version": 2,
+    "iteration": 50000,
+    "k": 20,
+    "max_k": 20
+  },
+  "input_files": {
+    "Optimizer/corner_center.pdb": {
+      "bytes": 176359681,
+      "sha256": "4d4017f1b9d491b73e3de8b21d1b9c48c55f06788afb9ca82c630627b39f695c"
+    },
+    "Optimizer/edge.pdb": {
+      "bytes": 21288961,
+      "sha256": "a394826dc48adc6eb68105a32438d5f8f26b94e7c846aa70fb23837932caf179"
+    },
+    "Optimizer/CMakeLists.txt": {
+      "bytes": 1020,
+      "sha256": "fc56c4034bc169f58ea2208acd6707f39a952e60c6ed935d3045c68711a2903c"
+    },
+    "Optimizer/submit_job.sh": {
+      "bytes": 830,
+      "sha256": "048521a3079d19df72d68239291d29004747ce30e7ef93f38016a37720f7a111"
+    },
+    "Optimizer/include/indexing.cuh": {
+      "bytes": 3251,
+      "sha256": "7a943dc92bfd0c626aeb8373657815de15602fabd030becbe3ea7825896a1af7"
+    },
+    "Optimizer/include/lehmer.hpp": {
+      "bytes": 3494,
+      "sha256": "1fe374aec78054d54ca259e0cd921131abcb2d070fc7c4a35dc2683b2904417a"
+    },
+    "Optimizer/include/common.hpp": {
+      "bytes": 4080,
+      "sha256": "368d6cb37996f5085e2783e71d5ac4117afffa5f0e729fc1d6121ae6b830126c"
+    },
+    "Optimizer/include/parser.hpp": {
+      "bytes": 2908,
+      "sha256": "e0dfef4d0b9c05f943f2ec02bfe51e896216bdcd6623ba3e54c50eef37e5b539"
+    },
+    "Optimizer/include/cube_model.hpp": {
+      "bytes": 10491,
+      "sha256": "d6d35045c3c46007b666c7672d2a78f5e1a2f8bef11ae9876d67f07893647de3"
+    },
+    "Optimizer/src/ida_star.cpp": {
+      "bytes": 3829,
+      "sha256": "6710796698b4a6fac4a2374fc5a9124434f4cd74504025a908ceae8c4ad009b2"
+    },
+    "Optimizer/src/main.cpp": {
+      "bytes": 2813,
+      "sha256": "1537536e5db6f57673dcede19405424ffbfb36f96c2c9db4e385514da402ab2d"
+    },
+    "Optimizer/src/pdb_generator.cu": {
+      "bytes": 16378,
+      "sha256": "844186999f509be0161e14c81d7be621fa576ac923050dbfecb638d521eb005f"
+    },
+    "Machine Learning Model/requirements.txt": {
+      "bytes": 37,
+      "sha256": "f236aa9c0e113fc012ed0472ec57c29b75b7bf04198f973201b4b9cae8968974"
+    },
+    "Machine Learning Model/CHANGES.md": {
+      "bytes": 3892,
+      "sha256": "bf7b5bf1d8bb1a9dea6b9eeae544e84d75917d3c438618932a0dbb3deb310871"
+    },
+    "Machine Learning Model/corner_center.pdb": {
+      "bytes": 176359681,
+      "sha256": "4d4017f1b9d491b73e3de8b21d1b9c48c55f06788afb9ca82c630627b39f695c"
+    },
+    "Machine Learning Model/edge.pdb": {
+      "bytes": 21288961,
+      "sha256": "a394826dc48adc6eb68105a32438d5f8f26b94e7c846aa70fb23837932caf179"
+    },
+    "Machine Learning Model/deepcube_soc_checkpoint.pt": {
+      "bytes": 99890171,
+      "sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0"
+    },
+    "Machine Learning Model/CMakeLists.txt": {
+      "bytes": 1020,
+      "sha256": "fc56c4034bc169f58ea2208acd6707f39a952e60c6ed935d3045c68711a2903c"
+    },
+    "Machine Learning Model/submit_job.sh": {
+      "bytes": 830,
+      "sha256": "048521a3079d19df72d68239291d29004747ce30e7ef93f38016a37720f7a111"
+    },
+    "Machine Learning Model/include/indexing.cuh": {
+      "bytes": 3251,
+      "sha256": "7a943dc92bfd0c626aeb8373657815de15602fabd030becbe3ea7825896a1af7"
+    },
+    "Machine Learning Model/include/lehmer.hpp": {
+      "bytes": 3494,
+      "sha256": "1fe374aec78054d54ca259e0cd921131abcb2d070fc7c4a35dc2683b2904417a"
+    },
+    "Machine Learning Model/include/common.hpp": {
+      "bytes": 4080,
+      "sha256": "368d6cb37996f5085e2783e71d5ac4117afffa5f0e729fc1d6121ae6b830126c"
+    },
+    "Machine Learning Model/include/parser.hpp": {
+      "bytes": 2908,
+      "sha256": "e0dfef4d0b9c05f943f2ec02bfe51e896216bdcd6623ba3e54c50eef37e5b539"
+    },
+    "Machine Learning Model/include/cube_model.hpp": {
+      "bytes": 10491,
+      "sha256": "d6d35045c3c46007b666c7672d2a78f5e1a2f8bef11ae9876d67f07893647de3"
+    },
+    "Machine Learning Model/src/ida_star.cpp": {
+      "bytes": 3829,
+      "sha256": "6710796698b4a6fac4a2374fc5a9124434f4cd74504025a908ceae8c4ad009b2"
+    },
+    "Machine Learning Model/src/main.cpp": {
+      "bytes": 2813,
+      "sha256": "1537536e5db6f57673dcede19405424ffbfb36f96c2c9db4e385514da402ab2d"
+    },
+    "Machine Learning Model/src/pdb_generator.cu": {
+      "bytes": 16378,
+      "sha256": "844186999f509be0161e14c81d7be621fa576ac923050dbfecb638d521eb005f"
+    },
+    "Machine Learning Model/deepcube/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Machine Learning Model/deepcube/solve.py": {
+      "bytes": 2491,
+      "sha256": "0c4755ce2e72f0fb0172efc92edde0adac7039b8adb57622d70de9672b38c736"
+    },
+    "Machine Learning Model/deepcube/adi_train.py": {
+      "bytes": 11392,
+      "sha256": "570abda1df0c2d7fef5e68fa1e5f3b50dda9cc44ed3b1d33278f5a46bf54b0f6"
+    },
+    "Machine Learning Model/deepcube/soc_env.py": {
+      "bytes": 8867,
+      "sha256": "b1bc0340da4094a82990c600b76fdca697f8d302dc2df166c2055696af834854"
+    },
+    "Machine Learning Model/deepcube/mcts_solver.py": {
+      "bytes": 11100,
+      "sha256": "5bcedf6601d92088896c50c71a1cafcb0a5d5c00f88c0aaa34344267408be214"
+    },
+    "Machine Learning Model/deepcube/model.py": {
+      "bytes": 3700,
+      "sha256": "90ca5bfe4d082d52b9bb94da9c446fc4f3ce8b24a66ffe46d944b82277f5bc54"
+    },
+    "Machine Learning Model/deepcube/selftest.py": {
+      "bytes": 10326,
+      "sha256": "1d5ccb5481a15aafed79a3961fb1324347b348377ec4f3824cc5f922b96cad9c"
+    },
+    "Machine Learning Model/deepcube/benchmark.py": {
+      "bytes": 3905,
+      "sha256": "71184d165665b5e3423dbbfad47fcfc91c9659c18681c11ee17894c88c4c6a68"
+    }
+  }
+}

@@ -1,0 +1,700 @@
+{
+  "beam1024": {
+    "trials": 39,
+    "errors": 0,
+    "solutions": 39,
+    "certificates": 0,
+    "total_process_seconds": 138.19685100007337,
+    "depths": {
+      "4": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 3.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "8": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 7.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "12": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 11.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "14": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 15,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "16": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 21.4,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "18": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 23.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "20": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 23.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      }
+    }
+  },
+  "beam8192": {
+    "trials": 39,
+    "errors": 0,
+    "solutions": 39,
+    "certificates": 0,
+    "total_process_seconds": 316.2419226994971,
+    "depths": {
+      "4": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 3.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "8": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 7.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "12": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 11.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "14": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 12.8,
+        "improved_vs_neural": 1,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "16": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 19.8,
+        "improved_vs_neural": 3,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "18": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 20.6,
+        "improved_vs_neural": 5,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "20": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 21.8,
+        "improved_vs_neural": 4,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      }
+    }
+  },
+  "bwas": {
+    "trials": 39,
+    "errors": 0,
+    "solutions": 22,
+    "certificates": 0,
+    "total_process_seconds": 1180.0244870997267,
+    "depths": {
+      "4": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 3.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "8": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 7.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "12": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 11.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "14": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 12.8,
+        "improved_vs_neural": 1,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "16": {
+        "observed": 5,
+        "solutions": 2,
+        "certified": 0,
+        "mean_length_solved": 16,
+        "improved_vs_neural": 1,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "18": {
+        "observed": 5,
+        "solutions": 0,
+        "certified": 0,
+        "mean_length_solved": null,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "20": {
+        "observed": 5,
+        "solutions": 0,
+        "certified": 0,
+        "mean_length_solved": null,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      }
+    }
+  },
+  "dual": {
+    "trials": 39,
+    "errors": 0,
+    "solutions": 20,
+    "certificates": 20,
+    "total_process_seconds": 1187.1680612998316,
+    "depths": {
+      "4": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 3.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_000",
+          "chapter1_001",
+          "chapter1_002",
+          "chapter1_003",
+          "chapter1_004"
+        ],
+        "ida_visits": 188,
+        "archived_dual_visits": 188,
+        "reduction_percent": 0.0
+      },
+      "8": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 7.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_005",
+          "chapter1_006",
+          "chapter1_007",
+          "chapter1_008",
+          "chapter1_009"
+        ],
+        "ida_visits": 840,
+        "archived_dual_visits": 840,
+        "reduction_percent": 0.0
+      },
+      "12": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 11.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_010",
+          "chapter1_011",
+          "chapter1_012",
+          "chapter1_013",
+          "chapter1_014"
+        ],
+        "ida_visits": 617318,
+        "archived_dual_visits": 617318,
+        "reduction_percent": 0.0
+      },
+      "14": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 12.8,
+        "improved_vs_neural": 1,
+        "jointly_certified_cases": [
+          "chapter1_015",
+          "chapter1_016",
+          "chapter1_017",
+          "chapter1_018",
+          "chapter1_019"
+        ],
+        "ida_visits": 60627992,
+        "archived_dual_visits": 60627992,
+        "reduction_percent": 0.0
+      },
+      "16": {
+        "observed": 5,
+        "solutions": 0,
+        "certified": 0,
+        "mean_length_solved": null,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "18": {
+        "observed": 5,
+        "solutions": 0,
+        "certified": 0,
+        "mean_length_solved": null,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "20": {
+        "observed": 5,
+        "solutions": 0,
+        "certified": 0,
+        "mean_length_solved": null,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      }
+    }
+  },
+  "dual_tt": {
+    "trials": 39,
+    "errors": 0,
+    "solutions": 20,
+    "certificates": 20,
+    "total_process_seconds": 1187.8658489999361,
+    "depths": {
+      "4": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 3.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_000",
+          "chapter1_001",
+          "chapter1_002",
+          "chapter1_003",
+          "chapter1_004"
+        ],
+        "ida_visits": 188,
+        "archived_dual_visits": 188,
+        "reduction_percent": 0.0
+      },
+      "8": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 7.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_005",
+          "chapter1_006",
+          "chapter1_007",
+          "chapter1_008",
+          "chapter1_009"
+        ],
+        "ida_visits": 821,
+        "archived_dual_visits": 840,
+        "reduction_percent": 2.261904761904765
+      },
+      "12": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 11.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_010",
+          "chapter1_011",
+          "chapter1_012",
+          "chapter1_013",
+          "chapter1_014"
+        ],
+        "ida_visits": 617234,
+        "archived_dual_visits": 617318,
+        "reduction_percent": 0.013607249424119061
+      },
+      "14": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 12.8,
+        "improved_vs_neural": 1,
+        "jointly_certified_cases": [
+          "chapter1_015",
+          "chapter1_016",
+          "chapter1_017",
+          "chapter1_018",
+          "chapter1_019"
+        ],
+        "ida_visits": 60532067,
+        "archived_dual_visits": 60627992,
+        "reduction_percent": 0.1582189956084945
+      },
+      "16": {
+        "observed": 5,
+        "solutions": 0,
+        "certified": 0,
+        "mean_length_solved": null,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "18": {
+        "observed": 5,
+        "solutions": 0,
+        "certified": 0,
+        "mean_length_solved": null,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "20": {
+        "observed": 5,
+        "solutions": 0,
+        "certified": 0,
+        "mean_length_solved": null,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      }
+    }
+  },
+  "hybrid_fixed": {
+    "trials": 39,
+    "errors": 0,
+    "solutions": 39,
+    "certificates": 20,
+    "total_process_seconds": 1276.831125900033,
+    "depths": {
+      "4": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 3.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_000",
+          "chapter1_001",
+          "chapter1_002",
+          "chapter1_003",
+          "chapter1_004"
+        ],
+        "ida_visits": 0,
+        "archived_dual_visits": 188,
+        "reduction_percent": 100.0
+      },
+      "8": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 7.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_005",
+          "chapter1_006",
+          "chapter1_007",
+          "chapter1_008",
+          "chapter1_009"
+        ],
+        "ida_visits": 34,
+        "archived_dual_visits": 840,
+        "reduction_percent": 95.95238095238095
+      },
+      "12": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 11.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_010",
+          "chapter1_011",
+          "chapter1_012",
+          "chapter1_013",
+          "chapter1_014"
+        ],
+        "ida_visits": 110141,
+        "archived_dual_visits": 617318,
+        "reduction_percent": 82.15814215687863
+      },
+      "14": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 12.8,
+        "improved_vs_neural": 1,
+        "jointly_certified_cases": [
+          "chapter1_015",
+          "chapter1_016",
+          "chapter1_017",
+          "chapter1_018",
+          "chapter1_019"
+        ],
+        "ida_visits": 23087158,
+        "archived_dual_visits": 60627992,
+        "reduction_percent": 61.91996924456941
+      },
+      "16": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 21.4,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "18": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 23.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "20": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 23.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      }
+    }
+  },
+  "hybrid_ordered": {
+    "trials": 39,
+    "errors": 0,
+    "solutions": 39,
+    "certificates": 20,
+    "total_process_seconds": 1286.0561635011109,
+    "depths": {
+      "4": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 3.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_000",
+          "chapter1_001",
+          "chapter1_002",
+          "chapter1_003",
+          "chapter1_004"
+        ],
+        "ida_visits": 0,
+        "archived_dual_visits": 188,
+        "reduction_percent": 100.0
+      },
+      "8": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 7.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_005",
+          "chapter1_006",
+          "chapter1_007",
+          "chapter1_008",
+          "chapter1_009"
+        ],
+        "ida_visits": 34,
+        "archived_dual_visits": 840,
+        "reduction_percent": 95.95238095238095
+      },
+      "12": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 11.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [
+          "chapter1_010",
+          "chapter1_011",
+          "chapter1_012",
+          "chapter1_013",
+          "chapter1_014"
+        ],
+        "ida_visits": 110141,
+        "archived_dual_visits": 617318,
+        "reduction_percent": 82.15814215687863
+      },
+      "14": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 5,
+        "mean_length_solved": 12.8,
+        "improved_vs_neural": 1,
+        "jointly_certified_cases": [
+          "chapter1_015",
+          "chapter1_016",
+          "chapter1_017",
+          "chapter1_018",
+          "chapter1_019"
+        ],
+        "ida_visits": 49328568,
+        "archived_dual_visits": 60627992,
+        "reduction_percent": 18.63730535558559
+      },
+      "16": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 21.4,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "18": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 23.6,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      },
+      "20": {
+        "observed": 5,
+        "solutions": 5,
+        "certified": 0,
+        "mean_length_solved": 23.8,
+        "improved_vs_neural": 0,
+        "jointly_certified_cases": [],
+        "ida_visits": 0,
+        "archived_dual_visits": 0,
+        "reduction_percent": null
+      }
+    }
+  }
+}

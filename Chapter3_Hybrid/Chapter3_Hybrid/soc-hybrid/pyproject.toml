@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel", "pybind11>=2.12,<4"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soc-hybrid"
+version = "0.3.0"
+description = "Version-checked native symbolic / neural SOC cube solver"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "torch>=2.6", "psutil>=5.9"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+soc-hybrid = "soc_hybrid.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["soc_hybrid*", "deepcube*"]
+
+[tool.setuptools.package-data]
+"soc_hybrid.anytime" = ["*.pt", "*.json", "*.ps1", "*.md", "CMakeLists.txt", "native/*.cpp", "native/*.hpp", "native/include/*", "pdb-v2/*.pdb", "evidence/*.json", "build/*.so", "build/Release/*.dll", "results/superflip_certificates.json"]

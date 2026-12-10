@@ -1,0 +1,102 @@
+{
+  "mode": "hybrid_v3",
+  "state": "02050401000306070200000102010000090005020408060701030a0b01000000000100000101000003",
+  "proof": {
+    "root_probes": [
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": [
+      "U'",
+      "F'",
+      "U2",
+      "F2"
+    ],
+    "tt_slots": 0,
+    "orders_hex": "",
+    "native_sha256": "2a7a4787dcd4a3943d1aa40e61e83546f41bd9884f8a4722b02b0937bd8449c0",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [],
+    "perimeter": {
+      "format": "SOC-V3-prefix2",
+      "radius": 7,
+      "sha256": "ae27a04ec136c75573d863dc8910649994da58623b7252a009cfc50163687dbf",
+      "threads": 8,
+      "boundary_sha256": "ea10ed90a96d7282b20b0a28a57d80535b9bc4ba54caaf819fbd5bbc4d13f5e4",
+      "tt_mib": 512
+    },
+    "lower": 4,
+    "upper": 4,
+    "solution": [
+      "U'",
+      "F'",
+      "U2",
+      "F2"
+    ],
+    "optimal": true
+  },
+  "device": "cpu",
+  "hardware": "x86_64",
+  "backend": "native",
+  "search_seconds": 0.0030513169995174394,
+  "process_origin_seconds": 5342.880285956,
+  "initialization_seconds": 4.559316584000044,
+  "wall_cap_seconds": 60.0,
+  "search_deadline_seconds": 58.5,
+  "first_verified_seconds": 4.560168398999849,
+  "stage1_seconds": 0.0010645929996826453,
+  "incumbents": [
+    [
+      "exact_root_ball",
+      4
+    ]
+  ],
+  "bidirectional": {},
+  "phase_visits": 0,
+  "network_evaluations": 0,
+  "peak_rss_bytes": 3446550528,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "torch_version": null,
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "lower": 4,
+  "upper": 4,
+  "solution": [
+    "U'",
+    "F'",
+    "U2",
+    "F2"
+  ],
+  "optimal": true,
+  "id": "chapter1_003",
+  "k": 4,
+  "process_seconds": 4.650697144999867
+}

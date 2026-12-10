@@ -1,0 +1,3 @@
+PASS: four independently replayed marked lifts of one ordinary position within eight turns.
+Given ordinary HTM diameter 20, every SOC state has a path of length at most 28.
+PASS: pure-center generator, 24 proper rotations, four Superflip residues and four archived length-20 sticker/cubie replays.

@@ -1,0 +1,15 @@
+{
+  "run": "20261119-151238",
+  "trials": 273,
+  "replayed_paths": 218,
+  "case_hash": "35a35d3cd3acb34861c0f13c8035f5a110ffdc91527cfa5b99e7120caf3127e4",
+  "native_certificates_as_reported": {
+    "dual": 20,
+    "beam1024": 0,
+    "beam8192": 0,
+    "bwas": 0,
+    "hybrid_fixed": 20,
+    "hybrid_ordered": 20,
+    "dual_tt": 20
+  }
+}

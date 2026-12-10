@@ -1,0 +1,1 @@
+{"covered": 864, "longest_lift": 13, "diameter_upper": 31}

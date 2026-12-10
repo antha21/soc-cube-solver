@@ -1,0 +1,26 @@
+{
+  "schema": "soc-chapter1-pdb-v2",
+  "env_version": 2,
+  "metric": "HTM",
+  "status": "failed",
+  "created_utc": "20261117T000532_872376Z",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "settings": {
+    "bin_dir": "build\\Release",
+    "samples": 5,
+    "depths": [
+      4,
+      8,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "seconds": 60.0,
+    "nodes": 10000000,
+    "max_depth": 24
+  },
+  "error": "Frozen source changed: Run-Chapter1.ps1"
+}

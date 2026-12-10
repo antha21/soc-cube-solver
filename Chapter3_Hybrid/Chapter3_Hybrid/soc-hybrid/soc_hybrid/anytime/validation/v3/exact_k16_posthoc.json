@@ -1,0 +1,334 @@
+[
+  {
+    "id": "chapter1_020",
+    "state": "02010305060007040100020200020002000b030709020601050a080400010101000001010001000001",
+    "exact_distance": 16,
+    "exclusion_path": "runs/v3_cpu_reference/chapter1_020_hybrid_v3.json",
+    "exclusion_sha256": "411e45271d810c7725640dd91869e008e3b98e74c553b18a62b784d61ec2c258",
+    "state_only_prior_solutions": [
+      {
+        "source": "runs/20261119-151238/chapter1_020_bwas.json",
+        "source_sha256": "708aa4b9200cdfc6e2a5466b1572a5a39ffb26b4fdc3dcd1b0a9fea6416cbb0d",
+        "solution": [
+          "B",
+          "R2",
+          "F2",
+          "B",
+          "L'",
+          "U",
+          "D",
+          "F'",
+          "D",
+          "U'",
+          "B'",
+          "U2",
+          "F'",
+          "L'",
+          "D'",
+          "U"
+        ]
+      }
+    ],
+    "offline_inverse_construction": [
+      "B",
+      "R2",
+      "B",
+      "F2",
+      "L'",
+      "D",
+      "U",
+      "F'",
+      "D",
+      "U'",
+      "B'",
+      "U2",
+      "F'",
+      "L'",
+      "D'",
+      "U"
+    ]
+  },
+  {
+    "id": "chapter1_021",
+    "state": "020307010406050001000200000201000204030b0a0506070109080001000001010000010000010101",
+    "exact_distance": 16,
+    "exclusion_path": "runs/v3_cpu_reference/chapter1_021_hybrid_v3.json",
+    "exclusion_sha256": "b16d664786ce5acb9ab5ee4fad5115e95cb5295e5890f7d4f045e79c8acd35d6",
+    "state_only_prior_solutions": [
+      {
+        "source": "runs/rtx3070_v2_20261121-180147/chapter1_021_hybrid_v2.json",
+        "source_sha256": "69b6eecec246cb8d0b13f18a27fff3c57c82befe290238e2bf1d76265f66b03f",
+        "solution": [
+          "L2",
+          "D2",
+          "R'",
+          "F2",
+          "B2",
+          "U2",
+          "R2",
+          "D'",
+          "F2",
+          "B",
+          "D",
+          "R'",
+          "U2",
+          "B'",
+          "U'",
+          "D'"
+        ]
+      }
+    ],
+    "offline_inverse_construction": [
+      "L2",
+      "D2",
+      "R'",
+      "B2",
+      "F2",
+      "U2",
+      "R2",
+      "D'",
+      "B",
+      "F2",
+      "D",
+      "R'",
+      "U2",
+      "B'",
+      "U'",
+      "D'"
+    ]
+  },
+  {
+    "id": "chapter1_022",
+    "state": "05060307000102040001000000010001020a0107030005090806040b00010001000000010001000003",
+    "exact_distance": 16,
+    "exclusion_path": "runs/v3_cpu_reference/chapter1_022_hybrid_v3.json",
+    "exclusion_sha256": "5fcc559ef34c1647de3091a08c136a16c85f2723964638dda7c1ab9a2ec8bb9d",
+    "state_only_prior_solutions": [
+      {
+        "source": "runs/rtx3070_v2_20261121-180147/chapter1_022_hybrid_v2.json",
+        "source_sha256": "b8302ccc7bd47f8b2915eef3801c040f801fba9e1d23feec64ed3d8bf5c6e046",
+        "solution": [
+          "U",
+          "F",
+          "B",
+          "R2",
+          "F'",
+          "U",
+          "L2",
+          "F2",
+          "B'",
+          "U",
+          "D'",
+          "F2",
+          "U2",
+          "R",
+          "B",
+          "R'"
+        ]
+      }
+    ],
+    "offline_inverse_construction": [
+      "U",
+      "B",
+      "F",
+      "R2",
+      "F'",
+      "U",
+      "L2",
+      "F2",
+      "B'",
+      "D'",
+      "U",
+      "F2",
+      "U2",
+      "R",
+      "B",
+      "R'"
+    ]
+  },
+  {
+    "id": "chapter1_023",
+    "state": "0304070600010502010100020202000100040b0209030a010605070801010000010100000001010003",
+    "exact_distance": 16,
+    "exclusion_path": "runs/v3_cpu_reference/chapter1_023_hybrid_v3.json",
+    "exclusion_sha256": "c607b749dbe1a93a2d53435c18ab40cbb91049a3901bb54313fd0e1fc8b6b2ea",
+    "state_only_prior_solutions": [],
+    "offline_inverse_construction": [
+      "L",
+      "B2",
+      "F",
+      "D",
+      "U2",
+      "F2",
+      "D2",
+      "B'",
+      "D'",
+      "R2",
+      "L",
+      "F2",
+      "R'",
+      "B",
+      "U'",
+      "F'"
+    ]
+  },
+  {
+    "id": "chapter1_024",
+    "state": "060200070501030400020000000001000a0901070003040208050b0601010000010100000000010100",
+    "exact_distance": 16,
+    "exclusion_path": "runs/v3_cpu_reference/chapter1_024_hybrid_v3.json",
+    "exclusion_sha256": "d53dca4167c6354a8ff3cd3c03b64a365619bcd19b465e7ea0b3e70fdcacd929",
+    "state_only_prior_solutions": [
+      {
+        "source": "runs/20261119-151238/chapter1_024_beam1024.json",
+        "source_sha256": "e22236e5a3797e08d669b0a96d6b92da79c29bc4ec9fd93ba7512ee1f29795d4",
+        "solution": [
+          "R",
+          "B",
+          "R'",
+          "L2",
+          "B",
+          "U",
+          "F2",
+          "D'",
+          "B",
+          "F",
+          "D'",
+          "L'",
+          "U'",
+          "D",
+          "F",
+          "B2"
+        ]
+      },
+      {
+        "source": "runs/20261119-151238/chapter1_024_beam8192.json",
+        "source_sha256": "1963491fd9ca51b792665e8a3b70fe14ce29ed2fa9afc867184edd22e4c4e1b4",
+        "solution": [
+          "R",
+          "B",
+          "L2",
+          "R'",
+          "B",
+          "U",
+          "F2",
+          "D'",
+          "B",
+          "F",
+          "D'",
+          "L'",
+          "D",
+          "U'",
+          "F",
+          "B2"
+        ]
+      },
+      {
+        "source": "runs/20261119-151238/chapter1_024_bwas.json",
+        "source_sha256": "c3849855d410e33b4be9df514f49a544374bdb34fe54269ebaac435d0630df82",
+        "solution": [
+          "R",
+          "B",
+          "R'",
+          "L2",
+          "B",
+          "U",
+          "F2",
+          "D'",
+          "B",
+          "F",
+          "D'",
+          "L'",
+          "U'",
+          "D",
+          "F",
+          "B2"
+        ]
+      },
+      {
+        "source": "runs/20261119-151238/chapter1_024_hybrid_fixed.json",
+        "source_sha256": "1a7c686ce8e90375239fe91a69701931d473346643367e7aecb2fef9fbf3e83f",
+        "solution": [
+          "R",
+          "B",
+          "R'",
+          "L2",
+          "B",
+          "U",
+          "F2",
+          "D'",
+          "B",
+          "F",
+          "D'",
+          "L'",
+          "U'",
+          "D",
+          "F",
+          "B2"
+        ]
+      },
+      {
+        "source": "runs/20261119-151238/chapter1_024_hybrid_ordered.json",
+        "source_sha256": "12214a84fa671a698ab4f72ffd53cb966664b7af0a8fc6f29dec99ab48e1b015",
+        "solution": [
+          "R",
+          "B",
+          "R'",
+          "L2",
+          "B",
+          "U",
+          "F2",
+          "D'",
+          "B",
+          "F",
+          "D'",
+          "L'",
+          "U'",
+          "D",
+          "F",
+          "B2"
+        ]
+      },
+      {
+        "source": "runs/rtx3070_v2_20261121-180147/chapter1_024_hybrid_v2.json",
+        "source_sha256": "6a44f5a799a5ad7d21146473eda6bd3208d7f497989c957cbdbbc72a30ceacfa",
+        "solution": [
+          "R",
+          "B",
+          "R'",
+          "L2",
+          "B",
+          "U",
+          "F2",
+          "D'",
+          "B",
+          "F",
+          "D'",
+          "L'",
+          "U'",
+          "D",
+          "F",
+          "B2"
+        ]
+      }
+    ],
+    "offline_inverse_construction": [
+      "R",
+      "B",
+      "L2",
+      "R'",
+      "B",
+      "U",
+      "F2",
+      "D'",
+      "B",
+      "F",
+      "D'",
+      "L'",
+      "D",
+      "U'",
+      "F",
+      "B2"
+    ]
+  }
+]

@@ -1,0 +1,2720 @@
+{
+  "mode": "hybrid_v2",
+  "state": "060702040301050002010002010102000403070b0a0502010908060001010000000001010101000002",
+  "solution": [
+    "D2",
+    "R'",
+    "U",
+    "F'",
+    "D2",
+    "L",
+    "B2",
+    "U'",
+    "D'",
+    "L'",
+    "F2",
+    "B",
+    "L2",
+    "B'",
+    "F'",
+    "U'",
+    "L",
+    "D'",
+    "U",
+    "F2",
+    "D'",
+    "F'",
+    "D",
+    "F",
+    "D",
+    "F",
+    "U2",
+    "D"
+  ],
+  "upper": 28,
+  "lower": 16,
+  "optimal": false,
+  "proof": {
+    "root_probes": [
+      [
+        8,
+        7,
+        8,
+        7
+      ],
+      [
+        8,
+        7,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        9
+      ],
+      [
+        8,
+        8,
+        8,
+        8
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": [
+      "D2",
+      "R'",
+      "U",
+      "F'",
+      "D2",
+      "L",
+      "B2",
+      "U'",
+      "D'",
+      "L'",
+      "F2",
+      "B",
+      "L2",
+      "B'",
+      "F'",
+      "U'",
+      "L",
+      "D'",
+      "U",
+      "F2",
+      "D'",
+      "F'",
+      "D",
+      "F",
+      "D",
+      "F",
+      "U2",
+      "D"
+    ],
+    "tt_slots": 65536,
+    "orders_hex": "",
+    "native_sha256": "975a8f9ebb7ad3c64fc62b9f8897c937bfe377031d12d2f59bee90e2ec57adcb",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 9,
+        "outcome": "exhausted",
+        "solution": null,
+        "seconds": 0.006194900022819638,
+        "actual_threads": 8,
+        "branches": [
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638222384927744748
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 13,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 6,
+            "expanded": 1,
+            "ball_tests": 12,
+            "ball_cut": 12,
+            "trace": 9723640383172625740
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638222384927744748
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638225683462629381
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638225683462629381
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638225683462629381
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 13,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 6,
+            "expanded": 1,
+            "ball_tests": 12,
+            "ball_cut": 12,
+            "trace": 3314178288325557110
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 13,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 6,
+            "expanded": 1,
+            "ball_tests": 12,
+            "ball_cut": 12,
+            "trace": 3314178288325557110
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 13,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 6,
+            "expanded": 1,
+            "ball_tests": 12,
+            "ball_cut": 12,
+            "trace": 3314178288325557110
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 16,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 3,
+            "expanded": 1,
+            "ball_tests": 15,
+            "ball_cut": 15,
+            "trace": 652227525884492652
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 16,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 3,
+            "expanded": 1,
+            "ball_tests": 15,
+            "ball_cut": 15,
+            "trace": 652227525884492652
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 16,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 3,
+            "expanded": 1,
+            "ball_tests": 15,
+            "ball_cut": 15,
+            "trace": 652227525884492652
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638217986881231904
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638217986881231904
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638217986881231904
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638221285416116537
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638221285416116537
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 12638221285416116537
+          }
+        ],
+        "nodes": 111,
+        "pdb_cut": 11,
+        "tt_cut": 0,
+        "canonical_cut": 33,
+        "expanded": 7,
+        "ball_tests": 93,
+        "ball_cut": 93,
+        "credited": true
+      },
+      {
+        "bound": 10,
+        "outcome": "exhausted",
+        "solution": null,
+        "seconds": 0.00477809994481504,
+        "actual_threads": 8,
+        "branches": [
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 13,
+            "pdb_cut": 12,
+            "tt_cut": 0,
+            "canonical_cut": 6,
+            "expanded": 1,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 9723640383172625740
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 106,
+            "pdb_cut": 5,
+            "tt_cut": 0,
+            "canonical_cut": 39,
+            "expanded": 8,
+            "ball_tests": 93,
+            "ball_cut": 93,
+            "trace": 13365973070585411763
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 40,
+            "pdb_cut": 10,
+            "tt_cut": 0,
+            "canonical_cut": 15,
+            "expanded": 3,
+            "ball_tests": 27,
+            "ball_cut": 27,
+            "trace": 17514715048111581609
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 40,
+            "pdb_cut": 13,
+            "tt_cut": 0,
+            "canonical_cut": 15,
+            "expanded": 3,
+            "ball_tests": 24,
+            "ball_cut": 24,
+            "trace": 1671704075142392002
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 52,
+            "pdb_cut": 12,
+            "tt_cut": 0,
+            "canonical_cut": 21,
+            "expanded": 4,
+            "ball_tests": 36,
+            "ball_cut": 36,
+            "trace": 1184343612103100350
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 52,
+            "pdb_cut": 12,
+            "tt_cut": 0,
+            "canonical_cut": 21,
+            "expanded": 4,
+            "ball_tests": 36,
+            "ball_cut": 36,
+            "trace": 18166942748097440830
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 103,
+            "pdb_cut": 5,
+            "tt_cut": 0,
+            "canonical_cut": 42,
+            "expanded": 8,
+            "ball_tests": 90,
+            "ball_cut": 90,
+            "trace": 10853427024863145054
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 145,
+            "pdb_cut": 2,
+            "tt_cut": 0,
+            "canonical_cut": 54,
+            "expanded": 11,
+            "ball_tests": 132,
+            "ball_cut": 132,
+            "trace": 10824019403298209584
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 94,
+            "pdb_cut": 6,
+            "tt_cut": 0,
+            "canonical_cut": 33,
+            "expanded": 7,
+            "ball_tests": 81,
+            "ball_cut": 81,
+            "trace": 2826417618183519215
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 214,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 75,
+            "expanded": 16,
+            "ball_tests": 198,
+            "ball_cut": 198,
+            "trace": 10168105729951048052
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 175,
+            "pdb_cut": 3,
+            "tt_cut": 0,
+            "canonical_cut": 60,
+            "expanded": 13,
+            "ball_tests": 159,
+            "ball_cut": 159,
+            "trace": 14590396111540276841
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 199,
+            "pdb_cut": 1,
+            "tt_cut": 0,
+            "canonical_cut": 72,
+            "expanded": 15,
+            "ball_tests": 183,
+            "ball_cut": 183,
+            "trace": 8396921103292885415
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 13,
+            "pdb_cut": 12,
+            "tt_cut": 0,
+            "canonical_cut": 6,
+            "expanded": 1,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 8338707515587074660
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 94,
+            "pdb_cut": 6,
+            "tt_cut": 0,
+            "canonical_cut": 33,
+            "expanded": 7,
+            "ball_tests": 81,
+            "ball_cut": 81,
+            "trace": 7557493257727232055
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 40,
+            "pdb_cut": 10,
+            "tt_cut": 0,
+            "canonical_cut": 15,
+            "expanded": 3,
+            "ball_tests": 27,
+            "ball_cut": 27,
+            "trace": 10037407581146984111
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 40,
+            "pdb_cut": 13,
+            "tt_cut": 0,
+            "canonical_cut": 15,
+            "expanded": 3,
+            "ball_tests": 24,
+            "ball_cut": 24,
+            "trace": 10172788625163206890
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 106,
+            "pdb_cut": 8,
+            "tt_cut": 0,
+            "canonical_cut": 39,
+            "expanded": 8,
+            "ball_tests": 90,
+            "ball_cut": 90,
+            "trace": 5134449475359916188
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 40,
+            "pdb_cut": 13,
+            "tt_cut": 0,
+            "canonical_cut": 15,
+            "expanded": 3,
+            "ball_tests": 24,
+            "ball_cut": 24,
+            "trace": 12899556130962415882
+          }
+        ],
+        "nodes": 1566,
+        "pdb_cut": 143,
+        "tt_cut": 0,
+        "canonical_cut": 576,
+        "expanded": 118,
+        "ball_tests": 1305,
+        "ball_cut": 1305,
+        "credited": true
+      },
+      {
+        "bound": 11,
+        "outcome": "exhausted",
+        "solution": null,
+        "seconds": 0.0054691999685019255,
+        "actual_threads": 8,
+        "branches": [
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 232,
+            "pdb_cut": 77,
+            "tt_cut": 0,
+            "canonical_cut": 75,
+            "expanded": 17,
+            "ball_tests": 138,
+            "ball_cut": 138,
+            "trace": 14717719652966046765
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1462,
+            "pdb_cut": 64,
+            "tt_cut": 0,
+            "canonical_cut": 537,
+            "expanded": 111,
+            "ball_tests": 1287,
+            "ball_cut": 1287,
+            "trace": 17341348610996138177
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 595,
+            "pdb_cut": 103,
+            "tt_cut": 0,
+            "canonical_cut": 216,
+            "expanded": 45,
+            "ball_tests": 447,
+            "ball_cut": 447,
+            "trace": 769111226589432272
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 388,
+            "pdb_cut": 92,
+            "tt_cut": 0,
+            "canonical_cut": 135,
+            "expanded": 29,
+            "ball_tests": 267,
+            "ball_cut": 267,
+            "trace": 8151471684205858594
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1255,
+            "pdb_cut": 120,
+            "tt_cut": 0,
+            "canonical_cut": 438,
+            "expanded": 94,
+            "ball_tests": 1041,
+            "ball_cut": 1041,
+            "trace": 8321680184466114487
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 766,
+            "pdb_cut": 130,
+            "tt_cut": 0,
+            "canonical_cut": 261,
+            "expanded": 57,
+            "ball_tests": 579,
+            "ball_cut": 579,
+            "trace": 1010946422589197294
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1105,
+            "pdb_cut": 92,
+            "tt_cut": 0,
+            "canonical_cut": 390,
+            "expanded": 83,
+            "ball_tests": 930,
+            "ball_cut": 930,
+            "trace": 5637091607843998378
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1156,
+            "pdb_cut": 88,
+            "tt_cut": 0,
+            "canonical_cut": 411,
+            "expanded": 87,
+            "ball_tests": 981,
+            "ball_cut": 981,
+            "trace": 18181136645461544973
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1045,
+            "pdb_cut": 95,
+            "tt_cut": 0,
+            "canonical_cut": 396,
+            "expanded": 80,
+            "ball_tests": 870,
+            "ball_cut": 870,
+            "trace": 3437626042481700564
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1678,
+            "pdb_cut": 88,
+            "tt_cut": 0,
+            "canonical_cut": 591,
+            "expanded": 126,
+            "ball_tests": 1464,
+            "ball_cut": 1464,
+            "trace": 8050812762636750052
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1552,
+            "pdb_cut": 98,
+            "tt_cut": 0,
+            "canonical_cut": 537,
+            "expanded": 116,
+            "ball_tests": 1338,
+            "ball_cut": 1338,
+            "trace": 7266487820582608260
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1735,
+            "pdb_cut": 83,
+            "tt_cut": 0,
+            "canonical_cut": 624,
+            "expanded": 131,
+            "ball_tests": 1521,
+            "ball_cut": 1521,
+            "trace": 2597920927413773189
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 538,
+            "pdb_cut": 81,
+            "tt_cut": 0,
+            "canonical_cut": 183,
+            "expanded": 40,
+            "ball_tests": 417,
+            "ball_cut": 417,
+            "trace": 11913514890451114675
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 892,
+            "pdb_cut": 108,
+            "tt_cut": 0,
+            "canonical_cut": 315,
+            "expanded": 67,
+            "ball_tests": 717,
+            "ball_cut": 717,
+            "trace": 6017187919141884227
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 310,
+            "pdb_cut": 98,
+            "tt_cut": 0,
+            "canonical_cut": 105,
+            "expanded": 23,
+            "ball_tests": 189,
+            "ball_cut": 189,
+            "trace": 12363009878426124735
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 724,
+            "pdb_cut": 160,
+            "tt_cut": 0,
+            "canonical_cut": 249,
+            "expanded": 54,
+            "ball_tests": 510,
+            "ball_cut": 510,
+            "trace": 17440716835908618854
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1036,
+            "pdb_cut": 136,
+            "tt_cut": 0,
+            "canonical_cut": 369,
+            "expanded": 78,
+            "ball_tests": 822,
+            "ball_cut": 822,
+            "trace": 3530812529358805824
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 433,
+            "pdb_cut": 113,
+            "tt_cut": 0,
+            "canonical_cut": 144,
+            "expanded": 32,
+            "ball_tests": 288,
+            "ball_cut": 288,
+            "trace": 1848011572874378511
+          }
+        ],
+        "nodes": 16902,
+        "pdb_cut": 1826,
+        "tt_cut": 0,
+        "canonical_cut": 5976,
+        "expanded": 1270,
+        "ball_tests": 13806,
+        "ball_cut": 13806,
+        "credited": true
+      },
+      {
+        "bound": 12,
+        "outcome": "exhausted",
+        "solution": null,
+        "seconds": 0.015057999989949167,
+        "actual_threads": 8,
+        "branches": [
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 4399,
+            "pdb_cut": 1071,
+            "tt_cut": 0,
+            "canonical_cut": 1506,
+            "expanded": 328,
+            "ball_tests": 3000,
+            "ball_cut": 3000,
+            "trace": 7988032105256040874
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 15193,
+            "pdb_cut": 1083,
+            "tt_cut": 0,
+            "canonical_cut": 5400,
+            "expanded": 1144,
+            "ball_tests": 12966,
+            "ball_cut": 12966,
+            "trace": 2816338193565832440
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 7555,
+            "pdb_cut": 1286,
+            "tt_cut": 0,
+            "canonical_cut": 2634,
+            "expanded": 566,
+            "ball_tests": 5703,
+            "ball_cut": 5703,
+            "trace": 9503057163976164150
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 6937,
+            "pdb_cut": 1380,
+            "tt_cut": 0,
+            "canonical_cut": 2370,
+            "expanded": 517,
+            "ball_tests": 5040,
+            "ball_cut": 5040,
+            "trace": 15435410094673422017
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 15631,
+            "pdb_cut": 1472,
+            "tt_cut": 0,
+            "canonical_cut": 5466,
+            "expanded": 1172,
+            "ball_tests": 12987,
+            "ball_cut": 12987,
+            "trace": 12004905408950191077
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 10153,
+            "pdb_cut": 1523,
+            "tt_cut": 0,
+            "canonical_cut": 3546,
+            "expanded": 761,
+            "ball_tests": 7869,
+            "ball_cut": 7869,
+            "trace": 7009012289988436415
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 10744,
+            "pdb_cut": 1522,
+            "tt_cut": 0,
+            "canonical_cut": 3891,
+            "expanded": 813,
+            "ball_tests": 8409,
+            "ball_cut": 8409,
+            "trace": 13048535330666420869
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 13342,
+            "pdb_cut": 1300,
+            "tt_cut": 0,
+            "canonical_cut": 4803,
+            "expanded": 1008,
+            "ball_tests": 11034,
+            "ball_cut": 11034,
+            "trace": 9353292136453997361
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 11140,
+            "pdb_cut": 1498,
+            "tt_cut": 0,
+            "canonical_cut": 3927,
+            "expanded": 837,
+            "ball_tests": 8805,
+            "ball_cut": 8805,
+            "trace": 17511591469318671857
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 15628,
+            "pdb_cut": 1680,
+            "tt_cut": 0,
+            "canonical_cut": 5613,
+            "expanded": 1180,
+            "ball_tests": 12768,
+            "ball_cut": 12768,
+            "trace": 10601218985772346718
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 16945,
+            "pdb_cut": 1563,
+            "tt_cut": 0,
+            "canonical_cut": 5916,
+            "expanded": 1270,
+            "ball_tests": 14112,
+            "ball_cut": 14112,
+            "trace": 7491310675695370685
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 15679,
+            "pdb_cut": 1675,
+            "tt_cut": 0,
+            "canonical_cut": 5652,
+            "expanded": 1185,
+            "ball_tests": 12819,
+            "ball_cut": 12819,
+            "trace": 9171584470435022973
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 6973,
+            "pdb_cut": 1279,
+            "tt_cut": 0,
+            "canonical_cut": 2424,
+            "expanded": 522,
+            "ball_tests": 5172,
+            "ball_cut": 5172,
+            "trace": 6621756413019672698
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 8569,
+            "pdb_cut": 1408,
+            "tt_cut": 0,
+            "canonical_cut": 3042,
+            "expanded": 645,
+            "ball_tests": 6516,
+            "ball_cut": 6516,
+            "trace": 14433868973468958076
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 6136,
+            "pdb_cut": 1289,
+            "tt_cut": 0,
+            "canonical_cut": 2109,
+            "expanded": 458,
+            "ball_tests": 4389,
+            "ball_cut": 4389,
+            "trace": 11664545621265938359
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 8698,
+            "pdb_cut": 1666,
+            "tt_cut": 0,
+            "canonical_cut": 3075,
+            "expanded": 654,
+            "ball_tests": 6378,
+            "ball_cut": 6378,
+            "trace": 17477716789689948042
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 10174,
+            "pdb_cut": 1760,
+            "tt_cut": 0,
+            "canonical_cut": 3579,
+            "expanded": 764,
+            "ball_tests": 7650,
+            "ball_cut": 7650,
+            "trace": 17789784447610826118
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 7762,
+            "pdb_cut": 1640,
+            "tt_cut": 0,
+            "canonical_cut": 2697,
+            "expanded": 581,
+            "ball_tests": 5541,
+            "ball_cut": 5541,
+            "trace": 6835841110895489068
+          }
+        ],
+        "nodes": 191658,
+        "pdb_cut": 26095,
+        "tt_cut": 0,
+        "canonical_cut": 67650,
+        "expanded": 14405,
+        "ball_tests": 151158,
+        "ball_cut": 151158,
+        "credited": true
+      },
+      {
+        "bound": 13,
+        "outcome": "exhausted",
+        "solution": null,
+        "seconds": 0.13177710003219545,
+        "actual_threads": 8,
+        "branches": [
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 76570,
+            "pdb_cut": 15815,
+            "tt_cut": 0,
+            "canonical_cut": 26337,
+            "expanded": 5717,
+            "ball_tests": 55038,
+            "ball_cut": 55038,
+            "trace": 15046430833778984741
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 170116,
+            "pdb_cut": 17190,
+            "tt_cut": 0,
+            "canonical_cut": 60591,
+            "expanded": 12817,
+            "ball_tests": 140109,
+            "ball_cut": 140109,
+            "trace": 5432337039628144915
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 95953,
+            "pdb_cut": 17702,
+            "tt_cut": 0,
+            "canonical_cut": 33576,
+            "expanded": 7196,
+            "ball_tests": 71055,
+            "ball_cut": 71055,
+            "trace": 3771308751739868316
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 105865,
+            "pdb_cut": 19910,
+            "tt_cut": 0,
+            "canonical_cut": 36732,
+            "expanded": 7922,
+            "ball_tests": 78033,
+            "ball_cut": 78033,
+            "trace": 14901986682838401159
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 183568,
+            "pdb_cut": 21650,
+            "tt_cut": 0,
+            "canonical_cut": 64545,
+            "expanded": 13784,
+            "ball_tests": 148134,
+            "ball_cut": 148134,
+            "trace": 7625127596569054848
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 125233,
+            "pdb_cut": 21105,
+            "tt_cut": 0,
+            "canonical_cut": 43860,
+            "expanded": 9394,
+            "ball_tests": 94734,
+            "ball_cut": 94734,
+            "trace": 7210409195334894905
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 131293,
+            "pdb_cut": 18963,
+            "tt_cut": 0,
+            "canonical_cut": 46548,
+            "expanded": 9880,
+            "ball_tests": 102450,
+            "ball_cut": 102450,
+            "trace": 14865130871629503838
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 159265,
+            "pdb_cut": 17053,
+            "tt_cut": 0,
+            "canonical_cut": 56466,
+            "expanded": 11985,
+            "ball_tests": 130227,
+            "ball_cut": 130227,
+            "trace": 1733882789596687388
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 126853,
+            "pdb_cut": 20483,
+            "tt_cut": 0,
+            "canonical_cut": 44688,
+            "expanded": 9530,
+            "ball_tests": 96840,
+            "ball_cut": 96840,
+            "trace": 18438743334951451744
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 180067,
+            "pdb_cut": 21960,
+            "tt_cut": 0,
+            "canonical_cut": 63492,
+            "expanded": 13531,
+            "ball_tests": 144576,
+            "ball_cut": 144576,
+            "trace": 9832461822146528369
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 194692,
+            "pdb_cut": 21080,
+            "tt_cut": 0,
+            "canonical_cut": 68109,
+            "expanded": 14600,
+            "ball_tests": 159012,
+            "ball_cut": 159012,
+            "trace": 790177754368474702
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 174553,
+            "pdb_cut": 23551,
+            "tt_cut": 0,
+            "canonical_cut": 61914,
+            "expanded": 13137,
+            "ball_tests": 137865,
+            "ball_cut": 137865,
+            "trace": 3096633600244014633
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 100180,
+            "pdb_cut": 17939,
+            "tt_cut": 0,
+            "canonical_cut": 34965,
+            "expanded": 7508,
+            "ball_tests": 74733,
+            "ball_cut": 74733,
+            "trace": 8871185797357021949
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 114550,
+            "pdb_cut": 18218,
+            "tt_cut": 0,
+            "canonical_cut": 40143,
+            "expanded": 8594,
+            "ball_tests": 87738,
+            "ball_cut": 87738,
+            "trace": 10588089493560106571
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 92986,
+            "pdb_cut": 17071,
+            "tt_cut": 0,
+            "canonical_cut": 32079,
+            "expanded": 6948,
+            "ball_tests": 68967,
+            "ball_cut": 68967,
+            "trace": 174440708126478193
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 112345,
+            "pdb_cut": 22448,
+            "tt_cut": 0,
+            "canonical_cut": 39432,
+            "expanded": 8432,
+            "ball_tests": 81465,
+            "ball_cut": 81465,
+            "trace": 654718732662919983
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 136705,
+            "pdb_cut": 22312,
+            "tt_cut": 0,
+            "canonical_cut": 48084,
+            "expanded": 10266,
+            "ball_tests": 104127,
+            "ball_cut": 104127,
+            "trace": 1518676065385238667
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 110956,
+            "pdb_cut": 21338,
+            "tt_cut": 0,
+            "canonical_cut": 38283,
+            "expanded": 8291,
+            "ball_tests": 81327,
+            "ball_cut": 81327,
+            "trace": 5020617920504340236
+          }
+        ],
+        "nodes": 2391750,
+        "pdb_cut": 355788,
+        "tt_cut": 0,
+        "canonical_cut": 839844,
+        "expanded": 179532,
+        "ball_tests": 1856430,
+        "ball_cut": 1856430,
+        "credited": true
+      },
+      {
+        "bound": 14,
+        "outcome": "exhausted",
+        "solution": null,
+        "seconds": 1.6637186999432743,
+        "actual_threads": 8,
+        "branches": [
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1217785,
+            "pdb_cut": 222433,
+            "tt_cut": 16,
+            "canonical_cut": 420720,
+            "expanded": 91028,
+            "ball_tests": 904308,
+            "ball_cut": 904308,
+            "trace": 12202916541258351688
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 2019565,
+            "pdb_cut": 233283,
+            "tt_cut": 38,
+            "canonical_cut": 711900,
+            "expanded": 151748,
+            "ball_tests": 1634496,
+            "ball_cut": 1634496,
+            "trace": 12259295121549383018
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1347898,
+            "pdb_cut": 230052,
+            "tt_cut": 22,
+            "canonical_cut": 468987,
+            "expanded": 100938,
+            "ball_tests": 1016886,
+            "ball_cut": 1016886,
+            "trace": 3636849327241961479
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1568176,
+            "pdb_cut": 279122,
+            "tt_cut": 14,
+            "canonical_cut": 544521,
+            "expanded": 117372,
+            "ball_tests": 1171668,
+            "ball_cut": 1171668,
+            "trace": 14699362736698349980
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 2252965,
+            "pdb_cut": 290378,
+            "tt_cut": 32,
+            "canonical_cut": 790098,
+            "expanded": 169059,
+            "ball_tests": 1793496,
+            "ball_cut": 1793496,
+            "trace": 17348037276207207029
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1695157,
+            "pdb_cut": 284148,
+            "tt_cut": 17,
+            "canonical_cut": 592050,
+            "expanded": 127067,
+            "ball_tests": 1283925,
+            "ball_cut": 1283925,
+            "trace": 63258510988982211
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1667971,
+            "pdb_cut": 231384,
+            "tt_cut": 67,
+            "canonical_cut": 584910,
+            "expanded": 125160,
+            "ball_tests": 1311360,
+            "ball_cut": 1311360,
+            "trace": 12551581258679115748
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1953829,
+            "pdb_cut": 230056,
+            "tt_cut": 56,
+            "canonical_cut": 687438,
+            "expanded": 146737,
+            "ball_tests": 1576980,
+            "ball_cut": 1576980,
+            "trace": 15779980811960838894
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1580686,
+            "pdb_cut": 243743,
+            "tt_cut": 64,
+            "canonical_cut": 553845,
+            "expanded": 118585,
+            "ball_tests": 1218294,
+            "ball_cut": 1218294,
+            "trace": 687410706519148533
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 2201062,
+            "pdb_cut": 276767,
+            "tt_cut": 66,
+            "canonical_cut": 771351,
+            "expanded": 165134,
+            "ball_tests": 1759095,
+            "ball_cut": 1759095,
+            "trace": 5272347679741717394
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 2369443,
+            "pdb_cut": 281454,
+            "tt_cut": 59,
+            "canonical_cut": 828420,
+            "expanded": 177659,
+            "ball_tests": 1910271,
+            "ball_cut": 1910271,
+            "trace": 11329244227473039175
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 2095279,
+            "pdb_cut": 287215,
+            "tt_cut": 74,
+            "canonical_cut": 735798,
+            "expanded": 157282,
+            "ball_tests": 1650708,
+            "ball_cut": 1650708,
+            "trace": 18415600260776499905
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1367842,
+            "pdb_cut": 237136,
+            "tt_cut": 18,
+            "canonical_cut": 475827,
+            "expanded": 102426,
+            "ball_tests": 1028262,
+            "ball_cut": 1028262,
+            "trace": 4559705322262567549
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1533901,
+            "pdb_cut": 228492,
+            "tt_cut": 34,
+            "canonical_cut": 535596,
+            "expanded": 114972,
+            "ball_tests": 1190403,
+            "ball_cut": 1190403,
+            "trace": 7532852656746824280
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1350406,
+            "pdb_cut": 228638,
+            "tt_cut": 16,
+            "canonical_cut": 468765,
+            "expanded": 101065,
+            "ball_tests": 1020687,
+            "ball_cut": 1020687,
+            "trace": 7517427994712430273
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1568560,
+            "pdb_cut": 299087,
+            "tt_cut": 15,
+            "canonical_cut": 546171,
+            "expanded": 117485,
+            "ball_tests": 1151973,
+            "ball_cut": 1151973,
+            "trace": 15518073000522303192
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1844197,
+            "pdb_cut": 285030,
+            "tt_cut": 22,
+            "canonical_cut": 644394,
+            "expanded": 138255,
+            "ball_tests": 1420890,
+            "ball_cut": 1420890,
+            "trace": 13535891681163961327
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 1584895,
+            "pdb_cut": 289031,
+            "tt_cut": 10,
+            "canonical_cut": 550932,
+            "expanded": 118657,
+            "ball_tests": 1177197,
+            "ball_cut": 1177197,
+            "trace": 12410975749411632993
+          }
+        ],
+        "nodes": 31219617,
+        "pdb_cut": 4657449,
+        "tt_cut": 640,
+        "canonical_cut": 10911723,
+        "expanded": 2340629,
+        "ball_tests": 24220899,
+        "ball_cut": 24220899,
+        "credited": true
+      },
+      {
+        "bound": 15,
+        "outcome": "exhausted",
+        "solution": null,
+        "seconds": 22.698622799944133,
+        "actual_threads": 8,
+        "branches": [
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 17560888,
+            "pdb_cut": 3024411,
+            "tt_cut": 146,
+            "canonical_cut": 6093525,
+            "expanded": 1314134,
+            "ball_tests": 13222197,
+            "ball_cut": 13222197,
+            "trace": 1632495327531395129
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 24801022,
+            "pdb_cut": 3090996,
+            "tt_cut": 649,
+            "canonical_cut": 8702415,
+            "expanded": 1861302,
+            "ball_tests": 19848075,
+            "ball_cut": 19848075,
+            "trace": 9876570484615402171
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 18614860,
+            "pdb_cut": 3078287,
+            "tt_cut": 281,
+            "canonical_cut": 6477915,
+            "expanded": 1394043,
+            "ball_tests": 14142249,
+            "ball_cut": 14142249,
+            "trace": 14691354857597387309
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 21989488,
+            "pdb_cut": 3775991,
+            "tt_cut": 279,
+            "canonical_cut": 7646613,
+            "expanded": 1646450,
+            "ball_tests": 16566768,
+            "ball_cut": 16566768,
+            "trace": 4693573708707315516
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 28491940,
+            "pdb_cut": 3820882,
+            "tt_cut": 789,
+            "canonical_cut": 9966321,
+            "expanded": 2136570,
+            "ball_tests": 22533699,
+            "ball_cut": 22533699,
+            "trace": 290626414807710338
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 23060398,
+            "pdb_cut": 3810457,
+            "tt_cut": 385,
+            "canonical_cut": 8037807,
+            "expanded": 1727678,
+            "ball_tests": 17521878,
+            "ball_cut": 17521878,
+            "trace": 891016550173613992
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 21630160,
+            "pdb_cut": 3066820,
+            "tt_cut": 805,
+            "canonical_cut": 7566111,
+            "expanded": 1622015,
+            "ball_tests": 16940520,
+            "ball_cut": 16940520,
+            "trace": 8482980024058011075
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 24431140,
+            "pdb_cut": 3048827,
+            "tt_cut": 726,
+            "canonical_cut": 8568999,
+            "expanded": 1833341,
+            "ball_tests": 19548246,
+            "ball_cut": 19548246,
+            "trace": 17836359821495121283
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 20480242,
+            "pdb_cut": 3136481,
+            "tt_cut": 798,
+            "canonical_cut": 7157373,
+            "expanded": 1535423,
+            "ball_tests": 15807540,
+            "ball_cut": 15807540,
+            "trace": 4588756381130447767
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 27867724,
+            "pdb_cut": 3679480,
+            "tt_cut": 1061,
+            "canonical_cut": 9744267,
+            "expanded": 2089555,
+            "ball_tests": 22097628,
+            "ball_cut": 22097628,
+            "trace": 10735978773736325956
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 29499514,
+            "pdb_cut": 3719245,
+            "tt_cut": 889,
+            "canonical_cut": 10308081,
+            "expanded": 2211533,
+            "ball_tests": 23567847,
+            "ball_cut": 23567847,
+            "trace": 274490699772472772
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 26593174,
+            "pdb_cut": 3750086,
+            "tt_cut": 1093,
+            "canonical_cut": 9303237,
+            "expanded": 1994245,
+            "ball_tests": 20847750,
+            "ball_cut": 20847750,
+            "trace": 10328124717500741272
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 18769012,
+            "pdb_cut": 3099366,
+            "tt_cut": 275,
+            "canonical_cut": 6531213,
+            "expanded": 1405568,
+            "ball_tests": 14263803,
+            "ball_cut": 14263803,
+            "trace": 16758180697955978483
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 20434525,
+            "pdb_cut": 3055824,
+            "tt_cut": 498,
+            "canonical_cut": 7130172,
+            "expanded": 1531372,
+            "ball_tests": 15846831,
+            "ball_cut": 15846831,
+            "trace": 17994806714232250830
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 18553882,
+            "pdb_cut": 3030841,
+            "tt_cut": 230,
+            "canonical_cut": 6456723,
+            "expanded": 1389478,
+            "ball_tests": 14133333,
+            "ball_cut": 14133333,
+            "trace": 10345077322516842823
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 21741877,
+            "pdb_cut": 3909555,
+            "tt_cut": 348,
+            "canonical_cut": 7567830,
+            "expanded": 1628317,
+            "ball_tests": 16203657,
+            "ball_cut": 16203657,
+            "trace": 12373194385878256727
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 24631765,
+            "pdb_cut": 3801365,
+            "tt_cut": 536,
+            "canonical_cut": 8598810,
+            "expanded": 1846143,
+            "ball_tests": 18983721,
+            "ball_cut": 18983721,
+            "trace": 3863895852812226369
+          },
+          {
+            "outcome": "exhausted",
+            "solution": null,
+            "nodes": 21915919,
+            "pdb_cut": 3826527,
+            "tt_cut": 285,
+            "canonical_cut": 7624368,
+            "expanded": 1641127,
+            "ball_tests": 16447980,
+            "ball_cut": 16447980,
+            "trace": 9816237506501585875
+          }
+        ],
+        "nodes": 411067530,
+        "pdb_cut": 61725441,
+        "tt_cut": 10073,
+        "canonical_cut": 143481780,
+        "expanded": 30808294,
+        "ball_tests": 318523722,
+        "ball_cut": 318523722,
+        "credited": true
+      },
+      {
+        "bound": 16,
+        "outcome": "interrupted",
+        "solution": null,
+        "seconds": 2.5047347000800073,
+        "actual_threads": 8,
+        "branches": [
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 6870528,
+            "pdb_cut": 1292975,
+            "tt_cut": 117,
+            "canonical_cut": 2380761,
+            "expanded": 513964,
+            "ball_tests": 5063472,
+            "ball_cut": 5063472,
+            "trace": 303301976460515586
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 6846720,
+            "pdb_cut": 873550,
+            "tt_cut": 151,
+            "canonical_cut": 2397045,
+            "expanded": 513547,
+            "ball_tests": 5459472,
+            "ball_cut": 5459472,
+            "trace": 8944879507325514005
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 6823680,
+            "pdb_cut": 1112336,
+            "tt_cut": 39,
+            "canonical_cut": 2371575,
+            "expanded": 510852,
+            "ball_tests": 5200453,
+            "ball_cut": 5200453,
+            "trace": 14248028869968171804
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 6835712,
+            "pdb_cut": 810179,
+            "tt_cut": 310,
+            "canonical_cut": 2399187,
+            "expanded": 513054,
+            "ball_tests": 5512169,
+            "ball_cut": 5512169,
+            "trace": 15753187360325720839
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 7022848,
+            "pdb_cut": 1247451,
+            "tt_cut": 107,
+            "canonical_cut": 2437551,
+            "expanded": 525582,
+            "ball_tests": 5249708,
+            "ball_cut": 5249708,
+            "trace": 1863999665667676000
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 6821120,
+            "pdb_cut": 1062641,
+            "tt_cut": 146,
+            "canonical_cut": 2376255,
+            "expanded": 510970,
+            "ball_tests": 5247363,
+            "ball_cut": 5247363,
+            "trace": 5918236622290469147
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 6906624,
+            "pdb_cut": 1115979,
+            "tt_cut": 91,
+            "canonical_cut": 2401410,
+            "expanded": 517117,
+            "ball_tests": 5273437,
+            "ball_cut": 5273437,
+            "trace": 8101722826357803602
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 6983634,
+            "pdb_cut": 856125,
+            "tt_cut": 192,
+            "canonical_cut": 2445516,
+            "expanded": 523845,
+            "ball_tests": 5603472,
+            "ball_cut": 5603472,
+            "trace": 13819224656494130854
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          },
+          {
+            "outcome": "interrupted",
+            "solution": null,
+            "nodes": 0,
+            "pdb_cut": 0,
+            "tt_cut": 0,
+            "canonical_cut": 0,
+            "expanded": 0,
+            "ball_tests": 0,
+            "ball_cut": 0,
+            "trace": 14695981039346656037
+          }
+        ],
+        "nodes": 55110866,
+        "pdb_cut": 8371236,
+        "tt_cut": 1153,
+        "canonical_cut": 19209300,
+        "expanded": 4128931,
+        "ball_tests": 42609546,
+        "ball_cut": 42609546,
+        "credited": false
+      }
+    ],
+    "perimeter": {
+      "format": "SOC-BFS-v1",
+      "radius": 7,
+      "sha256": "ae27a04ec136c75573d863dc8910649994da58623b7252a009cfc50163687dbf",
+      "threads": 8
+    },
+    "lower": 16,
+    "upper": 28,
+    "solution": [
+      "D2",
+      "R'",
+      "U",
+      "F'",
+      "D2",
+      "L",
+      "B2",
+      "U'",
+      "D'",
+      "L'",
+      "F2",
+      "B",
+      "L2",
+      "B'",
+      "F'",
+      "U'",
+      "L",
+      "D'",
+      "U",
+      "F2",
+      "D'",
+      "F'",
+      "D",
+      "F",
+      "D",
+      "F",
+      "U2",
+      "D"
+    ],
+    "optimal": false
+  },
+  "bidirectional": {
+    "beam_width": 16384,
+    "max_depth": 14,
+    "plies": [
+      [
+        0,
+        0,
+        1,
+        18
+      ],
+      [
+        0,
+        1,
+        1,
+        18
+      ],
+      [
+        0,
+        0,
+        2,
+        243
+      ],
+      [
+        0,
+        1,
+        2,
+        243
+      ],
+      [
+        0,
+        0,
+        3,
+        3240
+      ],
+      [
+        0,
+        1,
+        3,
+        3240
+      ],
+      [
+        0,
+        0,
+        4,
+        16384
+      ],
+      [
+        0,
+        1,
+        4,
+        16384
+      ],
+      [
+        0,
+        0,
+        5,
+        16384
+      ],
+      [
+        0,
+        1,
+        5,
+        16384
+      ],
+      [
+        0,
+        0,
+        6,
+        16384
+      ],
+      [
+        0,
+        1,
+        6,
+        16384
+      ],
+      [
+        0,
+        0,
+        7,
+        16384
+      ],
+      [
+        0,
+        1,
+        7,
+        16384
+      ],
+      [
+        0,
+        0,
+        8,
+        16384
+      ],
+      [
+        0,
+        1,
+        8,
+        16384
+      ],
+      [
+        0,
+        0,
+        9,
+        16384
+      ],
+      [
+        0,
+        1,
+        9,
+        16384
+      ],
+      [
+        0,
+        0,
+        10,
+        16384
+      ],
+      [
+        0,
+        1,
+        10,
+        16384
+      ],
+      [
+        0,
+        0,
+        11,
+        16384
+      ],
+      [
+        0,
+        1,
+        11,
+        16384
+      ],
+      [
+        0,
+        0,
+        12,
+        16384
+      ],
+      [
+        0,
+        1,
+        12,
+        16384
+      ],
+      [
+        0,
+        0,
+        13,
+        16384
+      ],
+      [
+        0,
+        1,
+        13,
+        16384
+      ],
+      [
+        0,
+        0,
+        14,
+        16384
+      ],
+      [
+        0,
+        1,
+        14,
+        16384
+      ],
+      [
+        1,
+        0,
+        1,
+        18
+      ],
+      [
+        1,
+        1,
+        1,
+        18
+      ],
+      [
+        1,
+        0,
+        2,
+        243
+      ],
+      [
+        1,
+        1,
+        2,
+        243
+      ],
+      [
+        1,
+        0,
+        3,
+        3240
+      ],
+      [
+        1,
+        1,
+        3,
+        3240
+      ],
+      [
+        1,
+        0,
+        4,
+        16384
+      ],
+      [
+        1,
+        1,
+        4,
+        16384
+      ],
+      [
+        1,
+        0,
+        5,
+        16384
+      ],
+      [
+        1,
+        1,
+        5,
+        16384
+      ],
+      [
+        1,
+        0,
+        6,
+        16384
+      ],
+      [
+        1,
+        1,
+        6,
+        16384
+      ],
+      [
+        1,
+        0,
+        7,
+        16384
+      ],
+      [
+        1,
+        1,
+        7,
+        16384
+      ],
+      [
+        1,
+        0,
+        8,
+        16384
+      ],
+      [
+        1,
+        1,
+        8,
+        16384
+      ],
+      [
+        1,
+        0,
+        9,
+        16384
+      ],
+      [
+        1,
+        1,
+        9,
+        16384
+      ],
+      [
+        1,
+        0,
+        10,
+        16384
+      ],
+      [
+        1,
+        1,
+        10,
+        16384
+      ],
+      [
+        1,
+        0,
+        11,
+        16384
+      ],
+      [
+        1,
+        1,
+        11,
+        16384
+      ],
+      [
+        1,
+        0,
+        12,
+        16384
+      ],
+      [
+        1,
+        1,
+        12,
+        16384
+      ],
+      [
+        1,
+        0,
+        13,
+        16384
+      ],
+      [
+        1,
+        1,
+        13,
+        16384
+      ],
+      [
+        1,
+        0,
+        14,
+        16384
+      ],
+      [
+        1,
+        1,
+        14,
+        16384
+      ],
+      [
+        2,
+        0,
+        1,
+        18
+      ],
+      [
+        2,
+        1,
+        1,
+        18
+      ],
+      [
+        2,
+        0,
+        2,
+        243
+      ],
+      [
+        2,
+        1,
+        2,
+        243
+      ],
+      [
+        2,
+        0,
+        3,
+        3240
+      ],
+      [
+        2,
+        1,
+        3,
+        3240
+      ],
+      [
+        2,
+        0,
+        4,
+        16384
+      ],
+      [
+        2,
+        1,
+        4,
+        16384
+      ],
+      [
+        2,
+        0,
+        5,
+        16384
+      ],
+      [
+        2,
+        1,
+        5,
+        16384
+      ],
+      [
+        2,
+        0,
+        6,
+        16384
+      ],
+      [
+        2,
+        1,
+        6,
+        16384
+      ],
+      [
+        2,
+        0,
+        7,
+        16384
+      ],
+      [
+        2,
+        1,
+        7,
+        16384
+      ],
+      [
+        2,
+        0,
+        8,
+        16384
+      ],
+      [
+        2,
+        1,
+        8,
+        16384
+      ],
+      [
+        2,
+        0,
+        9,
+        16384
+      ],
+      [
+        2,
+        1,
+        9,
+        16384
+      ],
+      [
+        2,
+        0,
+        10,
+        16384
+      ],
+      [
+        2,
+        1,
+        10,
+        16384
+      ],
+      [
+        2,
+        0,
+        11,
+        16384
+      ],
+      [
+        2,
+        1,
+        11,
+        16384
+      ],
+      [
+        2,
+        0,
+        12,
+        16384
+      ],
+      [
+        2,
+        1,
+        12,
+        16384
+      ],
+      [
+        2,
+        0,
+        13,
+        16384
+      ],
+      [
+        2,
+        1,
+        13,
+        16384
+      ],
+      [
+        2,
+        0,
+        14,
+        16384
+      ],
+      [
+        2,
+        1,
+        14,
+        16384
+      ],
+      [
+        3,
+        0,
+        1,
+        18
+      ],
+      [
+        3,
+        1,
+        1,
+        18
+      ],
+      [
+        3,
+        0,
+        2,
+        243
+      ],
+      [
+        3,
+        1,
+        2,
+        243
+      ],
+      [
+        3,
+        0,
+        3,
+        3240
+      ],
+      [
+        3,
+        1,
+        3,
+        3240
+      ],
+      [
+        3,
+        0,
+        4,
+        16384
+      ],
+      [
+        3,
+        1,
+        4,
+        16384
+      ],
+      [
+        3,
+        0,
+        5,
+        16384
+      ],
+      [
+        3,
+        1,
+        5,
+        16384
+      ],
+      [
+        3,
+        0,
+        6,
+        16384
+      ],
+      [
+        3,
+        1,
+        6,
+        16384
+      ],
+      [
+        3,
+        0,
+        7,
+        16384
+      ],
+      [
+        3,
+        1,
+        7,
+        16384
+      ],
+      [
+        3,
+        0,
+        8,
+        16384
+      ],
+      [
+        3,
+        1,
+        8,
+        16384
+      ],
+      [
+        3,
+        0,
+        9,
+        16384
+      ],
+      [
+        3,
+        1,
+        9,
+        16384
+      ],
+      [
+        3,
+        0,
+        10,
+        16384
+      ],
+      [
+        3,
+        1,
+        10,
+        16384
+      ],
+      [
+        3,
+        0,
+        11,
+        16384
+      ],
+      [
+        3,
+        1,
+        11,
+        16384
+      ],
+      [
+        3,
+        0,
+        12,
+        16384
+      ],
+      [
+        3,
+        1,
+        12,
+        16384
+      ],
+      [
+        3,
+        0,
+        13,
+        16384
+      ],
+      [
+        3,
+        1,
+        13,
+        16384
+      ],
+      [
+        3,
+        0,
+        14,
+        16384
+      ],
+      [
+        3,
+        1,
+        14,
+        16384
+      ]
+    ],
+    "orbit_collisions": 0,
+    "yaw_roots": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "retained_orbits": [
+      455718,
+      432921
+    ]
+  },
+  "backend": "torch-cuda-fp32",
+  "search_seconds": 39.50642820005305,
+  "wall_cap_seconds": 60.0,
+  "cap_overrun_seconds": 0.0,
+  "first_verified_seconds": 1.489126699976623,
+  "initialization_seconds": 5.742633200017735,
+  "worker_seconds": 45.345674399985,
+  "neural_search_seconds": 12.418168600066565,
+  "ordering_seconds": 0.0,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "peak_rss_bytes": 3662217216,
+  "peak_cuda_allocated_bytes": 200920064,
+  "peak_cuda_reserved_bytes": 320864256,
+  "network_evaluations": 1701562,
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "device": "cuda",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_version": "2.14.1+cu126",
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "id": "chapter1_033",
+  "k": 20,
+  "process_seconds": 45.99203119997401
+}

@@ -1,0 +1,1 @@
+{"pair_witness_orbits": 22, "triple_witness_orbits": 66, "covered_odd_triples": 7616, "exceptional_four_letter_windows": {"1": 8, "3": 8}, "max_checked_replacement": 13, "ordinary_diameter": 20, "diameter_upper": 30}

@@ -1,0 +1,168 @@
+{
+  "mode": "dual_tt",
+  "state": "0104060702050003020001010002000006020908030a01050004070b00000101000100010000010101",
+  "solution": [
+    "U2",
+    "R2",
+    "F'",
+    "L2",
+    "D2",
+    "U",
+    "F",
+    "D",
+    "R",
+    "D2",
+    "F'",
+    "D'"
+  ],
+  "upper": 12,
+  "lower": 12,
+  "optimal": true,
+  "proof": {
+    "root_probes": [
+      [
+        9,
+        8,
+        9,
+        7
+      ],
+      [
+        9,
+        7,
+        9,
+        6
+      ],
+      [
+        9,
+        6,
+        9,
+        8
+      ],
+      [
+        9,
+        7,
+        9,
+        8
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": null,
+    "tt_slots": 65536,
+    "orders_hex": "",
+    "native_sha256": "27a7b2ea32da0c5f717a6f383426074e3faa3cf149db67220c3a3397f55f1377",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 9,
+        "outcome": "exhausted",
+        "seconds": 0.0005165999755263329,
+        "nodes": 34,
+        "pdb_cut": 32,
+        "tt_cut": 0,
+        "canonical_cut": 3,
+        "expanded": 2,
+        "leaf": 0,
+        "trace": 1835782432864764475,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 10,
+        "outcome": "exhausted",
+        "seconds": 0.0010087999980896711,
+        "nodes": 1123,
+        "pdb_cut": 1040,
+        "tt_cut": 0,
+        "canonical_cut": 372,
+        "expanded": 83,
+        "leaf": 0,
+        "trace": 4472888249808876117,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 11,
+        "outcome": "exhausted",
+        "seconds": 0.008442500024102628,
+        "nodes": 19105,
+        "pdb_cut": 17680,
+        "tt_cut": 0,
+        "canonical_cut": 6546,
+        "expanded": 1425,
+        "leaf": 0,
+        "trace": 6330422089722992823,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 12,
+        "outcome": "found",
+        "seconds": 0.007971600047312677,
+        "nodes": 19323,
+        "pdb_cut": 17871,
+        "tt_cut": 0,
+        "canonical_cut": 6675,
+        "expanded": 1451,
+        "leaf": 0,
+        "trace": 10735528074140284171,
+        "solution": [
+          "U2",
+          "R2",
+          "F'",
+          "L2",
+          "D2",
+          "U",
+          "F",
+          "D",
+          "R",
+          "D2",
+          "F'",
+          "D'"
+        ],
+        "credited": true
+      }
+    ],
+    "lower": 12,
+    "upper": 12,
+    "solution": [
+      "U2",
+      "R2",
+      "F'",
+      "L2",
+      "D2",
+      "U",
+      "F",
+      "D",
+      "R",
+      "D2",
+      "F'",
+      "D'"
+    ],
+    "optimal": true
+  },
+  "search_seconds": 0.0608071000315249,
+  "wall_cap_seconds": 60.0,
+  "cap_overrun_seconds": 0.0,
+  "first_verified_seconds": 0.05456630000844598,
+  "initialization_seconds": 0.3482761000050232,
+  "worker_seconds": 0.4091881000204012,
+  "neural_search_seconds": null,
+  "ordering_seconds": 0.0,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "peak_rss_bytes": 242655232,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "network_evaluations": 0,
+  "hardware": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_version": null,
+  "checkpoint_sha256": null,
+  "id": "chapter1_012",
+  "k": 12,
+  "process_seconds": 0.6593532999977469
+}

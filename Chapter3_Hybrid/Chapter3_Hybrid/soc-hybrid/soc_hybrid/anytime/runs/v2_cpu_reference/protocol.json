@@ -1,0 +1,49 @@
+{
+  "config": {
+    "pdb": "/workspace/scratch/fc2f4efc077b/work/v2/Chapter3_Hybrid/soc-hybrid/soc_hybrid/anytime/pdb-v2",
+    "weights": "/workspace/scratch/fc2f4efc077b/work/v2/Chapter3_Hybrid/soc-hybrid/soc_hybrid/anytime/deepcube_soc_checkpoint.pt",
+    "device": "cpu",
+    "seconds": 60.0,
+    "width": 1024,
+    "ordering_levels": 2,
+    "yaw_root": false,
+    "tt_slots": 65536,
+    "nodes": 500000000,
+    "bwas_batch": 256,
+    "bwas_weight": 0.8,
+    "threads": 2,
+    "ball_dir": "/workspace/scratch/fc2f4efc077b/work/v2/Chapter3_Hybrid/soc-hybrid/soc_hybrid/anytime/balls",
+    "ball_radius": 7,
+    "omp_threads": 8,
+    "bidir_width": 16384,
+    "bidir_depth": 14,
+    "beam_fraction": 0.5
+  },
+  "case_sha256": "35a35d3cd3acb34861c0f13c8035f5a110ffdc91527cfa5b99e7120caf3127e4",
+  "cases": [
+    "chapter1_020",
+    "chapter1_021",
+    "chapter1_022",
+    "chapter1_023",
+    "chapter1_024",
+    "chapter1_025",
+    "chapter1_026",
+    "chapter1_027",
+    "chapter1_028",
+    "chapter1_029",
+    "chapter1_030",
+    "chapter1_031",
+    "chapter1_032",
+    "chapter1_033",
+    "chapter1_034",
+    "sf0",
+    "sf1",
+    "sf2",
+    "sf3"
+  ],
+  "modes": [
+    "hybrid_v2"
+  ],
+  "order_seed": 20261119,
+  "host": "Linux-6.18.57-x86_64-with-glibc2.41"
+}

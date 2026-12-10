@@ -1,0 +1,2 @@
+{"event": "prepass", "process_elapsed": 4.885525899997447, "lower": 0, "upper": null}
+{"event": "verified_incumbent", "process_elapsed": 7.202513900003396, "source": "beam1024", "solution": ["R2", "U'", "R", "F'", "B", "D", "L'", "R2"]}

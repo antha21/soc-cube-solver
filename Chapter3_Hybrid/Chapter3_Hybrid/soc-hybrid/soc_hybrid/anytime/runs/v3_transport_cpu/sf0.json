@@ -1,0 +1,50 @@
+{
+  "state": "00010203040506070000000000000000000102030405060708090a0b01010101010101010101010100",
+  "solution": [
+    "L",
+    "R",
+    "U",
+    "F2",
+    "R2",
+    "F'",
+    "B'",
+    "U2",
+    "R'",
+    "U",
+    "D",
+    "F",
+    "L2",
+    "D2",
+    "B2",
+    "R2",
+    "B'",
+    "L2",
+    "B",
+    "D2",
+    "B"
+  ],
+  "length": 21,
+  "events": [
+    {
+      "seconds": 3.1293845350000993,
+      "source": "two_phase",
+      "length": 23
+    },
+    {
+      "seconds": 8.98331792099998,
+      "source": "stabilizer_lift_transport",
+      "length": 21
+    }
+  ],
+  "phase_visits": 102729728,
+  "transport": {
+    "transport_frames": 20,
+    "attempted_lifts": 3,
+    "phase_visits": 515832832
+  },
+  "search_seconds": 11.901248090000081,
+  "cap_seconds": 12.0,
+  "native_sha256": "2a7a4787dcd4a3943d1aa40e61e83546f41bd9884f8a4722b02b0937bd8449c0",
+  "id": "sf0",
+  "process_seconds": 12.117882343999554
+}

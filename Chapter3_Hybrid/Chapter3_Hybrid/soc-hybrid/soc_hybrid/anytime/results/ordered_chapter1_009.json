@@ -1,0 +1,81 @@
+{
+  "case": "chapter1_009",
+  "state": "000403010602070500000102020002020605020b08070001090a030400000001010000000000010100",
+  "mode": "archived_incumbent_fresh_policy_cpu",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "seconds_cap": 60,
+  "search_seconds": 0.07412865700007387,
+  "proof": {
+    "root_probes": [
+      [
+        6,
+        6,
+        6,
+        6
+      ]
+    ],
+    "initial_incumbent": [
+      "R2",
+      "U'",
+      "F",
+      "D2",
+      "U",
+      "R2",
+      "B",
+      "F2"
+    ],
+    "tt_slots": 65536,
+    "orders_hex": "0a0c0b050d090e0011030204010f1006080705020a0309010f0b100004110c06070e0d08010205000b03070a04080c0f0e110609100d050001030d0c0a0e02040b080f090706111004050c02000d0309010a0b0e0611080f10070304050c0002010b11080a0907060e0f100d0f110a0200030c100b09010d0e0405060807080a03070b000506090201040e0c110f0d10070a06080503090b0f0c0e110d001002040106030a090507080b0411000c020d0e010f10090b0a000c020e0f08100d11050307060104020c00010d0f0a09030b0e101105040806070b090a0c000e050d0102030f11060807041005030a090b110004060e0c0208070d010f100e05030d110c04060002090807100b010f0a0d03050e0c04110b02000f090a10010806071100100f0c010e020d09030a0b0805070406100f0c0d010e0200110a0905030b040706080f0c0d0e020a1101000309100b0506040807",
+    "native_sha256": "fee18931961f35053d4943e896d78ee2b06185e8bd8d62631332c98883896fca",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 6,
+        "outcome": "exhausted",
+        "seconds": 0.00021128699972905451,
+        "nodes": 19,
+        "pdb_cut": 18,
+        "tt_cut": 0,
+        "canonical_cut": 0,
+        "expanded": 1,
+        "leaf": 0,
+        "trace": 6043901043071006398,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 7,
+        "outcome": "exhausted",
+        "seconds": 0.00022836599964648485,
+        "nodes": 34,
+        "pdb_cut": 32,
+        "tt_cut": 0,
+        "canonical_cut": 3,
+        "expanded": 2,
+        "leaf": 0,
+        "trace": 14357112433300348959,
+        "solution": null,
+        "credited": true
+      }
+    ],
+    "lower": 8,
+    "upper": 8,
+    "solution": [
+      "R2",
+      "U'",
+      "F",
+      "D2",
+      "U",
+      "R2",
+      "B",
+      "F2"
+    ],
+    "optimal": true
+  },
+  "peak_rss_bytes": 572203008,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0
+}

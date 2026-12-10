@@ -1,0 +1,579 @@
+--- original/adi_train.py
++++ updated/adi_train.py
+@@ -25,7 +25,7 @@
+ 
+ from deepcube.soc_env import (CORNER_PERM, CORNER_TWIST, EDGE_PERM, EDGE_FLIP, CENTER_DELTA,
+                               STATE_DIM, INVERSE_MOVE, expand_children, is_solved_batch, slot_indices)
+-from deepcube.model import DeepCubeSOCNet, indices_to_onehot, save_checkpoint, load_checkpoint
++from deepcube.model import DeepCubeSOCNet, indices_to_onehot, save_checkpoint, load_checkpoint, restore_training_state
+ 
+ DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+ 
+@@ -151,7 +151,7 @@
+           save_path="deepcube_soc_checkpoint.pt", resume=True,
+           start_k=2, ramp_frac=0.7, grad_clip=10.0, policy_coef=1.0,
+           log_every=50, save_every=250, seed=None, net_kwargs=None, device=None,
+-          tf32=True, structured_frac=0.0):
++          tf32=True, structured_frac=0.0, stop_after=None):
+     device = torch.device(device) if device is not None else DEVICE
+     if seed is not None:
+         torch.manual_seed(seed)
+@@ -160,13 +160,14 @@
+         torch.set_float32_matmul_precision("high")
+ 
+     model = DeepCubeSOCNet(**(net_kwargs or {})).to(device)      # pessimistic value init inside
++    meta = {}
+     first_it = 1
+     if resume and os.path.exists(save_path):
+         print(f"Resuming from existing checkpoint: {save_path}")
+         model, meta = load_checkpoint(save_path, device)          # raises on stale env version
+         start_k = int(meta.get("k", 10))
+         first_it = int(meta.get("iteration", 0)) + 1
+-        print(f"  -> checkpoint iteration {first_it - 1}, curriculum restarts from K={start_k}")
++        print(f"  -> checkpoint iteration {first_it - 1}, saved curriculum K={start_k} (schedule restored below when available)")
+     model.train()
+ 
+     target_model = copy.deepcopy(model).to(device)
+@@ -175,6 +176,19 @@
+         p.requires_grad_(False)
+ 
+     optimizer = torch.optim.Adam(model.parameters(), lr=lr)
++    if resume and meta:
++        restore_training_state(meta, target_model, optimizer, rng)
++    schedule = meta.get("training_schedule", {})
++    offset = 0
++    if schedule and schedule["completed"] < schedule["iterations"]:
++        offset = schedule["completed"]
++        iterations, start_k, max_k, ramp_frac = (schedule[x] for x in
++                                                ("iterations", "start_k", "max_k", "ramp_frac"))
++        for key, value in schedule.get("settings", {}).items():
++            current = {"num_walks": num_walks, "tau": tau, "grad_clip": grad_clip,
++                       "policy_coef": policy_coef, "structured_frac": structured_frac, "tf32": tf32}[key]
++            if current != value:
++                raise ValueError("Resume setting changed: " + key)
+     huber = nn.SmoothL1Loss(reduction="none")
+ 
+     gpu = torch.cuda.get_device_name(0) if device.type == "cuda" else "CPU"
+@@ -186,10 +200,18 @@
+     k = start_k
+     it = first_it - 1
+     run_it = 0
++    completed = offset
++    def checkpoint():
++        save_checkpoint(save_path, model, target_model, optimizer=optimizer, rng=rng,
++                        k=k, iteration=it, max_k=max_k,
++                        training_schedule={"iterations": iterations, "completed": completed,
++                            "start_k": start_k, "max_k": max_k, "ramp_frac": ramp_frac,
++                            "settings": {"num_walks": num_walks, "tau": tau, "grad_clip": grad_clip,
++                                "policy_coef": policy_coef, "structured_frac": structured_frac, "tf32": tf32}})
+     try:
+-        for run_it in range(1, iterations + 1):
++        for run_it in range(1, iterations - offset + 1):
+             it = first_it - 1 + run_it
+-            k = curriculum_k(run_it, iterations, start_k, max_k, ramp_frac)
++            k = curriculum_k(offset + run_it, iterations, start_k, max_k, ramp_frac)
+ 
+             states, children, dists, solved, parent_solved = generate_adi_trajectories_vec(
+                 num_walks, k, rng=rng, device=device, structured_frac=structured_frac)
+@@ -228,13 +250,17 @@
+                 if not torch.isfinite(loss):
+                     raise FloatingPointError("non-finite loss -- training diverged")
+ 
++            completed = offset + run_it
+             if save_every and run_it % save_every == 0:
+-                save_checkpoint(save_path, model, target_model, k=k, iteration=it, max_k=max_k)
++                checkpoint()
++            if stop_after is not None and run_it >= stop_after:
++                break
+     except KeyboardInterrupt:
+-        print("Interrupted -- saving current weights.")
+-    finally:
++        print("Interrupted; preserving the last complete checkpoint. Partial iteration not saved.")
++        return model.eval()
++    else:
+         if run_it > 0:
+-            save_checkpoint(save_path, model, target_model, k=k, iteration=it, max_k=max_k)
++            checkpoint()
+             print(f"Saved checkpoint -> {save_path} (iteration {it}, K={k})")
+ 
+     model.eval()
+--- original/benchmark.py
++++ updated/benchmark.py
+@@ -1,95 +1,127 @@
+-# deepcube/benchmark.py
+-import argparse
+-import random
+-import time
++"""Paired Chapter I cases and fixed-seed evaluation holdout. Each trial is isolated."""
++import argparse, hashlib, json, os, platform, random, subprocess, sys, threading, time
++from pathlib import Path
++EXPECTED = 'dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0'
++ROOT = Path(__file__).resolve().parents[1]
+ 
+-import numpy as np
+-import torch
++def sha(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+ 
+-from deepcube.soc_env import SOCCube, ACTION_NAMES
+-from deepcube.model import load_checkpoint
+-from deepcube.mcts_solver import DeepCubeMCTS, replay_solves
+-from deepcube.solve import parse_scramble_to_cube
++def make_cases(base, trials, seed):
++    from deepcube.soc_env import SOCCube, ACTION_NAMES
++    paired = json.loads(Path(base).read_text(encoding='utf-8-sig'))
++    seen = set()
++    for row in paired:
++        c=SOCCube(); c.apply_moves(row['scramble'].split()); seen.add(tuple(tuple(a.reshape(-1).tolist()) for a in c.arrays()))
++    out = [dict(row, case_id=f'chapter1_{i:03d}', dataset='chapter1') for i,row in enumerate(paired)]
++    rng = random.Random(seed)
++    for k in (10,12,14,16,18,20):
++        for sample in range(trials):
++            while True:
++                moves=[]; last=-1
++                for _ in range(k):
++                    a=rng.choice([a for a in range(18) if a//3 != last]); last=a//3; moves.append(ACTION_NAMES[a])
++                c=SOCCube();c.apply_moves(moves)
++                if tuple(tuple(a.reshape(-1).tolist()) for a in c.arrays()) not in seen:break
++            seen.add(tuple(tuple(a.reshape(-1).tolist()) for a in c.arrays()))
++            out.append(dict(case_id=f'holdout_{k}_{sample:03d}',dataset='holdout',k=k,sample=sample,scramble=' '.join(moves)))
++    return out
+ 
+-NAMED_SCRAMBLES = {
+-    "double commutator (8)": "U R U' R' U R U' R'",
+-    "sexy move (4)":         "R U R' U'",
+-    "sledgehammer-ish (6)":  "F R U R' U' F'",
+-    "sune (7)":              "R U R' U R U2 R'",
+-}
++def worker(req):
++    t0=time.perf_counter()
++    import psutil, torch
++    from deepcube.model import load_checkpoint
++    from deepcube.solve import parse_scramble_to_cube
++    from deepcube.mcts_solver import DeepCubeMCTS
++    from deepcube.geometry import replay
++    process=psutil.Process(); peak=[process.memory_info().rss]; done=threading.Event()
++    def sample():
++        while not done.wait(.005): peak[0]=max(peak[0],process.memory_info().rss)
++    thread=threading.Thread(target=sample,daemon=True);thread.start()
++    row=dict(req['case'],regime=req['regime'],status='error',solution=None,solution_length=None,independent_replay=None)
++    device=torch.device(req['device']); cuda=device.type=='cuda'; search_start=None
++    try:
++        torch.manual_seed(req['seed'])
++        if cuda: torch.cuda.reset_peak_memory_stats(device)
++        model,meta=load_checkpoint(req['weights'],device)
++        cube=parse_scramble_to_cube(row['scramble'])
++        solver=DeepCubeMCTS(model,device,verbose=False,beam_width=req['beam_width'],beam_depth=req['beam_depth'],eval_chunk=req['eval_chunk'])
++        if cuda:torch.cuda.synchronize(device)
++        row['initialization_wall_seconds']=time.perf_counter()-t0
++        search_start=time.perf_counter()
++        sol=solver.solve(cube,max_simulations=req['sims'],beam_only=req['beam_only'],
++            seconds=req['seconds'] if req['regime']=='time' else None,
++            max_evaluations=req['max_evaluations'] if req['regime']=='fixed' else None)
++        if cuda:torch.cuda.synchronize(device)
++        row['search_wall_seconds']=time.perf_counter()-search_start
++        row['evaluated_states']=solver.evaluated_states;row['method']=solver.last_method;row['reason']=solver.last_reason
++        if sol is not None:
++            check=replay(row['scramble'].split(),sol);row['independent_replay']=check
++            if not check['passed']: raise RuntimeError('Independent geometric replay failed')
++            row.update(status='solved',solution=sol,solution_length=len(sol))
++        else: row['status']='unsolved'
++        row['optimality_certified']=False  # neural score is not an admissible proof
++        row['cap_overrun_seconds']=max(0,row['search_wall_seconds']-req['seconds']) if req['regime']=='time' else None
++    except Exception as exc:
++        row.update(status='error',error=f'{type(exc).__name__}: {exc}')
++        if search_start is not None:row['search_wall_seconds']=time.perf_counter()-search_start
++    finally:
++        peak[0]=max(peak[0],process.memory_info().rss);done.set();thread.join()
++        mem=process.memory_info();os_peak=getattr(mem,'peak_wset',0)
++        if os.name!='nt':
++            import resource
++            os_peak=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss*(1 if sys.platform=='darwin' else 1024)
++        row['peak_rss_bytes']=max(peak[0],os_peak)
++        row['peak_cuda_allocated_bytes']=torch.cuda.max_memory_allocated(device) if cuda and torch.cuda.is_available() else None
++        row['peak_cuda_reserved_bytes']=torch.cuda.max_memory_reserved(device) if cuda and torch.cuda.is_available() else None
++        row['worker_wall_seconds']=time.perf_counter()-t0
++        row['torch_version']=str(torch.__version__);row['device']=str(device)
++        row['gpu_name']=torch.cuda.get_device_name(device) if cuda and torch.cuda.is_available() else None
++    return row
+ 
+-
+-def generate_scramble(depth, rng=random):
+-    cube = SOCCube()
+-    moves = []
+-    last_face = -1
+-    for _ in range(depth):
+-        while True:
+-            mv = rng.randint(0, 17)
+-            if mv // 3 != last_face:
+-                last_face = mv // 3
+-                break
+-        cube.apply_move(mv)
+-        moves.append(ACTION_NAMES[mv])
+-    return cube, " ".join(moves)
+-
+-
+-def run_benchmark(weights_path="deepcube_soc_checkpoint.pt", depths=(4, 6, 8, 10, 12),
+-                  trials_per_depth=10, sims=2000, seed=0, named=True, beam_width=1024):
+-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+-    model, meta = load_checkpoint(weights_path, device)
+-    solver = DeepCubeMCTS(model, device, verbose=False, beam_width=beam_width)
+-    rng = random.Random(seed)
+-
+-    print(f"Device: {device} | checkpoint iteration {meta.get('iteration')} (K={meta.get('k')}) | "
+-          f"beam {beam_width} | MCTS sims {sims}")
+-
+-    if named:
+-        print("\nNamed scrambles")
+-        print(f"{'Name':<24} | {'Solved':<7} | {'Len':<4} | {'Method':<6} | {'Time (s)':<9} | Solution")
+-        print("-" * 100)
+-        for name, scr in NAMED_SCRAMBLES.items():
+-            cube = parse_scramble_to_cube(scr)
+-            t0 = time.perf_counter()
+-            sol = solver.solve(cube, max_simulations=sims)
+-            dt = time.perf_counter() - t0
+-            ok = sol is not None and replay_solves(cube, sol)
+-            print(f"{name:<24} | {str(ok):<7} | {len(sol) if sol else '-':<4} | "
+-                  f"{solver.last_method or '-':<6} | {dt:<9.3f} | {' '.join(sol) if sol else ''}")
+-
+-    print("\nRandom scrambles")
+-    print(f"{'Depth':<8} | {'Solved':<10} | {'Avg Len':<10} | {'Optimal <= D':<14} | {'via beam':<9} | {'Avg Time (s)':<12}")
+-    print("-" * 78)
+-
+-    for d in depths:
+-        solved_count = optimal_count = beam_count = total_len = 0
+-        total_time = 0.0
+-        for _ in range(trials_per_depth):
+-            cube, _ = generate_scramble(d, rng)
+-            t0 = time.perf_counter()
+-            sol = solver.solve(cube, max_simulations=sims)
+-            t1 = time.perf_counter()
+-            if sol is not None and replay_solves(cube, sol):          # only count verified solutions
+-                solved_count += 1
+-                total_len += len(sol)
+-                total_time += (t1 - t0)
+-                optimal_count += len(sol) <= d
+-                beam_count += solver.last_method == "beam"
+-
+-        avg_len = (total_len / solved_count) if solved_count else 0.0
+-        avg_time = (total_time / solved_count) if solved_count else 0.0
+-        print(f"{d:<8} | {f'{solved_count}/{trials_per_depth}':<10} | {avg_len:<10.2f} | "
+-              f"{f'{optimal_count}/{trials_per_depth}':<14} | {beam_count:<9} | {avg_time:<12.4f}")
+-
+-
+-if __name__ == "__main__":
+-    ap = argparse.ArgumentParser()
+-    ap.add_argument("--weights", default="deepcube_soc_checkpoint.pt")
+-    ap.add_argument("--depths", type=int, nargs="+", default=[4, 6, 8, 10, 12])
+-    ap.add_argument("--trials", type=int, default=10)
+-    ap.add_argument("--sims", type=int, default=2000)
+-    ap.add_argument("--beam-width", type=int, default=1024)
+-    ap.add_argument("--seed", type=int, default=0)
+-    ap.add_argument("--no-named", action="store_true")
+-    a = ap.parse_args()
+-    run_benchmark(a.weights, tuple(a.depths), a.trials, a.sims, a.seed, not a.no_named, a.beam_width)
++def main():
++    ap=argparse.ArgumentParser()
++    ap.add_argument('--worker',action='store_true')
++    ap.add_argument('--weights',default=str(ROOT/'deepcube_soc_checkpoint.pt'))
++    ap.add_argument('--cases',default=str(ROOT/'data/cases.json'))
++    ap.add_argument('--output',default='chapter2_results.json')
++    ap.add_argument('--device',default='cuda')
++    ap.add_argument('--beam-depth',type=int,default=28);ap.add_argument('--beam-width',type=int,default=1024)
++    ap.add_argument('--eval-chunk',type=int,default=4096);ap.add_argument('--sims',type=int,default=5000)
++    ap.add_argument('--beam-only',action='store_true');ap.add_argument('--seconds',type=float,default=60)
++    ap.add_argument('--max-evaluations',type=int,default=1000000)
++    ap.add_argument('--heldout-per-depth',type=int,default=100);ap.add_argument('--seed',type=int,default=20261117)
++    ap.add_argument('--regimes',nargs='+',choices=['fixed','time'],default=['fixed','time'])
++    ap.add_argument('--limit',type=int,default=None,help='Smoke testing only; truncates case list')
++    a=ap.parse_args()
++    if a.worker:
++        print(json.dumps(worker(json.load(sys.stdin))));return
++    if min(a.beam_depth,a.beam_width,a.eval_chunk,a.max_evaluations,a.seconds)<=0 or a.heldout_per_depth<0:
++        ap.error('Invalid budget')
++    if sha(a.weights)!=EXPECTED:ap.error('Checkpoint hash differs from the frozen env-v2 checkpoint')
++    cases=make_cases(a.cases,a.heldout_per_depth,a.seed)
++    if a.limit is not None:cases=cases[:a.limit]
++    out=Path(a.output);out.parent.mkdir(parents=True,exist_ok=True)
++    casepath=out.with_suffix('.cases.json');casepath.write_text(json.dumps(cases,indent=2))
++    result=dict(schema='soc-chapter2-benchmark-v1',checkpoint_sha256=sha(a.weights),
++        chapter1_cases_sha256=sha(a.cases),evaluation_cases_sha256=sha(casepath),settings=vars(a),
++        platform=platform.platform(),python=sys.version,rows=[])
++    start=time.perf_counter()
++    def save():
++        result['total_wall_seconds']=time.perf_counter()-start
++        result['sum_trial_wall_seconds']=sum(r['process_wall_seconds'] for r in result['rows'])
++        result['summary']={reg:dict(trials=sum(r['regime']==reg for r in result['rows']),
++            solved=sum(r['regime']==reg and r['status']=='solved' for r in result['rows'])) for reg in a.regimes}
++        tmp=out.with_suffix('.tmp');tmp.write_text(json.dumps(result,indent=2));os.replace(tmp,out)
++    for i,case in enumerate(cases):
++        regimes=a.regimes if i%2==0 else list(reversed(a.regimes))
++        for reg in regimes:
++            req=dict(vars(a),case=case,regime=reg,weights=str(Path(a.weights).resolve()))
++            t=time.perf_counter()
++            p=subprocess.run([sys.executable,'-m','deepcube.benchmark','--worker'],input=json.dumps(req),text=True,capture_output=True)
++            try: row=json.loads(p.stdout)
++            except Exception:row=dict(case,regime=reg,status='error',error=p.stderr[-4000:],returncode=p.returncode)
++            row['process_wall_seconds']=time.perf_counter()-t
++            result['rows'].append(row);save()
++            print(case['case_id'],reg,row['status'],round(row['process_wall_seconds'],3),flush=True)
++    save()
++if __name__=='__main__':main()
+--- original/geometry.py
++++ updated/geometry.py
+@@ -0,0 +1,31 @@
++"""Independent sticker replay: integer geometry, no env-v2 move tables."""
++FACES = {'U': (1, 1), 'D': (1, -1), 'R': (0, 1), 'L': (0, -1), 'F': (2, 1), 'B': (2, -1)}
++def identity():
++    out = []
++    for axis in range(3):
++        for sign in (-1, 1):
++            for a in (-1, 0, 1):
++                for b in (-1, 0, 1):
++                    p, n = [0]*3, [0]*3
++                    p[axis] = n[axis] = sign
++                    p[(axis+1)%3], p[(axis+2)%3] = a, b
++                    out.append((tuple(p), tuple(n)))
++    return out
++
++def rotate(v, axis, sign):
++    w = list(v); i, j = (axis+1)%3, (axis+2)%3
++    w[i], w[j] = -sign*v[j], sign*v[i]
++    return tuple(w)
++
++def replay(scramble, solution):
++    state = identity(); omega = 0
++    for m in list(scramble) + list(solution):
++        if m not in [f+s for f in FACES for s in ('', '2', "'")]:
++            raise ValueError('Invalid move '+repr(m))
++        axis, sign = FACES[m[0]]
++        turns = 2 if m.endswith('2') else 3 if m.endswith("'") else 1
++        if m[0] == 'U': omega = (omega + turns) % 4
++        for _ in range(turns):
++            state = [(rotate(p,axis,-sign), rotate(n,axis,-sign)) if p[axis]==sign else (p,n) for p,n in state]
++    return {'stickers_solved': state == identity(), 'u_center': omega,
++            'passed': state == identity() and omega == 0}
+--- original/mcts_solver.py
++++ updated/mcts_solver.py
+@@ -2,7 +2,7 @@
+ """
+ Hybrid solver for the SOC-Cube.
+ 
+-1) Batched neural beam search (fully vectorised, width 1024, depth <= 18):
++1) Batched neural beam search (fully vectorised, width 1024, configurable depth, default 28):
+        score(s') = v(s') + prior_weight * log pi(a | s)          prior_weight = 0.3
+    The *local* one-step log-prior guides move choice without the compounding penalty of a
+    cumulative log-prob over deep horizons; the value head supplies the global ordering.
+@@ -13,6 +13,7 @@
+    and states already expanded elsewhere in the tree are penalised to kill loops.
+ """
+ import math
++import time
+ 
+ import numpy as np
+ import torch
+@@ -33,6 +34,10 @@
+     c = start_cube.copy()
+     c.apply_moves(move_names)
+     return c.is_solved()
++
++
++class SearchBudgetExceeded(Exception):
++    pass
+ 
+ 
+ class MCTSNode:
+@@ -52,7 +57,7 @@
+ 
+ class DeepCubeMCTS:
+     def __init__(self, model, device, c=2.5, nu=1.0, verbose=True,
+-                 beam_width=1024, beam_depth=18, prior_weight=0.3, eval_chunk=16384):
++                 beam_width=1024, beam_depth=28, prior_weight=0.3, eval_chunk=16384):
+         self.model = model
+         self.device = device
+         self.c = c
+@@ -63,6 +68,18 @@
+         self.prior_weight = prior_weight
+         self.eval_chunk = eval_chunk
+         self.last_method = None
++        self.deadline = None
++        self.max_evaluations = None
++        self.evaluated_states = 0
++        self.last_reason = None
++
++    def _check_budget(self, count=0):
++        if self.deadline is not None and time.perf_counter() >= self.deadline:
++            self.last_reason = "time_budget"
++            raise SearchBudgetExceeded()
++        if self.max_evaluations is not None and self.evaluated_states + count > self.max_evaluations:
++            self.last_reason = "evaluation_budget"
++            raise SearchBudgetExceeded()
+ 
+     # ------------------------------------------------------------------ #
+     @torch.no_grad()
+@@ -70,14 +87,36 @@
+         """idx: (N,21) active indices -> (v (N,), log_softmax policy (N,18)) as NumPy."""
+         vs, lps = [], []
+         for i in range(0, idx.shape[0], self.eval_chunk):
++            self._check_budget(min(self.eval_chunk, idx.shape[0] - i))
++            self.evaluated_states += min(self.eval_chunk, idx.shape[0] - i)
+             x = indices_to_onehot(torch.from_numpy(idx[i:i + self.eval_chunk]).to(self.device))
+             v, logits = self.model(x)
+             vs.append(v.squeeze(1).float().cpu())
+             lps.append(torch.log_softmax(logits.float(), dim=1).cpu())
++        self._check_budget()
+         return torch.cat(vs).numpy(), torch.cat(lps).numpy()
+ 
+     # ------------------------------------------------------------------ #
+-    def solve(self, start_cube, max_simulations=5000):
++    def solve(self, start_cube, max_simulations=5000, seconds=None, max_evaluations=None,
++              beam_only=False):
++        if seconds is not None and seconds <= 0:
++            raise ValueError("seconds must be positive")
++        if max_evaluations is not None and max_evaluations <= 0:
++            raise ValueError("max_evaluations must be positive")
++        self.deadline = None if seconds is None else time.perf_counter() + seconds
++        self.max_evaluations = max_evaluations
++        self.evaluated_states = 0
++        self.last_reason = "search_exhausted"
++        try:
++            result = self._solve(start_cube, max_simulations, beam_only)
++            self._check_budget()
++            if result is not None:
++                self.last_reason = "goal"
++            return result
++        except SearchBudgetExceeded:
++            return None
++
++    def _solve(self, start_cube, max_simulations, beam_only):
+         self.last_method = None
+         if start_cube.is_solved():
+             self.last_method = "trivial"
+@@ -94,6 +133,9 @@
+             if self.verbose:
+                 print("WARNING: beam solution failed replay verification; falling back to MCTS.")
+ 
++        if beam_only:
++            self.last_reason = "beam_exhausted"
++            return None
+         if self.verbose:
+             print("Running MCTS tree search...")
+         names = self._mcts(start_cube, max_simulations)
+@@ -105,7 +147,7 @@
+     # ------------------------------------------------------------------ #
+     # 1) Vectorised neural beam search                                     #
+     # ------------------------------------------------------------------ #
+-    def _neural_beam_search(self, start_cube, beam_width=1024, max_depth=18):
++    def _neural_beam_search(self, start_cube, beam_width=1024, max_depth=28):
+         c, ct, e, ef, uc = start_cube.arrays()
+         visited = hash_states(c, ct, e, ef, uc)
+         _, logp = self._eval(slot_indices(c, ct, e, ef, uc))          # root policy (1,18)
+@@ -113,6 +155,7 @@
+         history = []                                                  # per depth: (parent_idx, action)
+ 
+         for depth in range(1, max_depth + 1):
++            self._check_budget()
+             cc, cct, ce, cef, cuc = expand_children(c, ct, e, ef, uc)  # (B,18,.)
+             valid = MOVE_FACE[None, :] != last_face[:, None]           # (B,18)
+ 
+@@ -170,11 +213,13 @@
+             return self._extract_path(sol_node)
+ 
+         for sim in range(max_simulations):
++            self._check_budget()
+             node = root
+             path = []
+ 
+             # tree policy descent
+             while node.is_expanded and len(node.children) == NUM_ACTIONS:
++                self._check_budget()
+                 sum_N = np.sum(node.N)
+                 U = self.c * node.P * (math.sqrt(max(1, sum_N)) / (1.0 + node.N))
+                 scores = (node.W - node.L) + U
+--- original/model.py
++++ updated/model.py
+@@ -1,5 +1,9 @@
+ # deepcube/model.py
+ import torch
++import os
++import random
++import warnings
++import numpy as np
+ import torch.nn as nn
+ import torch.nn.functional as F
+ 
+@@ -65,17 +69,29 @@
+                 head_dim=model.policy_fc.out_features)
+ 
+ 
+-def save_checkpoint(path, model, target_model=None, **meta):
++def save_checkpoint(path, model, target_model=None, optimizer=None, rng=None, **meta):
+     payload = {"model": model.state_dict(), "env_version": ENV_VERSION,
+                "net_config": net_config(model), **meta}
+     if target_model is not None:
+         payload["target_model"] = target_model.state_dict()
+-    torch.save(payload, path)
++    if optimizer is not None:
++        payload["optimizer"] = optimizer.state_dict()
++    if rng is not None:
++        ns = np.random.get_state()
++        payload["rng_state"] = {
++            "generator": rng.bit_generator.state,
++            "numpy": (ns[0], ns[1].tolist(), ns[2], ns[3], ns[4]),
++            "python": random.getstate(), "torch": torch.get_rng_state(),
++            "cuda": torch.cuda.get_rng_state_all() if torch.cuda.is_available() else [],
++        }
++    tmp = str(path) + ".tmp"
++    torch.save(payload, tmp)
++    os.replace(tmp, path)
+ 
+ 
+ def load_checkpoint(path, device, strict_env=True):
+     """Returns (model, meta). Accepts legacy raw state_dict files too (treated as env v1)."""
+-    ckpt = torch.load(path, map_location=device)
++    ckpt = torch.load(path, map_location="cpu", weights_only=True)
+     if not (isinstance(ckpt, dict) and "model" in ckpt):
+         ckpt = {"model": ckpt, "env_version": 1}
+     ver = ckpt.get("env_version", 1)
+@@ -87,5 +103,30 @@
+     model = DeepCubeSOCNet(**ckpt.get("net_config", {})).to(device)
+     model.load_state_dict(ckpt["model"])
+     model.eval()
+-    meta = {k: v for k, v in ckpt.items() if k not in ("model", "target_model")}
++    meta = {k: v for k, v in ckpt.items() if k != "model"}
+     return model, meta
++
++
++def restore_training_state(meta, target_model, optimizer, rng):
++    """Restore after constructing networks/optimizer, before sampling another batch."""
++    if "target_model" in meta:
++        target_model.load_state_dict(meta["target_model"])
++    if "optimizer" in meta:
++        optimizer.load_state_dict(meta["optimizer"])
++    state = meta.get("rng_state")
++    if state:
++        rng.bit_generator.state = state["generator"]
++        ns = state["numpy"]
++        np.random.set_state((ns[0], np.asarray(ns[1], dtype=np.uint32), *ns[2:]))
++        random.setstate(state["python"])
++        torch.set_rng_state(state["torch"].cpu())
++        if state["cuda"]:
++            if torch.cuda.is_available() and len(state["cuda"]) == torch.cuda.device_count():
++                torch.cuda.set_rng_state_all([x.cpu() for x in state["cuda"]])
++            else:
++                warnings.warn("CUDA RNG topology differs; exact CUDA continuation unavailable.")
++    missing = [k for k in ("target_model", "optimizer", "rng_state") if k not in meta]
++    if missing:
++        warnings.warn("Legacy checkpoint lacks " + ", ".join(missing) +
++                      "; weights resume is valid, but exact historical training continuation is unavailable.")
++    return not missing
+--- original/solve.py
++++ updated/solve.py
+@@ -33,7 +33,7 @@
+     parser.add_argument("--weights", type=str, default="deepcube_soc_checkpoint.pt", help="Path to checkpoint file")
+     parser.add_argument("--sims", type=int, default=5000, help="Max MCTS simulations (fallback solver)")
+     parser.add_argument("--beam-width", type=int, default=1024)
+-    parser.add_argument("--beam-depth", type=int, default=18)
++    parser.add_argument("--beam-depth", type=int, default=28)
+     args = parser.parse_args()
+ 
+     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

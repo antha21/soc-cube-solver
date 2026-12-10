@@ -1,0 +1,113 @@
+{
+  "case": "chapter1_019",
+  "state": "0103000407020605010100010201000001020a03000506040b09070800000000000000000100000101",
+  "mode": "archived_incumbent_fixed_order_cpu_diagnostic",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "seconds_cap": 60,
+  "search_seconds": 0.03579775799971685,
+  "proof": {
+    "root_probes": [
+      [
+        8,
+        4,
+        8,
+        5
+      ]
+    ],
+    "initial_incumbent": [
+      "D'",
+      "F2",
+      "D",
+      "B",
+      "D'",
+      "B'",
+      "L",
+      "F2",
+      "D",
+      "B'",
+      "U'",
+      "B"
+    ],
+    "tt_slots": 65536,
+    "orders_hex": "",
+    "native_sha256": "fee18931961f35053d4943e896d78ee2b06185e8bd8d62631332c98883896fca",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 8,
+        "outcome": "exhausted",
+        "seconds": 0.0003437710001890082,
+        "nodes": 88,
+        "pdb_cut": 82,
+        "tt_cut": 0,
+        "canonical_cut": 21,
+        "expanded": 6,
+        "leaf": 0,
+        "trace": 9751817889348156204,
+        "solution": null
+      },
+      {
+        "bound": 9,
+        "outcome": "exhausted",
+        "seconds": 0.00045528800001193304,
+        "nodes": 496,
+        "pdb_cut": 460,
+        "tt_cut": 0,
+        "canonical_cut": 153,
+        "expanded": 36,
+        "leaf": 0,
+        "trace": 18125387911871616704,
+        "solution": null
+      },
+      {
+        "bound": 10,
+        "outcome": "exhausted",
+        "seconds": 0.0029309040000953246,
+        "nodes": 4834,
+        "pdb_cut": 4473,
+        "tt_cut": 0,
+        "canonical_cut": 1665,
+        "expanded": 361,
+        "leaf": 0,
+        "trace": 9787092275160018680,
+        "solution": null
+      },
+      {
+        "bound": 11,
+        "outcome": "exhausted",
+        "seconds": 0.029067557999951532,
+        "nodes": 52429,
+        "pdb_cut": 48500,
+        "tt_cut": 2,
+        "canonical_cut": 18258,
+        "expanded": 3927,
+        "leaf": 0,
+        "trace": 1830678296934945178,
+        "solution": null
+      }
+    ],
+    "lower": 12,
+    "upper": 12,
+    "solution": [
+      "D'",
+      "F2",
+      "D",
+      "B",
+      "D'",
+      "B'",
+      "L",
+      "F2",
+      "D",
+      "B'",
+      "U'",
+      "B"
+    ],
+    "optimal": true
+  },
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "peak_rss_bytes": 227250176
+}

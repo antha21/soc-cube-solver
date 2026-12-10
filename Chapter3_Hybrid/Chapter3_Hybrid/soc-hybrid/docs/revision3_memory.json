@@ -1,0 +1,30 @@
+{
+  "setup": "Same radius-2 engine, no neural guide, identical scramble, 10000-record cap; traced Python/NumPy allocations during solve only. Excludes native allocations and total process RAM.",
+  "rows": [
+    {
+      "variant": "uploaded",
+      "python_traced_peak_bytes": 8189263,
+      "status": "memory_budget",
+      "moves": null,
+      "optimal": false,
+      "expanded": 753,
+      "generated": 10065,
+      "elapsed": 0.6753855729998577,
+      "method": "guided"
+    },
+    {
+      "variant": "revision3",
+      "python_traced_peak_bytes": 5830654,
+      "status": "memory_budget",
+      "moves": null,
+      "optimal": false,
+      "expanded": 753,
+      "generated": 10065,
+      "elapsed": 0.688214730999789,
+      "method": "guided",
+      "records": 9850,
+      "peak_open": 9113,
+      "heap_compactions": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{"event": "prepass", "process_elapsed": 4.738519200007431, "lower": 0, "upper": null}
+{"event": "verified_incumbent", "process_elapsed": 7.58079240002553, "source": "beam1024", "solution": ["L2", "F2", "U2", "L'", "R", "B2", "R2", "U2", "L2", "U", "B", "F", "R'", "F2", "D2", "F2", "D2", "F2", "D2", "L", "D'", "U'", "B"]}
+{"event": "verified_incumbent", "process_elapsed": 11.645025100006023, "source": "forward_ball_join", "solution": ["F'", "U", "D", "F2", "B2", "R'", "L2", "U2", "F'", "B", "R2", "U", "F", "B", "L'", "R'", "D2", "R'", "F'", "B", "L'", "R"]}
+{"event": "verified_incumbent", "process_elapsed": 11.852591000002576, "source": "stabilizer_lift_transport", "solution": ["L", "R", "U", "F2", "R2", "F'", "B'", "U2", "R'", "U", "D", "F", "L2", "D2", "B2", "R2", "B'", "L2", "B", "D2", "B"]}
+{"event": "contour", "process_elapsed": 13.752087800006848, "orientation": "forward", "bound": 7, "outcome": "exhausted", "credited": true, "lower": 8}
+{"event": "contour", "process_elapsed": 13.759318399999756, "orientation": "forward", "bound": 8, "outcome": "exhausted", "credited": true, "lower": 9}
+{"event": "contour", "process_elapsed": 13.763907100015786, "orientation": "forward", "bound": 9, "outcome": "exhausted", "credited": true, "lower": 10}
+{"event": "contour", "process_elapsed": 13.768861300020944, "orientation": "forward", "bound": 10, "outcome": "exhausted", "credited": true, "lower": 11}
+{"event": "contour", "process_elapsed": 13.774188800016418, "orientation": "forward", "bound": 11, "outcome": "exhausted", "credited": true, "lower": 12}
+{"event": "contour", "process_elapsed": 13.788519499998074, "orientation": "forward", "bound": 12, "outcome": "exhausted", "credited": true, "lower": 13}
+{"event": "contour", "process_elapsed": 13.899412400001893, "orientation": "forward", "bound": 13, "outcome": "exhausted", "credited": true, "lower": 14}
+{"event": "contour", "process_elapsed": 15.223134700005176, "orientation": "forward", "bound": 14, "outcome": "exhausted", "credited": true, "lower": 15}
+{"event": "contour", "process_elapsed": 32.59537360002287, "orientation": "forward", "bound": 15, "outcome": "exhausted", "credited": true, "lower": 16}
+{"event": "contour", "process_elapsed": 58.501413600024534, "orientation": "forward", "bound": 16, "outcome": "interrupted", "credited": false, "lower": 16}

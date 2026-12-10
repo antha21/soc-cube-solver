@@ -1,0 +1,1 @@
+PASS: independent radius-3 BFS 3502 states, all replayed; 144 randomized order/TT certificates; interrupted and falsified proofs; four Superflip lifts.

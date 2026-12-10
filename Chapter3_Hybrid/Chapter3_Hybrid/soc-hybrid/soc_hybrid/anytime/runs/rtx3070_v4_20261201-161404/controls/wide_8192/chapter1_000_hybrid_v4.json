@@ -1,0 +1,133 @@
+{
+  "mode": "hybrid_v4",
+  "state": "040302070500010601020102020102010008030b0409010a0502060700010101000101010100000100",
+  "proof": {
+    "format": "SOC-anytime-v4",
+    "segments": [
+      {
+        "stage": "prepass",
+        "orientation": "forward",
+        "certificate": {
+          "root_probes": [
+            [
+              3,
+              3,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          "root_in_time": true,
+          "initial_incumbent": [
+            "L",
+            "F'",
+            "B"
+          ],
+          "tt_slots": 0,
+          "orders_hex": "",
+          "native_sha256": "ac7e7cf20c356aed0b023be1296924eb05b74e5ab0133f53ec2a7e409176ac0b",
+          "pdb_sha256": {
+            "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+            "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+          },
+          "contours": [],
+          "perimeter": {
+            "format": "SOC-V4-prefix2",
+            "radius": 7,
+            "sha256": "ae27a04ec136c75573d863dc8910649994da58623b7252a009cfc50163687dbf",
+            "threads": 8,
+            "boundary_sha256": "ea10ed90a96d7282b20b0a28a57d80535b9bc4ba54caaf819fbd5bbc4d13f5e4",
+            "tt_mib": 0,
+            "filter_enabled": true
+          },
+          "lower": 3,
+          "upper": 3,
+          "solution": [
+            "L",
+            "F'",
+            "B"
+          ],
+          "optimal": true
+        }
+      }
+    ],
+    "orientation_probe": null,
+    "solution": [
+      "L",
+      "F'",
+      "B"
+    ],
+    "upper": 3,
+    "lower": 3,
+    "optimal": true
+  },
+  "solution": [
+    "L",
+    "F'",
+    "B"
+  ],
+  "upper": 3,
+  "lower": 3,
+  "optimal": true,
+  "device": "cuda",
+  "backend": "native",
+  "hardware": "AMD64",
+  "torch_version": null,
+  "checkpoint_sha256": null,
+  "profile": "wide_8192",
+  "effective": {
+    "pre": 2.0,
+    "beam": 8.75,
+    "tt_mib": 2048,
+    "fp16": true,
+    "join": true,
+    "boundary": true,
+    "inverse": true,
+    "back_depth": 14,
+    "width": 8192
+  },
+  "incumbents": [
+    {
+      "source": "exact_root_ball",
+      "length": 3,
+      "process_seconds": 4.759261700004572
+    }
+  ],
+  "phase": {},
+  "bidirectional": {},
+  "prepass_seconds": 0.024768400005996227,
+  "beam_seconds": 0.03050490000168793,
+  "beam_budget_seconds": 8.75,
+  "beam_overrun_seconds": 0.0,
+  "proof_stage_seconds": 0.0005562999867834151,
+  "initialization_seconds": 4.758648000017274,
+  "search_seconds": 0.05582959999446757,
+  "wall_cap_seconds": 60.0,
+  "first_verified_seconds": 4.759261700004572,
+  "peak_rss_bytes": 2927554560,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "network_evaluations": 0,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "id": "chapter1_000",
+  "k": 4,
+  "process_seconds": 4.933479100000113
+}

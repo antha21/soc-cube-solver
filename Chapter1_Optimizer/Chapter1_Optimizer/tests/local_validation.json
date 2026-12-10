@@ -1,0 +1,167 @@
+{
+  "physics_cases": 2000,
+  "solver_smoke_cases": 10,
+  "failure_cases": 3,
+  "fixture": "synthetic admissible 0/1 abstraction bounds, not real PDB generation",
+  "cuda_compiled": false,
+  "cuda_generated": false,
+  "rows": [
+    {
+      "scramble": "",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": false,
+      "nodes": 1,
+      "elapsed_seconds": 9.6295e-05,
+      "moves": []
+    },
+    {
+      "scramble": "",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": true,
+      "nodes": 1,
+      "elapsed_seconds": 6.9064e-05,
+      "moves": []
+    },
+    {
+      "scramble": "U",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": false,
+      "nodes": 4,
+      "elapsed_seconds": 6.9064e-05,
+      "moves": [
+        "U'"
+      ]
+    },
+    {
+      "scramble": "U",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": true,
+      "nodes": 4,
+      "elapsed_seconds": 6.9584e-05,
+      "moves": [
+        "U'"
+      ]
+    },
+    {
+      "scramble": "R B'",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": false,
+      "nodes": 246,
+      "elapsed_seconds": 0.000468045,
+      "moves": [
+        "B",
+        "R'"
+      ]
+    },
+    {
+      "scramble": "R B'",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": true,
+      "nodes": 246,
+      "elapsed_seconds": 0.000419211,
+      "moves": [
+        "B",
+        "R'"
+      ]
+    },
+    {
+      "scramble": "U R F",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": false,
+      "nodes": 3129,
+      "elapsed_seconds": 0.001227197,
+      "moves": [
+        "F'",
+        "R'",
+        "U'"
+      ]
+    },
+    {
+      "scramble": "U R F",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": true,
+      "nodes": 3129,
+      "elapsed_seconds": 0.002280141,
+      "moves": [
+        "F'",
+        "R'",
+        "U'"
+      ]
+    },
+    {
+      "scramble": "U R F D",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": false,
+      "nodes": 18715,
+      "elapsed_seconds": 0.005383753,
+      "moves": [
+        "D'",
+        "F'",
+        "R'",
+        "U'"
+      ]
+    },
+    {
+      "scramble": "U R F D",
+      "status": "solved",
+      "reason": "goal",
+      "optimal": true,
+      "dual": true,
+      "nodes": 18715,
+      "elapsed_seconds": 0.010162626,
+      "moves": [
+        "D'",
+        "F'",
+        "R'",
+        "U'"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "status": "unsolved",
+      "reason": "depth_bound_exhausted",
+      "optimal": false,
+      "dual": false,
+      "nodes": 0,
+      "elapsed_seconds": 7.51e-07,
+      "moves": []
+    },
+    {
+      "status": "timeout",
+      "reason": "time_budget",
+      "optimal": false,
+      "dual": false,
+      "nodes": 0,
+      "elapsed_seconds": 8.1443e-05,
+      "moves": []
+    },
+    {
+      "status": "timeout",
+      "reason": "node_budget",
+      "optimal": false,
+      "dual": false,
+      "nodes": 1,
+      "elapsed_seconds": 6.1462e-05,
+      "moves": []
+    }
+  ]
+}

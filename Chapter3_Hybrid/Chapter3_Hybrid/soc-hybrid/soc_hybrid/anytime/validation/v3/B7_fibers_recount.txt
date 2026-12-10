@@ -1,0 +1,11 @@
+fiber 0 1 0 0 0
+fiber 1 19 0 0 0
+fiber 2 262 0 0 0
+fiber 3 3502 0 0 0
+fiber 4 46741 0 0 0
+fiber 5 621533 116 0 0
+fiber 6 8234591 5496 0 0
+fiber 7 108887525 155598 0 0
+center 1 14 U' R' L D U' R L' F2 B2 U D' L R' D
+center 2 10 R D2 B2 U2 R' L B2 D2 F2 L'
+center 3 14 D' R L' D U' B2 F2 L R' U D' L' R U

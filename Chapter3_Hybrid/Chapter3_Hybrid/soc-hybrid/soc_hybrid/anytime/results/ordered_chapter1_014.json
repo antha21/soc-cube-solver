@@ -1,0 +1,103 @@
+{
+  "case": "chapter1_014",
+  "state": "0602030701000504020002020102000003080b070a0502000104060901010000010001000000000000",
+  "mode": "archived_incumbent_fresh_policy_cpu",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "seconds_cap": 60,
+  "search_seconds": 0.07722717900014686,
+  "proof": {
+    "root_probes": [
+      [
+        9,
+        6,
+        9,
+        8
+      ]
+    ],
+    "initial_incumbent": [
+      "F'",
+      "D",
+      "R",
+      "F'",
+      "L'",
+      "D2",
+      "L",
+      "R",
+      "F'",
+      "L",
+      "F'",
+      "B2"
+    ],
+    "tt_slots": 65536,
+    "orders_hex": "0e010d09080b0c0002030f100a0604070511000d0c0e020b01090a10080f0307060511040e090c080d06010003070b04020a0510110f020d000e080c010907030a0b10060405110f05010d0703080e04090b0c02000a0610110f0401080b0509030f060a0207100e00110c0d03010e0504100008020d0b0f090a0c11070607080100060b020e0d09110310050c0a0f04060b0709100a010e080511020d0f00030c040b0e090a110601050f0d0c02041008030007010e04050d080c0b0a00020307090f061110080b090a0d04030711050c000e011006020f0405080a0709030e010d0211060b10000c0f0d0c080b060e0302070f0911050a100100040c080b0403050d010702090a0e111000060f03050b0409010e0f08110a060c02100d00070e061105030c0d080b0f041009010a0002070e10090d01060a080b040c1105030207000f0e080f09100d06110a0c070b050302010004",
+    "native_sha256": "fee18931961f35053d4943e896d78ee2b06185e8bd8d62631332c98883896fca",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 9,
+        "outcome": "exhausted",
+        "seconds": 0.0002597459997559781,
+        "nodes": 166,
+        "pdb_cut": 154,
+        "tt_cut": 0,
+        "canonical_cut": 51,
+        "expanded": 12,
+        "leaf": 0,
+        "trace": 14757589422986672158,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 10,
+        "outcome": "exhausted",
+        "seconds": 0.001278294000258029,
+        "nodes": 2212,
+        "pdb_cut": 2049,
+        "tt_cut": 0,
+        "canonical_cut": 723,
+        "expanded": 163,
+        "leaf": 0,
+        "trace": 2124545777445189617,
+        "solution": null,
+        "credited": true
+      },
+      {
+        "bound": 11,
+        "outcome": "exhausted",
+        "seconds": 0.0114272480004729,
+        "nodes": 25951,
+        "pdb_cut": 24013,
+        "tt_cut": 0,
+        "canonical_cut": 8934,
+        "expanded": 1938,
+        "leaf": 0,
+        "trace": 1891332889062266273,
+        "solution": null,
+        "credited": true
+      }
+    ],
+    "lower": 12,
+    "upper": 12,
+    "solution": [
+      "F'",
+      "D",
+      "R",
+      "F'",
+      "L'",
+      "D2",
+      "L",
+      "R",
+      "F'",
+      "L",
+      "F'",
+      "B2"
+    ],
+    "optimal": true
+  },
+  "peak_rss_bytes": 572203008,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0
+}

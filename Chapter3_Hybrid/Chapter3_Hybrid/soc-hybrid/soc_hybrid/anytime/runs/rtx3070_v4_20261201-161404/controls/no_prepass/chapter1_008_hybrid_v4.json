@@ -1,0 +1,786 @@
+{
+  "mode": "hybrid_v4",
+  "state": "030406000205010701010102020201020009080a0b0607020401030501000101010100010001010001",
+  "proof": {
+    "format": "SOC-anytime-v4",
+    "segments": [
+      {
+        "stage": "prepass",
+        "orientation": "forward",
+        "certificate": {
+          "root_probes": [
+            [
+              6,
+              6,
+              6,
+              8
+            ],
+            [
+              6,
+              6,
+              6,
+              8
+            ],
+            [
+              6,
+              6,
+              6,
+              8
+            ],
+            [
+              6,
+              6,
+              6,
+              8
+            ]
+          ],
+          "root_in_time": false,
+          "initial_incumbent": null,
+          "tt_slots": 0,
+          "orders_hex": "",
+          "native_sha256": "ac7e7cf20c356aed0b023be1296924eb05b74e5ab0133f53ec2a7e409176ac0b",
+          "pdb_sha256": {
+            "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+            "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+          },
+          "contours": [],
+          "perimeter": {
+            "format": "SOC-V4-prefix2",
+            "radius": 7,
+            "sha256": "ae27a04ec136c75573d863dc8910649994da58623b7252a009cfc50163687dbf",
+            "threads": 8,
+            "boundary_sha256": "ea10ed90a96d7282b20b0a28a57d80535b9bc4ba54caaf819fbd5bbc4d13f5e4",
+            "tt_mib": 0,
+            "filter_enabled": true
+          },
+          "lower": 0,
+          "upper": null,
+          "solution": null,
+          "optimal": false
+        }
+      },
+      {
+        "stage": "main",
+        "orientation": "forward",
+        "certificate": {
+          "root_probes": [
+            [
+              6,
+              6,
+              6,
+              8
+            ],
+            [
+              6,
+              6,
+              6,
+              8
+            ],
+            [
+              6,
+              6,
+              6,
+              8
+            ],
+            [
+              6,
+              6,
+              6,
+              8
+            ]
+          ],
+          "root_in_time": true,
+          "initial_incumbent": [
+            "R2",
+            "U'",
+            "R",
+            "F'",
+            "B",
+            "D",
+            "L'",
+            "R2"
+          ],
+          "tt_slots": 0,
+          "orders_hex": "",
+          "native_sha256": "ac7e7cf20c356aed0b023be1296924eb05b74e5ab0133f53ec2a7e409176ac0b",
+          "pdb_sha256": {
+            "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+            "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+          },
+          "contours": [],
+          "perimeter": {
+            "format": "SOC-V4-prefix2",
+            "radius": 7,
+            "sha256": "ae27a04ec136c75573d863dc8910649994da58623b7252a009cfc50163687dbf",
+            "threads": 8,
+            "boundary_sha256": "ea10ed90a96d7282b20b0a28a57d80535b9bc4ba54caaf819fbd5bbc4d13f5e4",
+            "tt_mib": 2048,
+            "filter_enabled": true
+          },
+          "continued_lower": 0,
+          "lower": 8,
+          "upper": 8,
+          "solution": [
+            "R2",
+            "U'",
+            "R",
+            "F'",
+            "B",
+            "D",
+            "L'",
+            "R2"
+          ],
+          "optimal": true
+        }
+      }
+    ],
+    "orientation_probe": {
+      "bound": 0,
+      "selected": "forward",
+      "prefixes": null
+    },
+    "solution": [
+      "R2",
+      "U'",
+      "R",
+      "F'",
+      "B",
+      "D",
+      "L'",
+      "R2"
+    ],
+    "upper": 8,
+    "lower": 8,
+    "optimal": true
+  },
+  "solution": [
+    "R2",
+    "U'",
+    "R",
+    "F'",
+    "B",
+    "D",
+    "L'",
+    "R2"
+  ],
+  "upper": 8,
+  "lower": 8,
+  "optimal": true,
+  "device": "cuda",
+  "backend": "cuda-fp16",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "torch_version": "2.14.1+cu126",
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "profile": "no_prepass",
+  "effective": {
+    "pre": 0.0,
+    "beam": 8.75,
+    "tt_mib": 2048,
+    "fp16": true,
+    "join": true,
+    "boundary": true,
+    "inverse": true,
+    "back_depth": 14,
+    "width": 32768
+  },
+  "incumbents": [
+    {
+      "source": "beam1024",
+      "length": 8,
+      "process_seconds": 7.202291399997193
+    }
+  ],
+  "phase": {
+    "visits": 142885888,
+    "transport": {
+      "transport_frames": 0,
+      "attempted_lifts": 0,
+      "phase_visits": 0
+    }
+  },
+  "bidirectional": {
+    "beam_width": 32768,
+    "max_depth": 24,
+    "plies": [
+      [
+        0,
+        0,
+        1,
+        18
+      ],
+      [
+        0,
+        1,
+        1,
+        18
+      ],
+      [
+        0,
+        0,
+        2,
+        243
+      ],
+      [
+        0,
+        1,
+        2,
+        243
+      ],
+      [
+        0,
+        0,
+        3,
+        3240
+      ],
+      [
+        0,
+        1,
+        3,
+        3240
+      ],
+      [
+        0,
+        0,
+        4,
+        32768
+      ],
+      [
+        0,
+        1,
+        4,
+        32768
+      ],
+      [
+        0,
+        0,
+        5,
+        32768
+      ],
+      [
+        0,
+        1,
+        5,
+        32768
+      ],
+      [
+        0,
+        0,
+        6,
+        32768
+      ],
+      [
+        0,
+        1,
+        6,
+        32768
+      ],
+      [
+        0,
+        0,
+        7,
+        32768
+      ],
+      [
+        0,
+        1,
+        7,
+        32768
+      ],
+      [
+        0,
+        0,
+        8,
+        32768
+      ],
+      [
+        1,
+        0,
+        1,
+        18
+      ],
+      [
+        1,
+        1,
+        1,
+        18
+      ],
+      [
+        1,
+        0,
+        2,
+        243
+      ],
+      [
+        1,
+        1,
+        2,
+        243
+      ],
+      [
+        1,
+        0,
+        3,
+        3240
+      ],
+      [
+        1,
+        1,
+        3,
+        3240
+      ],
+      [
+        1,
+        0,
+        4,
+        32768
+      ],
+      [
+        1,
+        1,
+        4,
+        32768
+      ],
+      [
+        1,
+        0,
+        5,
+        32768
+      ],
+      [
+        1,
+        1,
+        5,
+        32768
+      ],
+      [
+        1,
+        0,
+        6,
+        32768
+      ],
+      [
+        1,
+        1,
+        6,
+        32768
+      ],
+      [
+        1,
+        0,
+        7,
+        32768
+      ],
+      [
+        1,
+        1,
+        7,
+        32768
+      ],
+      [
+        1,
+        0,
+        8,
+        32768
+      ],
+      [
+        2,
+        0,
+        1,
+        18
+      ],
+      [
+        2,
+        1,
+        1,
+        18
+      ],
+      [
+        2,
+        0,
+        2,
+        243
+      ],
+      [
+        2,
+        1,
+        2,
+        243
+      ],
+      [
+        2,
+        0,
+        3,
+        3240
+      ],
+      [
+        2,
+        1,
+        3,
+        3240
+      ],
+      [
+        2,
+        0,
+        4,
+        32768
+      ],
+      [
+        2,
+        1,
+        4,
+        32768
+      ],
+      [
+        2,
+        0,
+        5,
+        32768
+      ],
+      [
+        2,
+        1,
+        5,
+        32768
+      ],
+      [
+        2,
+        0,
+        6,
+        32768
+      ],
+      [
+        2,
+        1,
+        6,
+        32768
+      ],
+      [
+        2,
+        0,
+        7,
+        32768
+      ],
+      [
+        2,
+        1,
+        7,
+        32768
+      ],
+      [
+        2,
+        0,
+        8,
+        32768
+      ],
+      [
+        3,
+        0,
+        1,
+        18
+      ],
+      [
+        3,
+        1,
+        1,
+        18
+      ],
+      [
+        3,
+        0,
+        2,
+        243
+      ],
+      [
+        3,
+        1,
+        2,
+        243
+      ],
+      [
+        3,
+        0,
+        3,
+        3240
+      ],
+      [
+        3,
+        1,
+        3,
+        3240
+      ],
+      [
+        3,
+        0,
+        4,
+        32768
+      ],
+      [
+        3,
+        1,
+        4,
+        32768
+      ],
+      [
+        3,
+        0,
+        5,
+        32768
+      ],
+      [
+        3,
+        1,
+        5,
+        32768
+      ],
+      [
+        3,
+        0,
+        6,
+        32768
+      ],
+      [
+        3,
+        1,
+        6,
+        32768
+      ],
+      [
+        3,
+        0,
+        7,
+        32768
+      ],
+      [
+        3,
+        1,
+        7,
+        32768
+      ]
+    ],
+    "orbit_collisions": 25196,
+    "yaw_roots": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ball_probes": 669364,
+    "ball_hits": 22579,
+    "ball_plies": [
+      [
+        0,
+        1,
+        18,
+        1
+      ],
+      [
+        0,
+        2,
+        243,
+        3
+      ],
+      [
+        0,
+        3,
+        3240,
+        15
+      ],
+      [
+        0,
+        4,
+        32768,
+        46
+      ],
+      [
+        0,
+        5,
+        32768,
+        190
+      ],
+      [
+        0,
+        6,
+        32768,
+        700
+      ],
+      [
+        0,
+        7,
+        32768,
+        1889
+      ],
+      [
+        0,
+        8,
+        32768,
+        2918
+      ],
+      [
+        1,
+        1,
+        18,
+        1
+      ],
+      [
+        1,
+        2,
+        243,
+        3
+      ],
+      [
+        1,
+        3,
+        3240,
+        15
+      ],
+      [
+        1,
+        4,
+        32768,
+        46
+      ],
+      [
+        1,
+        5,
+        32768,
+        185
+      ],
+      [
+        1,
+        6,
+        32768,
+        677
+      ],
+      [
+        1,
+        7,
+        32768,
+        2051
+      ],
+      [
+        1,
+        8,
+        32768,
+        2865
+      ],
+      [
+        2,
+        1,
+        18,
+        1
+      ],
+      [
+        2,
+        2,
+        243,
+        3
+      ],
+      [
+        2,
+        3,
+        3240,
+        15
+      ],
+      [
+        2,
+        4,
+        32768,
+        46
+      ],
+      [
+        2,
+        5,
+        32768,
+        194
+      ],
+      [
+        2,
+        6,
+        32768,
+        696
+      ],
+      [
+        2,
+        7,
+        32768,
+        1889
+      ],
+      [
+        2,
+        8,
+        32768,
+        2735
+      ],
+      [
+        3,
+        1,
+        18,
+        1
+      ],
+      [
+        3,
+        2,
+        243,
+        3
+      ],
+      [
+        3,
+        3,
+        3240,
+        15
+      ],
+      [
+        3,
+        4,
+        32768,
+        46
+      ],
+      [
+        3,
+        5,
+        32768,
+        182
+      ],
+      [
+        3,
+        6,
+        32768,
+        632
+      ],
+      [
+        3,
+        7,
+        32768,
+        1835
+      ],
+      [
+        3,
+        8,
+        32768,
+        2681
+      ]
+    ],
+    "retained_orbits": [
+      273878,
+      175693
+    ]
+  },
+  "prepass_seconds": 0.012654799997108057,
+  "beam_seconds": 8.715510899986839,
+  "beam_budget_seconds": 8.75,
+  "beam_overrun_seconds": 0.0,
+  "proof_stage_seconds": 0.24190960000851192,
+  "initialization_seconds": 4.87912789999973,
+  "search_seconds": 8.970075299992459,
+  "wall_cap_seconds": 60.0,
+  "first_verified_seconds": 7.202291399997193,
+  "peak_rss_bytes": 6162092032,
+  "peak_cuda_allocated_bytes": 235426816,
+  "peak_cuda_reserved_bytes": 306184192,
+  "network_evaluations": 1032808,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "id": "chapter1_008",
+  "k": 8,
+  "process_seconds": 14.387290099984966
+}

@@ -1,0 +1,14 @@
+{
+  "source_archive": "Optimizer.zip",
+  "archive_sha256": "dd67df506844fbeb3f1748f40b1267a2d30f19260017cc918f0413c6d2c1489b",
+  "original_files": {
+    "include/common.hpp": "368d6cb37996f5085e2783e71d5ac4117afffa5f0e729fc1d6121ae6b830126c",
+    "include/lehmer.hpp": "1fe374aec78054d54ca259e0cd921131abcb2d070fc7c4a35dc2683b2904417a",
+    "include/indexing.cuh": "7a943dc92bfd0c626aeb8373657815de15602fabd030becbe3ea7825896a1af7",
+    "include/cube_model.hpp": "d6d35045c3c46007b666c7672d2a78f5e1a2f8bef11ae9876d67f07893647de3",
+    "src/main.cpp": "1537536e5db6f57673dcede19405424ffbfb36f96c2c9db4e385514da402ab2d",
+    "src/ida_star.cpp": "6710796698b4a6fac4a2374fc5a9124434f4cd74504025a908ceae8c4ad009b2",
+    "src/pdb_generator.cu": "844186999f509be0161e14c81d7be621fa576ac923050dbfecb638d521eb005f",
+    "CMakeLists.txt": "fc56c4034bc169f58ea2208acd6707f39a952e60c6ed935d3045c68711a2903c"
+  }
+}

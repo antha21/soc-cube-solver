@@ -1,0 +1,80 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261116190509
+Username: ANTHONY\anthp
+RunAs User: ANTHONY\anthp
+Configuration Name: 
+Machine: ANTHONY (Microsoft Windows NT 10.0.26200.0)
+Host Application: powershell
+Process ID: 32544
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is logs\console_20261116_190509.txt
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- The CXX compiler identification is MSVC 19.51.36247.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The CUDA compiler identification is NVIDIA 13.4.92 with host compiler MSVC 19.51.36247.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.4/bin/nvcc.exe - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Configuring done (14.2s)
+-- Generating done (1.9s)
+-- Build files have been written to: E:/soc_cube/Chapter1_Optimizer/Chapter1_Optimizer/build
+MSBuild version 18.7.1+024f5b037 for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule E:/soc_cube/Chapter1_Optimizer/Chapter1_Optimizer/CMakeLists.txt
+  solver.cpp
+  Building Custom Rule E:/soc_cube/Chapter1_Optimizer/Chapter1_Optimizer/CMakeLists.txt
+  Building Custom Rule E:/soc_cube/Chapter1_Optimizer/Chapter1_Optimizer/CMakeLists.txt
+  selftest.cpp
+  Compiling CUDA source file ..\native\generate.cu...
+
+  E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\nvcc.exe"  --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\b
+  in\HostX64\x64" -x cu   -IE:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\native\include -IE:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\native -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\include"     --keep-dir
+  soc_pdb_generate\x64\Release  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler -std=c++17 --generate-code=arch=compute_86,code=[compute_86,sm_86] -Xcompiler="/EHsc -Ob2"   -D_WINDOWS -DNDEBUG -D"CMAKE_INTDI
+  R=\"Release\"" -D_MBCS -D"CMAKE_INTDIR=\"Release\"" -Xcompiler "/EHsc /W1 /nologo /O2 /FS   /MD " -Xcompiler "/Fdsoc_pdb_generate.dir\Release\vc145.pdb" -o soc_pdb_generate.dir\Release\generate.obj "E:\soc_cube\Chapter1_Optimizer\Chap
+  ter1_Optimizer\native\generate.cu"
+  soc_cube.vcxproj -> E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_cube.exe
+  soc_selftest.vcxproj -> E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_selftest.exe
+E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\native\include\cube_model.hpp(118): warning #550-D: variable "to" was set but never used [E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\soc_pdb_generate.vcxproj]
+            uint8_t to = m.perm[slot];
+                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  generate.cu
+  soc_pdb_generate.vcxproj -> E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\build\Release\soc_pdb_generate.exe
+  Building Custom Rule E:/soc_cube/Chapter1_Optimizer/Chapter1_Optimizer/CMakeLists.txt
+Test project E:/soc_cube/Chapter1_Optimizer/Chapter1_Optimizer/build
+    Start 1: physics
+1/1 Test #1: physics ..........................   Passed    0.21 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.36 sec
+RUN DIRECTORY: E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\runs\20261117T000532_872376Z
+Traceback (most recent call last):
+  File "E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\tools\run.py", line 202, in <module>
+    main()
+    ~~~~^^
+  File "E:\soc_cube\Chapter1_Optimizer\Chapter1_Optimizer\tools\run.py", line 104, in main
+    raise RuntimeError("Frozen source changed: " + name)
+RuntimeError: Frozen source changed: Run-Chapter1.ps1
+**********************
+Windows PowerShell transcript end
+End time: 20261116190533
+**********************

@@ -1,0 +1,9 @@
+{
+  "state": "00010203040506070000000000000000000102030405060708090a0b01010101010101010101010101",
+  "solution": null,
+  "strict_length_cutoff": 21,
+  "search_seconds": 35.00816335400032,
+  "visits": 265735680,
+  "known_lower_source": "ordinary Superflip projection",
+  "upper": null
+}

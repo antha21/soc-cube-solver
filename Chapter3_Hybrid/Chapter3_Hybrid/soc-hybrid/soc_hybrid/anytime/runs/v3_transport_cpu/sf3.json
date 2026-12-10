@@ -1,0 +1,45 @@
+{
+  "state": "00010203040506070000000000000000000102030405060708090a0b01010101010101010101010103",
+  "solution": [
+    "L'",
+    "R",
+    "F",
+    "U2",
+    "R2",
+    "F'",
+    "U",
+    "D",
+    "R",
+    "F'",
+    "B",
+    "R2",
+    "U2",
+    "B2",
+    "L2",
+    "U'",
+    "B2",
+    "D",
+    "L2",
+    "U",
+    "B2"
+  ],
+  "length": 21,
+  "events": [
+    {
+      "seconds": 3.1261595500000112,
+      "source": "two_phase",
+      "length": 21
+    }
+  ],
+  "phase_visits": 88957440,
+  "transport": {
+    "transport_frames": 20,
+    "attempted_lifts": 3,
+    "phase_visits": 300013056
+  },
+  "search_seconds": 11.902595801999269,
+  "cap_seconds": 12.0,
+  "native_sha256": "2a7a4787dcd4a3943d1aa40e61e83546f41bd9884f8a4722b02b0937bd8449c0",
+  "id": "sf3",
+  "process_seconds": 12.160035817999415
+}

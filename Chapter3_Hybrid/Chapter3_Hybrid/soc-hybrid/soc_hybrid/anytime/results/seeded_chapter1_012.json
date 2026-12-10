@@ -1,0 +1,100 @@
+{
+  "case": "chapter1_012",
+  "state": "0104060702050003020001010002000006020908030a01050004070b00000101000100010000010101",
+  "mode": "archived_incumbent_fixed_order_cpu_diagnostic",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "seconds_cap": 60,
+  "search_seconds": 0.026701470000261907,
+  "proof": {
+    "root_probes": [
+      [
+        9,
+        8,
+        9,
+        7
+      ]
+    ],
+    "initial_incumbent": [
+      "U2",
+      "R2",
+      "F'",
+      "L2",
+      "U",
+      "D2",
+      "F",
+      "D",
+      "R",
+      "D2",
+      "F'",
+      "D'"
+    ],
+    "tt_slots": 65536,
+    "orders_hex": "",
+    "native_sha256": "fee18931961f35053d4943e896d78ee2b06185e8bd8d62631332c98883896fca",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 9,
+        "outcome": "exhausted",
+        "seconds": 0.00020757199945364846,
+        "nodes": 34,
+        "pdb_cut": 32,
+        "tt_cut": 0,
+        "canonical_cut": 3,
+        "expanded": 2,
+        "leaf": 0,
+        "trace": 1835782432864764475,
+        "solution": null
+      },
+      {
+        "bound": 10,
+        "outcome": "exhausted",
+        "seconds": 0.0008841799999572686,
+        "nodes": 1123,
+        "pdb_cut": 1040,
+        "tt_cut": 0,
+        "canonical_cut": 372,
+        "expanded": 83,
+        "leaf": 0,
+        "trace": 4472888249808876117,
+        "solution": null
+      },
+      {
+        "bound": 11,
+        "outcome": "exhausted",
+        "seconds": 0.023445197999535594,
+        "nodes": 19105,
+        "pdb_cut": 17680,
+        "tt_cut": 0,
+        "canonical_cut": 6546,
+        "expanded": 1425,
+        "leaf": 0,
+        "trace": 6330422089722992823,
+        "solution": null
+      }
+    ],
+    "lower": 12,
+    "upper": 12,
+    "solution": [
+      "U2",
+      "R2",
+      "F'",
+      "L2",
+      "U",
+      "D2",
+      "F",
+      "D",
+      "R",
+      "D2",
+      "F'",
+      "D'"
+    ],
+    "optimal": true
+  },
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "peak_rss_bytes": 227250176
+}

@@ -1,0 +1,67 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs}
+\usepackage[margin=.83in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{2em}
+\newcommand{\ZZ}{\mathbb Z}\newcommand{\dia}{\operatorname{diam}}
+\newcommand{\tables}{validation/v3/tables}\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\proofend}{\hfill$\square$}
+\title{\vspace{-1.4em}Chapter III\\[4pt]\Large Exact fiber radii and anytime search on the\\single-oriented-center Rubik's Cube}
+\author{SOC Cube project}\date{November 2026}
+\begin{document}\maketitle
+\begin{abstract}
+Marking one face center gives a four-sheeted cover of the ordinary cube in the face-turn metric. We exhibit one ordinary position whose four marked lifts all lie within eight moves of the identity. The complete radius-seven census contains no fiber of size three or four. Both birth radii therefore equal eight. Translating the full fiber gives $20\leq\dia(H)\leq28$. Separately, replay of a 19-state Windows experiment confirms one depth-16 certificate and a common 500-million-visit cutoff on the other 18 trials. We give a wall-clock-limited successor and a 35-case reporting protocol. A state-only CPU experiment finds 21-turn solutions for all four Superflip lifts. The uploaded RTX 3070 measurements use V2. V3 excludes length 15 for all five paired $K=16$ states. Independently replayed upper witnesses establish that all five have exact distance 16.
+\end{abstract}
+\section{Metric and finite-cover bounds}
+Let $G$ be the ordinary legal cubie group and $H=G\times\ZZ_4$ the group with the up-center arrow. Each of the 18 generators costs one, including a half turn. The lift of $U^a$ has center increment $a$, and the other five faces have increment zero. The abstract direct product thus has coupled generators. Projection $p:H\to G$ is 1-Lipschitz. We use right multiplication for successive moves. Write $B_r$ for the marked ball about the identity, $F_r(q)=\{k:(q,k)\in B_r\}$ and $r_j=\min\{r:\max_q |F_r(q)|\geq j\}$.
+
+\textbf{Theorem 1.} $r_3=r_4=8$.
+
+\emph{Proof.} The complete marked ball $B_7$ contains 109,198,721 states. Deleting the two center bits and collecting the four possible residues gives 108,887,525 ordinary projections with one marked lift and 155,598 with two. No projection has three. The sum $108{,}887{,}525+2(155{,}598)$ recovers the ball size. In the other direction, each word below solves the same ordinary cubies. Its $U$ exponent cancels the indicated starting residue. Inversion gives a path from the identity to each marked lift.
+\begin{center}\small\begin{tabular}{cl}\toprule Starting residue & Solution from that lift, in project face notation\\\midrule
+0 & \texttt{D' L2 F2 B2 L2 D2 L2 R2}\\
+1 & \texttt{L2 F2 B2 L2 D2 L2 R2 U'}\\
+2 & \texttt{D' L2 R2 U2 L2 F2 B2 L2}\\
+3 & \texttt{L2 R2 U2 L2 F2 B2 L2 U'}\\\bottomrule\end{tabular}\end{center}
+All four words have length eight. A separate sticker-permutation verifier checks equality of their ordinary actions and the arrow residues. Thus $\max_q|F_8(q)|=4$. \proofend
+\clearpage
+\section{A global diameter upper bound}
+\textbf{Lemma.} If some $q\in G$ has a full marked fiber in $B_r$ and every element of $G$ has word length at most $D$, then $\dia(H)\leq r+D$.
+
+\emph{Proof.} Fix a target $(g,k)$. Choose a word $w$ of length at most $D$ for $q^{-1}g$ in $G$ and let $e_U(w)$ be its up-face exponent modulo four. Reach $(q,k-e_U(w))$ in at most $r$ moves and append $w$. The endpoint is $(g,k)$. Left invariance gives the diameter bound. \proofend
+
+\textbf{Corollary.} In the 18-generator face-turn metric,
+\[
+                         20\leq\dia(H)\leq28.
+\]
+Rokicki, Kociemba, Davidson and Dethridge established $\dia(G)=20$ [1]. Projection supplies the lower bound. Theorem 1 and the lemma supply the upper bound. The upper bound needs only the four positive words and the ordinary diameter theorem. Exact minimality of the birth radii additionally needs the radius-seven exclusion. The earlier project bound of 30 used local word substitutions. Its checker and witnesses remain in the release.
+
+\subsection*{Finite computation}
+The reverse BFS stores injective cubie-slot encodings, the marked center and a distance. Starting from the identity, the closure audit checks predecessor support and closure of every interior level under all generators. The level sizes from zero through seven are
+\[
+ 1,\;18,\;243,\;3{,}240,\;43{,}239,\;575{,}024,\;
+ 7{,}623{,}818,\;100{,}953{,}138.
+\]
+The fiber census groups the audited keys after dropping the center. Fresh passes reproduced both the archived closure counts and the fiber census byte for byte. The positive witness finder tested one-step extensions of doubled fibers. Its restricted search suffices for positive witnesses; the negative direction uses the entire ball.
+\begin{center}\small\begin{tabular}{rrrrr}\toprule Radius & One lift & Two lifts & Three lifts & Four lifts\\\midrule
+0&1&0&0&0\\1&19&0&0&0\\2&262&0&0&0\\3&3,502&0&0&0\\
+4&46,741&0&0&0\\5&621,533&116&0&0\\6&8,234,591&5,496&0&0\\
+7&108,887,525&155,598&0&0\\\bottomrule\end{tabular}\end{center}
+The independent Python witness checker rotates 54 labeled stickers. Its proof of the upper bound takes neither a PDB nor a neural-network input. A second cubie-plus-arrow verifier replays the paths from their packed states.
+
+\clearpage
+\section{From HybridV2 to HybridV3}
+Each worker receives a 41-byte state. Case identities and generating words stay in the controller. An incumbent must solve the cubies and restore all 54 stickers and the marked arrow in a second simulator. At the root and in the exact tree, the heuristic maximizes the corner-plus-center and six-edge distances of both $s$ and $s^{-1}$. Inversion preserves word length. Source inspection confirms V2 already made the inverse probes.
+
+\textbf{Incumbents.} On CUDA, an 8,192-wide forward fallback precedes a wide 32,768-state bidirectional beam with mixed-precision network inference and FP32 scores. Maximum forward and backward depths are 24 and 14. Four yaw frames are deduplicated on equal root states. At reached forward plies 1--16, the entire retained frontier is batch-queried against $B_7$. On an improving hit, distance descent reconstructs a shortest suffix and physical-frame replay checks the complete word. Frontiers can also meet across depths and yaw frames. The timed log records frontiers, hits, evaluated states, and allocated and reserved CUDA memory. A 22-second first stage includes fallback and optional CPU incumbent search.
+
+\textbf{A state-derived symmetry method.} A two-phase factorization [3] reaches a subgroup that preserves cubie orientations and the middle slice, tracking the marked residue in the second phase. When rotations stabilize the unmarked sticker permutation while moving the up face, solving another lift can yield a candidate for the original state. We relabel the found word by each applicable stabilizer, combine commuting opposite-face blocks, test the up exponent, and replay from the actual input. The stabilizers are computed from the input stickers. This method supplies upper bounds.
+
+\textbf{Exact search.} A total-length contour intersects the complete reverse ball when the residual $b-g$ is at most seven. Absence from $B_7$ implies distance at least eight, allowing a solution at residual eight. V3 builds a pinned 512-MiB Bloom superset of the entire $B_8$ by enumerating canonical words. A negative at residual eight discharges that branch. A positive continues to exact child checks. A filter collision can increase work. Every geodesic admits an ordered representative after combining same-face turns and sorting adjacent opposite faces.
+
+OpenMP schedules 270 different-face two-move prefixes dynamically. Canonical opposite-face ordering discharges 27, leaving 243 active prefixes. A 512-MiB transposition table has 33,554,432 two-word slots before shard rounding. Zobrist indexing chooses a bucket. A hit must match the entire packed state and previous face, and cover the remaining depth. Only fully failed subtrees enter the table. Disjoint prefix shards and recorded per-prefix budgets permit cross-thread replay. A shared atomic success flag stops sibling tasks after finding a path at the current bound. The V3 timed contour has no fixed visit cap.
+
+\textbf{Certificates.} Exhausting $b$ excludes every path of length at most $b$. An interrupted contour cannot raise $L$. At $L=U$ the incumbent is optimal. Records include root probes, perimeter pins, node totals, prefix counters and traces, native digest, RSS and CUDA peaks. Deterministic re-execution checks branch outcomes. A proposed diameter exclusion also has an independent serial PDB-only verification path.
+\input{validation/v3/results_text}
+\end{document}

@@ -1,0 +1,141 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs}
+\usepackage[margin=.82in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{2em}
+\newcommand{\tbl}{validation/v4/tables}\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\title{\vspace{-2em}Chapter III\\[4pt]\Large Marked-center fibers, Superflip distances and\\anytime optimal search on the Rubik's Cube}
+\author{SOC Cube project}\date{Windows RTX 3070 benchmark edition}
+\begin{document}\maketitle
+\begin{abstract}
+We study the face-turn word metric induced by marking one center of the physical $3\times3\times3$ cube. Four eight-turn words lift a common ordinary position to all four center orientations. A complete radius-seven census establishes the exact birth radii $r_3=r_4=8$. A covering argument and the ordinary diameter theorem give $20\leq\operatorname{diam}(H)\leq28$. Each of the four Superflip lifts has exact distance 20. On 35 matched states the Windows V3 solver returned 35 solutions and 23 native optimality certificates. On four additional Superflips it returned 21-turn solutions. We give a state-only V4 protocol with a bounded CPU pre-pass, GPU beam guidance, and certified search in either state orientation.
+\end{abstract}
+
+\section{The physical puzzle and its generators}
+Fix the cube in space. The unmarked cubies form the ordinary legal cube group $G$, with equal corner and edge permutation signs. After all six faces are solved, the four corner stickers and four edge stickers surrounding the white center occupy their solved positions and orientations. A direction printed on the white up-center sticker still has four distinguishable alignments. Write this coordinate as $k\in\ZZ_4$.
+
+For a turn $f^a$, where $a=1,2,-1$ and the exponent follows the fixed project convention, the action is
+\[
+ (g,k)\longmapsto(gf^a,\ k+a\mathbf 1_{\{f=U\}}\bmod4).
+\]
+Thus a half turn costs one face turn and rotates the up arrow by two units if $f=U$. Composition multiplies cubie states and adds center residues. The projection onto $G$ is onto. The word $(UR)^{105}$ fixes the ordinary cubies and has up exponent $105\equiv1\pmod4$, as the independent sticker program verifies. Its powers generate the entire kernel. Adjusting any lift by this kernel shows that the marked states fill $H=G\times\ZZ_4$, of order $173{,}008{,}013{,}097{,}959{,}424{,}000$. The 18 coupled physical generators specify the metric. Forgetting the arrow preserves the length of each move word, so
+\[
+ d_H(g,k)\ \geq\ d_G(g).
+\]
+
+\clearpage
+\section{Fiber radii and the diameter interval}
+Let $B_r$ be the marked ball of radius $r$ about the identity and $F_r(q)=\{k:(q,k)\in B_r\}$. Define $r_j$ as the least radius at which some $F_r(q)$ contains at least $j$ residues. The following counts are cumulative within each ball. The audited $B_7$ contains 109,198,721 marked states.
+\begin{center}\small\begin{tabular}{rrrrr}\toprule Radius & One lift & Two lifts & Three lifts & Four lifts\\\midrule
+0&1&0&0&0\\1&19&0&0&0\\2&262&0&0&0\\3&3,502&0&0&0\\4&46,741&0&0&0\\
+5&621,533&116&0&0\\6&8,234,591&5,496&0&0\\7&108,887,525&155,598&0&0\\\bottomrule\end{tabular}\end{center}
+
+\textbf{Theorem 1.} $(r_1,r_2,r_3,r_4)=(0,5,8,8)$.
+
+\emph{Proof.} The census establishes the first two equalities and excludes triple and full fibers up to radius seven. The four solution words below have the same ordinary action, as checked by a separate permutation of 54 labeled stickers. Their inverses reach the four lifts of one ordinary position $q$ within radius eight.
+\begin{center}\small\begin{tabular}{cl}\toprule Starting up residue & Eight-turn solution of that lift\\\midrule
+0 & \texttt{D' L2 F2 B2 L2 D2 L2 R2}\\
+1 & \texttt{L2 F2 B2 L2 D2 L2 R2 U'}\\
+2 & \texttt{D' L2 R2 U2 L2 F2 B2 L2}\\
+3 & \texttt{L2 R2 U2 L2 F2 B2 L2 U'}\\\bottomrule\end{tabular}\end{center}
+This proves both remaining equalities. A finder returning paths of lengths $8,9,8,9$ can establish an upper bound of nine for its example. The explicitly verified length-eight full fiber fixes the minimum over all projections. \hfill$\square$
+
+\textbf{Theorem 2.} $20\leq\operatorname{diam}(H)\leq28$.
+
+\emph{Proof.} The lower bound follows from projection and the ordinary diameter theorem [1]. For any $(g,k)$ choose an ordinary word $w$ for $q^{-1}g$ of length at most 20. Let $\tau_U(w)$ be its up-face exponent sum. First reach $(q,k-\tau_U(w))$ in at most eight moves, then append $w$. Left invariance gives the diameter bound. The exact SOC God's Number remains open within this interval. \hfill$\square$
+
+The pure-center distances for residues $1,2,3$ are $14,10,14$. Every pure-center path of length at most 14 splits into two pieces of length at most seven. Reversing the second piece yields two $B_7$ entries above the same ordinary state, with the prescribed residue difference. Minimizing their distance sum in the audited table gives these values and returns matching words. The global upper bound only needs the four positive eight-turn words and [1].
+
+\clearpage
+\section{The four Superflip lifts}
+The ordinary Superflip $g_{\rm SF}$ fixes every cubie position, leaves the corners untwisted and flips all twelve edges. Reid proved that it requires at least 20 face turns [2]. Fix the following length-20 word in project notation.
+\begin{center}\small\texttt{U' R2 F' B' R' B2 R' U2 L' B2 R' U D R2 F' R L' B2 U2 F2}\end{center}
+The 24 proper whole-cube rotations form a finite subgroup of $SO(3)$. Act \emph{externally} on the ordinary generator alphabet by $f^a\mapsto\rho(f)^a$. This preserves the ordinary Superflip. For a relabeled word, $\tau_U(\rho w)=\tau_{\rho^{-1}(U)}(w)$. A rotation moving the marked face changes which original face contributes to the fixed lab-frame up arrow. A yaw fixing $U$ preserves its residue.
+
+For this particular word the exponent sums in face order $(U,D,L,R,F,B)$ are $(0,1,2,2,0,1)$ modulo four. Its inverse also generates the ordinary Superflip, an involution, and negates those residues. Relabeling the word and its inverse therefore supplies all four marked residues. Inverting each generating word gives a solution from that lift. All four archived 20-turn solutions were checked by cubie transitions and independent physical sticker replay.
+\[
+ 20=d_G(g_{\rm SF})\leq d_H(g_{\rm SF},k)\leq20
+ \qquad(k=0,1,2,3).
+\]
+This supplies four exact distances and a lower bound of 20 on the SOC diameter. The timed search independently reports its best verified incumbent $U$ and certified lower bound $L$. The archived Chapter II record \file{evidence/superflip_witness.json} describes its residue-zero run. The four analytical paths are in \file{validation/v4/superflip_witness.json}.
+
+\subsection*{Deciding whether a lift requires at least 21 moves}
+A completed negative contour at total length 20 excludes all solutions through 20 and would establish $\operatorname{diam}(H)\ge21$. The supplied Windows V3 archive contains twelve such decision attempts. A replayed witness of length 20 gives an upper bound. An interrupted decision supplies no exclusion at that threshold.
+\input{\tbl/diameter}
+Ten decisions were interrupted and two returned length-20 words, for residues zero and one of \file{deep_26_37}. Neither those witnesses nor the billions of visited nodes yield a diameter-21 proof. The V4 primary protocol reuses these records and schedules further diameter probes only by request.
+
+\clearpage
+\section{A CPU prover guided by GPU incumbents}
+Every timed worker receives one packed 41-byte state. The controller holds case identities and generating words outside inference. The physical verifier replays every accepted path. The network proposes upper bounds. The exact proof engine uses the maximum of the frozen corner-plus-center and six-edge PDB distances on the state and its inverse. All face turns have same-cost inverses. A learned score never enters a pruning inequality.
+
+\textbf{Stage 1.} After SHA-256 verification and loading the exact tables, a C++ OpenMP IDA* pre-pass receives up to two seconds through total contour 14. The solver skips CUDA initialization on a certified exit. Each fully exhausted contour increments the certified lower bound. An interruption leaves that contour open. Later work restarts that contour with the established lower bound. The large transposition table is allocated only when the main tree is needed.
+
+\textbf{Stage 2.} The neural stage receives an 8.75-second deadline including model initialization, a short width-1,024 fallback, and wide FP16 GPU inference at width 32,768. Forward and backward horizons are 24 and 14. Four up-axis yaw frames are deduplicated when they give the same root. At reached forward plies 1--16, the full retained frontier is batch-probed against the exact $B_7$. A matching distance descends through the ball to reconstruct a suffix. A CPU two-phase incumbent search and optional stabilizer transport [3] overlap GPU work during this window. CUDA operations already in flight and CPU cleanup can take additional wall time. Late stage-two candidates receive no credit.
+
+\textbf{Stage 3.} For the first unresolved contour, evaluate both $s$ and $s^{-1}$. There are 270 different-face two-move words. Ordering commuting opposite faces leaves 243 canonical prefixes per side. We choose the side with fewer open prefixes, then smaller total admissible slack, then forward order. This probe selects the orientation of the entire main search. It supplies no exclusion by itself. If a word $x$ solves the inverse state, reverse its letters and invert each turn to obtain $x^{-1}$ solving $s$. The checker reproduces the orientation probe, each segment's contours, the inherited lower bound, and the final physical word.
+
+The CPU partitions the 2-GiB transposition table among active prefix jobs. Each 16-byte entry contains the exact two-word key with packed context, depth and generation. The array has 134,217,728 entries before shard rounding. Hashing chooses the bucket; equality checks the full key and previous face. Generation tags isolate successive contours. Only fully failed subtrees enter the table. A larger allocation can reduce evictions. Exact $B_7$ lookups and the one-sided verified $B_8$ filter preserve admissibility at the boundary.
+
+The fresh-process limit is 60 seconds. The worker reserves 1.5 seconds for result transfer and exit. Cold table loading, allocations, orientation probes and overrun reduce available DFS time. An allocation of 48--49 seconds or a fixed number of visits is not guaranteed. Exhausting contour 16 establishes $L\ge17$; a 19-turn incumbent still needs stronger exclusions before optimality follows.
+
+\clearpage
+\section{Primary comparison on 35 shared states}
+Five states at each generating depth $K$ form the fixed denominator. Length means use solved cases. Mean search and summed process time include measured failures. Visits are in millions. RSS and CUDA are group maxima in MiB; A/R means allocated/reserved. A dash marks missing telemetry or a missing comparison. Solving and certification are counted independently.
+\input{\tbl/historical}
+Chapter I capped search time and visits. Chapter II recorded both search and full process time. V1 Fixed used the GPU incumbent with fixed-order admissible search. Differences in historical clock boundaries affect timing comparisons.
+
+\clearpage
+\section{Wider beam and successive hybrids}
+\input{\tbl/hybrids}
+The V2 workstation run included only 15 deep paired states and four separate Superflips. Its four shallow-tier rows are not imputed. V3 completed 9,173,116,866 IDA* visits over the 35 paired cases. It certified cases 020, 022 and 024 at length 16. The other two $K=16$ states returned $[16,20]$. Across all five, the completed exclusions plus independently replayed positive witnesses establish exact distance 16 after the trials, raising the accumulated case-level count to 25 of 35. Four witnesses came from earlier state-only solvers. Case 023 uses its inverse generating word solely for this retrospective upper bound.
+
+\clearpage
+\section{HybridV4 on the common protocol}
+\input{results_text}
+\input{\tbl/current}
+\subsection*{Time allocation}
+\input{\tbl/stages}
+In the archived V3 run, the first deep incumbent for 021 and 023 came from the two-phase source, and both ended at 20 moves. The standalone Beam8192 control returned 21 and 20 on those two inputs. Thus a 16-turn incumbent on either is a fresh search outcome. On V3, 020 tightened to 16 by a beam--ball join, 022 by exact search, and 024 by the 8,192-wide fallback. Stage design can influence both incumbent quality and exclusion work.
+\subsection*{Matched changes between recorded versions}
+\input{\tbl/sequence}
+The table uses only state IDs observed in both adjacent versions. Native certificate counts and mean differences describe bundled changes within that subset. The V2 transition added bidirectional beam search, reverse-perimeter search and root parallelism. V3 changed precision, width, direct joins, frontier scheduling, boundary filtering and table policy. These rows alone cannot identify the individual contribution of any one component.
+
+\clearpage
+\section{Superflip: timed intervals and exact witnesses}
+Here $L/U$ gives the returned lower and upper bounds for each lifted state. The four Exact witness rows combine cubie projection and explicit 20-turn solutions. V3's four timed intervals were $[16,21]$. V4 rows take their values only from its own 60-second trials. The historical Chapter I residue-zero measurement was a 10-million-visit probe.
+\input{\tbl/superflip}
+
+\clearpage
+\section{Paired inference and controlled ablations}
+Positive differences indicate a longer path or more search time. Length tests use jointly solved paired states. Search-time comparisons use every pair with two observed times, including recorded unsuccessful searches. Chapter I contributes 20 common solved lengths; V2 observed 15 deep paired states. A smaller $p$-value addresses the specified paired comparison and its assumptions. These 35 reused development cases provide limited evidence about new scrambles.
+
+\input{\tbl/statistics}
+$p_W$ is the two-sided exact conditional signed-rank probability under exchangeable signs of the nonzero differences. We discard zero differences for ranks, assign midranks to tied magnitudes, and use integer subset sums of doubled ranks. $p_P$ is a two-sided Monte Carlo sign-flip test of the mean paired difference with 10,000 draws and $(b+1)/(10000+1)$ [4]. The percentile interval comes from 10,000 paired bootstrap draws within generating-depth strata. Timing is rounded to microseconds before ranking. The machine-readable tables also give Holm-adjusted values separately for each test family. Intervals are pointwise. Historical timing rules and a single run per state limit causal interpretation.
+
+\subsection*{Single-component V4 controls}
+\input{\tbl/controls}
+Each optional control alters one setting of the full V4 protocol. The table reports full minus control. Reverse-ball membership in the CPU prover remains exact when the neural join is disabled. Forward-only beam disables backward expansion. The full and control runs use the same 39-state roster; inference tests use the 35 paired states. Complete case IDs and both adjusted and unadjusted tests accompany the JSON and CSV.
+
+\clearpage
+\section{Reproducibility}
+The Windows measurements used an eight-core Intel Core i7-11700K, Windows 11, and an NVIDIA GeForce RTX 3070 with 8 GiB VRAM. The uploaded neural rows identify PyTorch 2.14.1+cu126. The 96-file V3 manifest was recomputed. All 39 returned paths, incumbent journals, the two positive contour-20 words, and the analytical Superflip witnesses were replayed. The production proof records include per-prefix counters and traces. Their replay requires the pinned native tables. V4 local integration checks exercised small independent exact balls, CUDA bypass on an easy input, branch replay on both orientations, and rejection of a forged continued lower bound. The workstation launcher also checks CUDA inference and completed contours before regenerating the report.
+
+\small
+\begin{tabular}{@{}ll@{}}\toprule Input & SHA-256, concatenate consecutive lines\\\midrule
+Checkpoint & \texttt{dc17dc1f98f512aeee97e735bd7db6c5}\\&\texttt{ba663af16d3d1e68d0f55d0aecf571f0}\\
+Corner plus center & \texttt{7ef556b457ccaa24f3afb618c2a5bee2}\\&\texttt{aa32c90ee93d4365d5402e38c0aaeec6}\\
+Six edges & \texttt{a17c2e113cdc363eb69578969ffa8424}\\&\texttt{ca58cc3361dce18dd37945d279d15d42}\\
+$B_7$ & \texttt{ae27a04ec136c75573d863dc89106499}\\&\texttt{94da58623b7252a009cfc50163687dbf}\\
+$B_8$ boundary filter & \texttt{ea10ed90a96d7282b20b0a28a57d8053}\\&\texttt{5b9bc4ba54caaf819fbd5bbc4d13f5e4}\\\bottomrule\end{tabular}\normalsize
+
+\subsection*{References}
+[1] T. Rokicki, H. Kociemba, M. Davidson and J. Dethridge. The Diameter of the Rubik's Cube Group Is Twenty. \emph{SIAM Review} 56 (2014), 645--670. \url{https://doi.org/10.1137/140973499}.
+
+[2] M. Reid. Superflip requires 20 face turns. \emph{Cube-Lovers}, 18 January 1995. Archived at \href{https://www.math.rwth-aachen.de/~Martin.Schoenert/Cube-Lovers/michael_reid__superflip_requires_20_face_turns.html}{RWTH Aachen University}.
+
+[3] H. Kociemba. The Two-Phase Algorithm. \url{https://kociemba.org/twophase}. F. Agostinelli et al. Solving the Rubik's cube with deep reinforcement learning and search. \emph{Nature Machine Intelligence} 1 (2019), 356--363. \url{https://doi.org/10.1038/s42256-019-0070-z}.
+
+[4] B. Phipson and G. K. Smyth. Permutation $P$-values should never be zero. \emph{Statistical Applications in Genetics and Molecular Biology} 9 (2010), Article 39. \url{https://pubmed.ncbi.nlm.nih.gov/21044043/}.
+\end{document}

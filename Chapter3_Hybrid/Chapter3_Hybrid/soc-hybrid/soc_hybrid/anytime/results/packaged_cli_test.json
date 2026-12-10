@@ -1,0 +1,66 @@
+{
+  "mode": "dual",
+  "state": "00010203040506070000000000000000000102030405060708090a0b00000000000000000000000000",
+  "solution": [],
+  "upper": 0,
+  "lower": 0,
+  "optimal": true,
+  "proof": {
+    "root_probes": [
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": null,
+    "tt_slots": 0,
+    "orders_hex": "",
+    "native_sha256": "fee18931961f35053d4943e896d78ee2b06185e8bd8d62631332c98883896fca",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 0,
+        "outcome": "found",
+        "seconds": 1.6258999949059216e-05,
+        "nodes": 1,
+        "pdb_cut": 0,
+        "tt_cut": 0,
+        "canonical_cut": 0,
+        "expanded": 0,
+        "leaf": 0,
+        "trace": 12638293853183578463,
+        "solution": [],
+        "credited": true
+      }
+    ],
+    "lower": 0,
+    "upper": 0,
+    "solution": [],
+    "optimal": true
+  },
+  "search_seconds": 0.0008438879999630444,
+  "wall_cap_seconds": 1.0,
+  "cap_overrun_seconds": 0.0,
+  "first_verified_seconds": 0.0008371260000785696,
+  "initialization_seconds": 0.29826095199996416,
+  "worker_seconds": 0.2992460929999652,
+  "neural_search_seconds": null,
+  "ordering_seconds": 0.0,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "peak_rss_bytes": 224714752,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "network_evaluations": 0,
+  "hardware": "x86_64",
+  "device": "cpu",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "torch_version": null,
+  "checkpoint_sha256": null
+}

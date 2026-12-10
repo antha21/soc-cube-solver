@@ -1,0 +1,87 @@
+{
+  "mode": "hybrid_ordered",
+  "state": "02050401000306070200000102010000090005020408060701030a0b01000000000100000101000003",
+  "solution": [
+    "U'",
+    "F'",
+    "U2",
+    "F2"
+  ],
+  "upper": 4,
+  "lower": 4,
+  "optimal": true,
+  "proof": {
+    "root_probes": [
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": [
+      "U'",
+      "F'",
+      "U2",
+      "F2"
+    ],
+    "tt_slots": 65536,
+    "orders_hex": "",
+    "native_sha256": "27a7b2ea32da0c5f717a6f383426074e3faa3cf149db67220c3a3397f55f1377",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [],
+    "lower": 4,
+    "upper": 4,
+    "solution": [
+      "U'",
+      "F'",
+      "U2",
+      "F2"
+    ],
+    "optimal": true
+  },
+  "search_seconds": 0.15347959997598082,
+  "wall_cap_seconds": 60.0,
+  "cap_overrun_seconds": 0.0,
+  "first_verified_seconds": 0.13513690000399947,
+  "initialization_seconds": 2.3565964000299573,
+  "worker_seconds": 2.510187100037001,
+  "neural_search_seconds": 0.13513690000399947,
+  "ordering_seconds": 0.0,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "peak_rss_bytes": 1234735104,
+  "peak_cuda_allocated_bytes": 170902528,
+  "peak_cuda_reserved_bytes": 186646528,
+  "network_evaluations": 3502,
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "device": "cuda",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_version": "2.14.1+cu126",
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "id": "chapter1_003",
+  "k": 4,
+  "process_seconds": 3.10703190008644
+}

@@ -1,0 +1,4447 @@
+[
+  {
+    "k": 4,
+    "sample": 0,
+    "scramble": "F' B' F2 L'",
+    "case_id": "chapter1_000",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 4,
+    "sample": 1,
+    "scramble": "D2 L2 F D2",
+    "case_id": "chapter1_001",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 4,
+    "sample": 2,
+    "scramble": "F B' L F'",
+    "case_id": "chapter1_002",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 4,
+    "sample": 3,
+    "scramble": "F2 U2 F U",
+    "case_id": "chapter1_003",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 4,
+    "sample": 4,
+    "scramble": "F2 L2 U2 D'",
+    "case_id": "chapter1_004",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 0,
+    "scramble": "R U2 L2 D' L U' R B'",
+    "case_id": "chapter1_005",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 1,
+    "scramble": "D L' F2 L R F2 B2 F2",
+    "case_id": "chapter1_006",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 2,
+    "scramble": "F2 B D' B2 U' L B L2",
+    "case_id": "chapter1_007",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 3,
+    "scramble": "R2 L D' B' F R' U R2",
+    "case_id": "chapter1_008",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 8,
+    "sample": 4,
+    "scramble": "B' F2 R2 D2 U' F' U R2",
+    "case_id": "chapter1_009",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 0,
+    "scramble": "L B' F2 D' F' R L2 R D' F2 R' D",
+    "case_id": "chapter1_010",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 1,
+    "scramble": "F' R D' F' L' D R' D2 F2 L U' L'",
+    "case_id": "chapter1_011",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 2,
+    "scramble": "D F D2 R' D' F' U' D2 L2 F R2 U2",
+    "case_id": "chapter1_012",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 3,
+    "scramble": "D' B' L U' B2 R B2 L' D B F' L2",
+    "case_id": "chapter1_013",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 12,
+    "sample": 4,
+    "scramble": "B2 F L' F R' L' D2 L F R' D' F",
+    "case_id": "chapter1_014",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 0,
+    "scramble": "R' D2 L2 D' U2 B2 U2 D' R2 U L' U2 R F'",
+    "case_id": "chapter1_015",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 1,
+    "scramble": "B2 F' B2 L F2 R' D U2 L' B2 L' U' B' R2",
+    "case_id": "chapter1_016",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 2,
+    "scramble": "F' B' U' L2 R B2 D' R B' D F2 R B' U",
+    "case_id": "chapter1_017",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 3,
+    "scramble": "D U2 D' B U2 B2 F D2 L' U D2 L D' U",
+    "case_id": "chapter1_018",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 14,
+    "sample": 4,
+    "scramble": "B' U B D' F2 L' B D B' D' F2 U D U'",
+    "case_id": "chapter1_019",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 0,
+    "scramble": "U' D L F U2 B U D' F U' D' L F2 B' R2 B'",
+    "case_id": "chapter1_020",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 1,
+    "scramble": "D U B U2 R D' F2 B' D R2 U2 F2 B2 R D2 L2",
+    "case_id": "chapter1_021",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 2,
+    "scramble": "R B' R' U2 F2 U' D B F2 L2 U' F R2 F' B' U'",
+    "case_id": "chapter1_022",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 3,
+    "scramble": "F U B' R F2 L' R2 D B D2 F2 U2 D' F' B2 L'",
+    "case_id": "chapter1_023",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 16,
+    "sample": 4,
+    "scramble": "B2 F' U D' L D F' B' D F2 U' B' R L2 B' R'",
+    "case_id": "chapter1_024",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 0,
+    "scramble": "R' U' B' L F2 U R' B2 L B2 L' F2 D2 F2 B' L2 R2 F'",
+    "case_id": "chapter1_025",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 1,
+    "scramble": "B2 R' D2 U' R U2 D' F' R B' U' L F' D' R' F L U",
+    "case_id": "chapter1_026",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 2,
+    "scramble": "U2 L2 U2 L' B D R2 B' R2 B' R L' U L' R2 D' L' R2",
+    "case_id": "chapter1_027",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 3,
+    "scramble": "F R2 U R' D F2 B D B2 L B L2 U L B' R' F' L'",
+    "case_id": "chapter1_028",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 18,
+    "sample": 4,
+    "scramble": "D' R L2 D' R F U' F2 L' U L U B U' L2 U' F2 D2",
+    "case_id": "chapter1_029",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 0,
+    "scramble": "L2 U2 B2 U' B2 D' R2 F U D L2 F' B R2 U2 B2 R D' L' U",
+    "case_id": "chapter1_030",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 1,
+    "scramble": "U2 R B' L' U' F' D' B' F2 R2 F2 R B2 U B2 F R2 F2 B2 F2",
+    "case_id": "chapter1_031",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 2,
+    "scramble": "F' U' L F2 D2 R2 B R L2 D2 B2 D' R2 U F B2 U' B L U'",
+    "case_id": "chapter1_032",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 3,
+    "scramble": "F U2 F R2 L' F D2 B D2 U D' B' R' U' L2 R F2 R' B' D2",
+    "case_id": "chapter1_033",
+    "dataset": "chapter1"
+  },
+  {
+    "k": 20,
+    "sample": 4,
+    "scramble": "D2 L F L' U' D2 F' R F' D' U D L2 R2 U F B2 R F U2",
+    "case_id": "chapter1_034",
+    "dataset": "chapter1"
+  },
+  {
+    "case_id": "holdout_10_000",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 0,
+    "scramble": "D2 U L D L D' L2 D L' R2"
+  },
+  {
+    "case_id": "holdout_10_001",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 1,
+    "scramble": "U2 D B' R' D' L2 D2 R2 F' U2"
+  },
+  {
+    "case_id": "holdout_10_002",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 2,
+    "scramble": "B2 R' L R2 U' D' L2 F2 R2 L'"
+  },
+  {
+    "case_id": "holdout_10_003",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 3,
+    "scramble": "B' F' U' F D B' F2 L' U' F"
+  },
+  {
+    "case_id": "holdout_10_004",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 4,
+    "scramble": "L R' U2 D' U2 F U2 D2 U2 D'"
+  },
+  {
+    "case_id": "holdout_10_005",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 5,
+    "scramble": "B2 U' D2 F D2 F' B L' F' U'"
+  },
+  {
+    "case_id": "holdout_10_006",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 6,
+    "scramble": "R D' U2 D2 F B2 F2 U' L' F2"
+  },
+  {
+    "case_id": "holdout_10_007",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 7,
+    "scramble": "R' U' L2 R2 L U2 F' U' R F"
+  },
+  {
+    "case_id": "holdout_10_008",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 8,
+    "scramble": "B2 R' D2 R2 D L' B' L' F U"
+  },
+  {
+    "case_id": "holdout_10_009",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 9,
+    "scramble": "F D' L B L D' F2 R2 L R2"
+  },
+  {
+    "case_id": "holdout_10_010",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 10,
+    "scramble": "U L B2 D2 L2 F' B U' F B2"
+  },
+  {
+    "case_id": "holdout_10_011",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 11,
+    "scramble": "B2 U' B2 R U2 R' D2 B F' U'"
+  },
+  {
+    "case_id": "holdout_10_012",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 12,
+    "scramble": "R U2 L' B R' F' U L D' R2"
+  },
+  {
+    "case_id": "holdout_10_013",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 13,
+    "scramble": "R' D2 R' U B2 L D' B' U' B'"
+  },
+  {
+    "case_id": "holdout_10_014",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 14,
+    "scramble": "L R2 B2 F B2 R L2 U2 R2 L'"
+  },
+  {
+    "case_id": "holdout_10_015",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 15,
+    "scramble": "L U' B D B2 U2 F2 L2 D' B2"
+  },
+  {
+    "case_id": "holdout_10_016",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 16,
+    "scramble": "F' L2 R2 L' D2 B2 R' U L D'"
+  },
+  {
+    "case_id": "holdout_10_017",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 17,
+    "scramble": "F R' F2 R2 B2 D B2 R' U2 D'"
+  },
+  {
+    "case_id": "holdout_10_018",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 18,
+    "scramble": "U D B U' L2 B2 F' B' F L2"
+  },
+  {
+    "case_id": "holdout_10_019",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 19,
+    "scramble": "R2 B2 F2 B U R L D F2 B2"
+  },
+  {
+    "case_id": "holdout_10_020",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 20,
+    "scramble": "F2 L B2 R2 F' L2 R F L2 R"
+  },
+  {
+    "case_id": "holdout_10_021",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 21,
+    "scramble": "U2 B2 R2 B D F2 L' R' U2 D2"
+  },
+  {
+    "case_id": "holdout_10_022",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 22,
+    "scramble": "U2 L' F2 R U' L2 U' F2 D2 F"
+  },
+  {
+    "case_id": "holdout_10_023",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 23,
+    "scramble": "B2 D L' F U D L2 F R' L"
+  },
+  {
+    "case_id": "holdout_10_024",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 24,
+    "scramble": "F2 U2 R' F' L2 U2 F U' B' L2"
+  },
+  {
+    "case_id": "holdout_10_025",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 25,
+    "scramble": "R B L' U' L D' L2 U F B'"
+  },
+  {
+    "case_id": "holdout_10_026",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 26,
+    "scramble": "R' U2 D' B' D2 B F D2 L2 R'"
+  },
+  {
+    "case_id": "holdout_10_027",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 27,
+    "scramble": "R2 D F2 B L' F R L' B' D"
+  },
+  {
+    "case_id": "holdout_10_028",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 28,
+    "scramble": "U' D2 R' B' F2 R L U D U'"
+  },
+  {
+    "case_id": "holdout_10_029",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 29,
+    "scramble": "D R F D B2 L D L R2 D2"
+  },
+  {
+    "case_id": "holdout_10_030",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 30,
+    "scramble": "R D2 L' D2 L' D2 L2 F D' R'"
+  },
+  {
+    "case_id": "holdout_10_031",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 31,
+    "scramble": "F' D' F' L2 B D2 B' D L' R2"
+  },
+  {
+    "case_id": "holdout_10_032",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 32,
+    "scramble": "L' D2 F2 L2 F2 D' B F U R"
+  },
+  {
+    "case_id": "holdout_10_033",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 33,
+    "scramble": "F' B D' U F' L' U2 D' L2 F'"
+  },
+  {
+    "case_id": "holdout_10_034",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 34,
+    "scramble": "R2 U F' B2 L R2 B2 R' B D"
+  },
+  {
+    "case_id": "holdout_10_035",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 35,
+    "scramble": "D F' U2 L F' B' F L B' R"
+  },
+  {
+    "case_id": "holdout_10_036",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 36,
+    "scramble": "B F' B' F2 U' R' B U2 D B'"
+  },
+  {
+    "case_id": "holdout_10_037",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 37,
+    "scramble": "B2 L U2 B F2 B D' F D2 R'"
+  },
+  {
+    "case_id": "holdout_10_038",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 38,
+    "scramble": "R2 L' B' L2 F' B D B2 D2 B"
+  },
+  {
+    "case_id": "holdout_10_039",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 39,
+    "scramble": "B2 U2 B2 F U L2 B2 R L' B2"
+  },
+  {
+    "case_id": "holdout_10_040",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 40,
+    "scramble": "L' U' B' D U' F2 B2 U L2 U"
+  },
+  {
+    "case_id": "holdout_10_041",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 41,
+    "scramble": "B' F U' L R' L2 D L2 F L2"
+  },
+  {
+    "case_id": "holdout_10_042",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 42,
+    "scramble": "B U2 B F2 D' L2 U' L' U D2"
+  },
+  {
+    "case_id": "holdout_10_043",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 43,
+    "scramble": "F' B2 U D' R2 B' F L' D' R"
+  },
+  {
+    "case_id": "holdout_10_044",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 44,
+    "scramble": "U2 B D L2 D2 F' L2 U2 L D2"
+  },
+  {
+    "case_id": "holdout_10_045",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 45,
+    "scramble": "L B R D F2 R2 F' R2 B2 R"
+  },
+  {
+    "case_id": "holdout_10_046",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 46,
+    "scramble": "L2 B' F2 L2 R L2 F D B' R'"
+  },
+  {
+    "case_id": "holdout_10_047",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 47,
+    "scramble": "U' L2 B F2 B' R' U2 R2 L' R2"
+  },
+  {
+    "case_id": "holdout_10_048",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 48,
+    "scramble": "L' R' U D L R L R2 L F2"
+  },
+  {
+    "case_id": "holdout_10_049",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 49,
+    "scramble": "U2 R2 F2 L2 B2 F U R L2 U2"
+  },
+  {
+    "case_id": "holdout_10_050",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 50,
+    "scramble": "D' L' R' B' L2 R' F L R L"
+  },
+  {
+    "case_id": "holdout_10_051",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 51,
+    "scramble": "D F' L' U2 F R' B2 U D' L'"
+  },
+  {
+    "case_id": "holdout_10_052",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 52,
+    "scramble": "D' R D2 L D' L2 R U2 D2 U'"
+  },
+  {
+    "case_id": "holdout_10_053",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 53,
+    "scramble": "B2 F U2 R2 B2 R2 U' B U2 D"
+  },
+  {
+    "case_id": "holdout_10_054",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 54,
+    "scramble": "D' R2 L2 F' U' D L2 F' R' B2"
+  },
+  {
+    "case_id": "holdout_10_055",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 55,
+    "scramble": "B' D2 B' R2 D2 F U2 D' F U2"
+  },
+  {
+    "case_id": "holdout_10_056",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 56,
+    "scramble": "F' D' R' D' B2 L' U B2 U2 B2"
+  },
+  {
+    "case_id": "holdout_10_057",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 57,
+    "scramble": "U2 B2 R2 U' B U2 F' B' D2 U2"
+  },
+  {
+    "case_id": "holdout_10_058",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 58,
+    "scramble": "D' F B2 D2 R B' L' B' F' D2"
+  },
+  {
+    "case_id": "holdout_10_059",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 59,
+    "scramble": "L2 R' U2 B' U B' F' L' B' F"
+  },
+  {
+    "case_id": "holdout_10_060",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 60,
+    "scramble": "U D F' L2 F D' R' U' F' U2"
+  },
+  {
+    "case_id": "holdout_10_061",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 61,
+    "scramble": "R2 F2 D R' L U2 F' R' B' D2"
+  },
+  {
+    "case_id": "holdout_10_062",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 62,
+    "scramble": "D2 L' U' B F2 L' R B' L2 F2"
+  },
+  {
+    "case_id": "holdout_10_063",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 63,
+    "scramble": "R U D' R2 B2 F D' B' U D2"
+  },
+  {
+    "case_id": "holdout_10_064",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 64,
+    "scramble": "F U2 F' D' R U2 B F' D' B'"
+  },
+  {
+    "case_id": "holdout_10_065",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 65,
+    "scramble": "F2 R' F' R2 U2 B2 D B F2 D'"
+  },
+  {
+    "case_id": "holdout_10_066",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 66,
+    "scramble": "U2 F' R B2 F2 L U' D L F'"
+  },
+  {
+    "case_id": "holdout_10_067",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 67,
+    "scramble": "R' L F D' R2 L' F' L R' F2"
+  },
+  {
+    "case_id": "holdout_10_068",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 68,
+    "scramble": "F' R2 F D' B' D2 R B D R'"
+  },
+  {
+    "case_id": "holdout_10_069",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 69,
+    "scramble": "R F U L' F D' R' L2 B U2"
+  },
+  {
+    "case_id": "holdout_10_070",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 70,
+    "scramble": "F' D L' F R F R2 D2 R2 F'"
+  },
+  {
+    "case_id": "holdout_10_071",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 71,
+    "scramble": "B' F2 L U' B F D L B2 L"
+  },
+  {
+    "case_id": "holdout_10_072",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 72,
+    "scramble": "U F' D L U B2 R2 F2 U L"
+  },
+  {
+    "case_id": "holdout_10_073",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 73,
+    "scramble": "B' U' D B' D2 L' F2 R D' U"
+  },
+  {
+    "case_id": "holdout_10_074",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 74,
+    "scramble": "F' R2 L D' R2 D2 R' B2 L B2"
+  },
+  {
+    "case_id": "holdout_10_075",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 75,
+    "scramble": "F' D2 F R U' B U2 F R2 U'"
+  },
+  {
+    "case_id": "holdout_10_076",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 76,
+    "scramble": "R F2 D R' D2 B2 F2 R' U2 D2"
+  },
+  {
+    "case_id": "holdout_10_077",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 77,
+    "scramble": "F D2 L2 R' U' B2 D L2 U D'"
+  },
+  {
+    "case_id": "holdout_10_078",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 78,
+    "scramble": "R2 D2 B D2 F2 D B F L B'"
+  },
+  {
+    "case_id": "holdout_10_079",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 79,
+    "scramble": "F' B2 R' U L B2 F2 U R' L"
+  },
+  {
+    "case_id": "holdout_10_080",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 80,
+    "scramble": "U' R U' L' U2 B U' R' B U"
+  },
+  {
+    "case_id": "holdout_10_081",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 81,
+    "scramble": "R L' R' U2 D2 R2 U L D' L'"
+  },
+  {
+    "case_id": "holdout_10_082",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 82,
+    "scramble": "U' F' R' F' B L2 B2 U' D' R"
+  },
+  {
+    "case_id": "holdout_10_083",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 83,
+    "scramble": "B' D' F' R2 L' R F2 D F' D'"
+  },
+  {
+    "case_id": "holdout_10_084",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 84,
+    "scramble": "L2 F L' F2 L2 B' R2 U D2 F2"
+  },
+  {
+    "case_id": "holdout_10_085",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 85,
+    "scramble": "L' B2 D' U2 R F' B2 D U' F"
+  },
+  {
+    "case_id": "holdout_10_086",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 86,
+    "scramble": "R U' B' U F2 R' B' U2 D R'"
+  },
+  {
+    "case_id": "holdout_10_087",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 87,
+    "scramble": "F R2 F' D2 U R L U F2 B"
+  },
+  {
+    "case_id": "holdout_10_088",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 88,
+    "scramble": "D B R2 F D R U B F2 B2"
+  },
+  {
+    "case_id": "holdout_10_089",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 89,
+    "scramble": "B2 L' F' L2 F2 D2 L U2 D2 U2"
+  },
+  {
+    "case_id": "holdout_10_090",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 90,
+    "scramble": "D2 F2 R2 B D' F2 D' U R D2"
+  },
+  {
+    "case_id": "holdout_10_091",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 91,
+    "scramble": "B2 L F' B2 U2 R2 L' D2 U2 B'"
+  },
+  {
+    "case_id": "holdout_10_092",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 92,
+    "scramble": "L' D B' R' F' D R' D R2 F2"
+  },
+  {
+    "case_id": "holdout_10_093",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 93,
+    "scramble": "F D2 U' F D2 L' D2 R2 U2 L2"
+  },
+  {
+    "case_id": "holdout_10_094",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 94,
+    "scramble": "B' R2 F' L U' F2 U F D' L2"
+  },
+  {
+    "case_id": "holdout_10_095",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 95,
+    "scramble": "D2 F2 D F B F D2 B F D2"
+  },
+  {
+    "case_id": "holdout_10_096",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 96,
+    "scramble": "L F L2 B' L R B' L' U B2"
+  },
+  {
+    "case_id": "holdout_10_097",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 97,
+    "scramble": "U2 D2 B' D2 L2 D' F2 R' L2 D'"
+  },
+  {
+    "case_id": "holdout_10_098",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 98,
+    "scramble": "F2 B F U D F2 L' D' R U'"
+  },
+  {
+    "case_id": "holdout_10_099",
+    "dataset": "holdout",
+    "k": 10,
+    "sample": 99,
+    "scramble": "L B2 D R B U2 B' U2 D2 R"
+  },
+  {
+    "case_id": "holdout_12_000",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 0,
+    "scramble": "U2 B L2 D' F2 R' L2 U2 D' L U B2"
+  },
+  {
+    "case_id": "holdout_12_001",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 1,
+    "scramble": "U2 D2 L2 R' B2 U D2 B R' U2 B' F2"
+  },
+  {
+    "case_id": "holdout_12_002",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 2,
+    "scramble": "L2 F' U2 L' F' B2 D2 B2 R2 L U B'"
+  },
+  {
+    "case_id": "holdout_12_003",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 3,
+    "scramble": "D' R' D L2 D L' R2 U' L2 U' F U'"
+  },
+  {
+    "case_id": "holdout_12_004",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 4,
+    "scramble": "U L' D2 B2 U' F L2 D F D R' D'"
+  },
+  {
+    "case_id": "holdout_12_005",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 5,
+    "scramble": "R F2 R2 F2 R2 D2 R2 B R' U F' D2"
+  },
+  {
+    "case_id": "holdout_12_006",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 6,
+    "scramble": "D' U R' D U2 B2 R D R' L' B2 U"
+  },
+  {
+    "case_id": "holdout_12_007",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 7,
+    "scramble": "U2 D U2 R F B' R' U' R' D2 B2 U'"
+  },
+  {
+    "case_id": "holdout_12_008",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 8,
+    "scramble": "F U2 R' B2 R2 U2 L' F R2 D' F' D2"
+  },
+  {
+    "case_id": "holdout_12_009",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 9,
+    "scramble": "U' D2 L' R D2 U' D' L2 F D' U2 D"
+  },
+  {
+    "case_id": "holdout_12_010",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 10,
+    "scramble": "U2 B' D B U' B R' D' R U2 D' L"
+  },
+  {
+    "case_id": "holdout_12_011",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 11,
+    "scramble": "F2 B2 L' U L2 D' R U F2 B' L2 F"
+  },
+  {
+    "case_id": "holdout_12_012",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 12,
+    "scramble": "D2 U' F' B' L F D2 U D' L U2 B'"
+  },
+  {
+    "case_id": "holdout_12_013",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 13,
+    "scramble": "F2 U D2 R2 L B F' D L2 F2 D F2"
+  },
+  {
+    "case_id": "holdout_12_014",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 14,
+    "scramble": "D U' D2 L2 D2 L D' L' B' D2 U' R'"
+  },
+  {
+    "case_id": "holdout_12_015",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 15,
+    "scramble": "B D' B F2 D2 U' B U' R' B R2 L2"
+  },
+  {
+    "case_id": "holdout_12_016",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 16,
+    "scramble": "F2 L2 R2 B D B D2 R2 U' D R' D'"
+  },
+  {
+    "case_id": "holdout_12_017",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 17,
+    "scramble": "F B2 L2 F R U R2 L D B2 R2 D'"
+  },
+  {
+    "case_id": "holdout_12_018",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 18,
+    "scramble": "U D2 L' F' L2 B2 U L' D2 L2 D' L2"
+  },
+  {
+    "case_id": "holdout_12_019",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 19,
+    "scramble": "B' R U R' L' U D R L2 U' F U"
+  },
+  {
+    "case_id": "holdout_12_020",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 20,
+    "scramble": "D' U2 D' F2 R D B U2 L' R' D2 B"
+  },
+  {
+    "case_id": "holdout_12_021",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 21,
+    "scramble": "F L B R' U2 D2 U F2 B2 L F2 L2"
+  },
+  {
+    "case_id": "holdout_12_022",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 22,
+    "scramble": "R' D' R F' B U B' D2 L2 B2 D' R"
+  },
+  {
+    "case_id": "holdout_12_023",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 23,
+    "scramble": "D B' D R' D' B2 D' F' L2 D' L D2"
+  },
+  {
+    "case_id": "holdout_12_024",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 24,
+    "scramble": "L D2 U' F B2 U' R U D2 L D' U'"
+  },
+  {
+    "case_id": "holdout_12_025",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 25,
+    "scramble": "L' F2 L U R' F' U' L2 B2 U2 R2 L"
+  },
+  {
+    "case_id": "holdout_12_026",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 26,
+    "scramble": "B L2 R' U L F R D' R B R' U"
+  },
+  {
+    "case_id": "holdout_12_027",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 27,
+    "scramble": "D2 B R' U2 F2 L' D' L D2 B2 U D2"
+  },
+  {
+    "case_id": "holdout_12_028",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 28,
+    "scramble": "B2 F U' L' D' R F' L2 U2 R' U2 B2"
+  },
+  {
+    "case_id": "holdout_12_029",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 29,
+    "scramble": "B' U' B D2 L2 U2 F L R2 L U2 B'"
+  },
+  {
+    "case_id": "holdout_12_030",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 30,
+    "scramble": "R2 D2 B2 F' B' F' L2 U' B' F B' U'"
+  },
+  {
+    "case_id": "holdout_12_031",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 31,
+    "scramble": "D2 U2 B L' B2 F2 B2 D F2 L2 F2 L2"
+  },
+  {
+    "case_id": "holdout_12_032",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 32,
+    "scramble": "B' R U2 L2 F D U' R2 B' R2 B2 D'"
+  },
+  {
+    "case_id": "holdout_12_033",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 33,
+    "scramble": "U' B2 F R' F D2 U2 F2 B U L' F"
+  },
+  {
+    "case_id": "holdout_12_034",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 34,
+    "scramble": "R L2 B U D R2 D2 B2 R F2 R2 U'"
+  },
+  {
+    "case_id": "holdout_12_035",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 35,
+    "scramble": "L2 F U2 R D2 U' F2 U' L D2 R F"
+  },
+  {
+    "case_id": "holdout_12_036",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 36,
+    "scramble": "L' B R2 U L2 F2 B2 D L U R2 D"
+  },
+  {
+    "case_id": "holdout_12_037",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 37,
+    "scramble": "F B2 R U2 R' L F' L' D2 F' R D"
+  },
+  {
+    "case_id": "holdout_12_038",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 38,
+    "scramble": "U2 F L R2 D' B' L' R' F' L F' U'"
+  },
+  {
+    "case_id": "holdout_12_039",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 39,
+    "scramble": "L B2 U L' R L2 U' D2 R' B R' U'"
+  },
+  {
+    "case_id": "holdout_12_040",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 40,
+    "scramble": "L D B' D' B L R' L2 R F' D2 F"
+  },
+  {
+    "case_id": "holdout_12_041",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 41,
+    "scramble": "R' L2 D L2 F' L' D F2 U B' F2 R"
+  },
+  {
+    "case_id": "holdout_12_042",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 42,
+    "scramble": "D F' R L' F' U R2 D B' U2 D2 B"
+  },
+  {
+    "case_id": "holdout_12_043",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 43,
+    "scramble": "D F2 U' F' U' F D' F' B' L B L'"
+  },
+  {
+    "case_id": "holdout_12_044",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 44,
+    "scramble": "D B F D2 F2 B2 D2 L' F B' U' L"
+  },
+  {
+    "case_id": "holdout_12_045",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 45,
+    "scramble": "F2 L B2 D2 R U2 R B' F R U2 D'"
+  },
+  {
+    "case_id": "holdout_12_046",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 46,
+    "scramble": "B R' U F R F2 L' F U B L B'"
+  },
+  {
+    "case_id": "holdout_12_047",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 47,
+    "scramble": "D' L2 B2 D' L' B R2 B' L' D2 R U2"
+  },
+  {
+    "case_id": "holdout_12_048",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 48,
+    "scramble": "L F B2 U' B L2 B L F2 B2 F2 L'"
+  },
+  {
+    "case_id": "holdout_12_049",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 49,
+    "scramble": "F' L2 U L D' L B2 L B U2 L2 D'"
+  },
+  {
+    "case_id": "holdout_12_050",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 50,
+    "scramble": "U2 R' B F2 B' R2 L2 R2 U2 D F2 R2"
+  },
+  {
+    "case_id": "holdout_12_051",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 51,
+    "scramble": "D U2 F R2 F' B U' D' L R2 F' U2"
+  },
+  {
+    "case_id": "holdout_12_052",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 52,
+    "scramble": "U F D2 L2 D2 F' U' R2 U2 L2 B D'"
+  },
+  {
+    "case_id": "holdout_12_053",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 53,
+    "scramble": "R2 D' R' L U' F2 U2 B F D' L2 D"
+  },
+  {
+    "case_id": "holdout_12_054",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 54,
+    "scramble": "L' R L' F' L F2 R D U' D' U2 R"
+  },
+  {
+    "case_id": "holdout_12_055",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 55,
+    "scramble": "L2 D2 B2 U2 L' U' D2 R U2 D' U2 R2"
+  },
+  {
+    "case_id": "holdout_12_056",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 56,
+    "scramble": "U D U L' R D B' R2 F' U2 L2 B2"
+  },
+  {
+    "case_id": "holdout_12_057",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 57,
+    "scramble": "R' L U F' R L F' B2 U F U' R"
+  },
+  {
+    "case_id": "holdout_12_058",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 58,
+    "scramble": "L2 D2 B L2 R' F' B L2 F' L2 D2 R'"
+  },
+  {
+    "case_id": "holdout_12_059",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 59,
+    "scramble": "B' U2 B' F R D2 B' F2 B' R B' F'"
+  },
+  {
+    "case_id": "holdout_12_060",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 60,
+    "scramble": "D' B U' L2 U R' D' L2 B L2 B2 F'"
+  },
+  {
+    "case_id": "holdout_12_061",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 61,
+    "scramble": "B2 R U' D' U R2 B2 F2 L2 U2 B2 L'"
+  },
+  {
+    "case_id": "holdout_12_062",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 62,
+    "scramble": "L R' B U' F' L' D F2 D' L' U2 L"
+  },
+  {
+    "case_id": "holdout_12_063",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 63,
+    "scramble": "R2 U2 D2 L F' B' D' R2 U D2 B R"
+  },
+  {
+    "case_id": "holdout_12_064",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 64,
+    "scramble": "R2 U' F2 U2 L U D' B L2 F' B2 U'"
+  },
+  {
+    "case_id": "holdout_12_065",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 65,
+    "scramble": "U B' D F2 B D U2 B2 U2 F' R' L"
+  },
+  {
+    "case_id": "holdout_12_066",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 66,
+    "scramble": "D2 L R2 U2 F' B' R' U B2 D' L2 U'"
+  },
+  {
+    "case_id": "holdout_12_067",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 67,
+    "scramble": "F' B' L2 D F' B F2 R F B' F R"
+  },
+  {
+    "case_id": "holdout_12_068",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 68,
+    "scramble": "L2 B2 R D' U2 D' B2 U' D' U L' U2"
+  },
+  {
+    "case_id": "holdout_12_069",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 69,
+    "scramble": "L R' L2 B2 F B L2 R2 B2 U' L F"
+  },
+  {
+    "case_id": "holdout_12_070",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 70,
+    "scramble": "F' L' D L' R' U2 R2 B F' R' L2 R'"
+  },
+  {
+    "case_id": "holdout_12_071",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 71,
+    "scramble": "L' B' F B2 U L R2 D R2 U D' R'"
+  },
+  {
+    "case_id": "holdout_12_072",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 72,
+    "scramble": "D U2 L2 B2 L' F2 B2 F D R' U2 B"
+  },
+  {
+    "case_id": "holdout_12_073",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 73,
+    "scramble": "U2 D L' D' U2 L' D R' D2 R U' F"
+  },
+  {
+    "case_id": "holdout_12_074",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 74,
+    "scramble": "D' F' D2 F' B R2 U B D2 L' R2 U'"
+  },
+  {
+    "case_id": "holdout_12_075",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 75,
+    "scramble": "D' U D2 F B' F' L U F' D2 R F"
+  },
+  {
+    "case_id": "holdout_12_076",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 76,
+    "scramble": "L' U2 L' F' B D' U2 D2 F2 L' B2 U2"
+  },
+  {
+    "case_id": "holdout_12_077",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 77,
+    "scramble": "L2 F' D2 B' U' D F2 R D R' D L'"
+  },
+  {
+    "case_id": "holdout_12_078",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 78,
+    "scramble": "R D L U2 F2 D B' F R' U' D2 U2"
+  },
+  {
+    "case_id": "holdout_12_079",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 79,
+    "scramble": "L R' L F D2 U D2 F R' U' D2 B"
+  },
+  {
+    "case_id": "holdout_12_080",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 80,
+    "scramble": "D F R D2 B2 D2 R2 D2 F' B' F2 D2"
+  },
+  {
+    "case_id": "holdout_12_081",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 81,
+    "scramble": "L R B R2 L' D' U B D2 U R' U2"
+  },
+  {
+    "case_id": "holdout_12_082",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 82,
+    "scramble": "B L' U2 B2 R2 L2 R' F B2 D U F2"
+  },
+  {
+    "case_id": "holdout_12_083",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 83,
+    "scramble": "L R' U' R2 U2 B L' B' R2 F2 D' U"
+  },
+  {
+    "case_id": "holdout_12_084",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 84,
+    "scramble": "U D L2 U D' F' D2 L' B' R2 U2 F2"
+  },
+  {
+    "case_id": "holdout_12_085",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 85,
+    "scramble": "F' U' B R' U B' L F R2 B' F L'"
+  },
+  {
+    "case_id": "holdout_12_086",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 86,
+    "scramble": "L2 U D' L2 F B2 L' R2 U2 B2 F2 R"
+  },
+  {
+    "case_id": "holdout_12_087",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 87,
+    "scramble": "D R' F R' L2 F' R2 D2 U' F2 D' B2"
+  },
+  {
+    "case_id": "holdout_12_088",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 88,
+    "scramble": "F' B2 L B2 L' R' F2 U2 D' B R B'"
+  },
+  {
+    "case_id": "holdout_12_089",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 89,
+    "scramble": "F2 B U L2 R' F2 R' U' D2 U2 F D"
+  },
+  {
+    "case_id": "holdout_12_090",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 90,
+    "scramble": "F2 U' B2 R2 B U2 D2 R D2 U2 D2 F"
+  },
+  {
+    "case_id": "holdout_12_091",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 91,
+    "scramble": "D' L B D' R' L R2 B R2 D' L B'"
+  },
+  {
+    "case_id": "holdout_12_092",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 92,
+    "scramble": "L2 B F' L' F2 U D2 B' L2 D2 B' U2"
+  },
+  {
+    "case_id": "holdout_12_093",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 93,
+    "scramble": "D2 U F' R B2 R' B' D F2 U B L"
+  },
+  {
+    "case_id": "holdout_12_094",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 94,
+    "scramble": "F R B' U D2 R' D2 F' L2 B U' D2"
+  },
+  {
+    "case_id": "holdout_12_095",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 95,
+    "scramble": "F D U' L U' F2 B U2 R' B F U"
+  },
+  {
+    "case_id": "holdout_12_096",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 96,
+    "scramble": "U2 F2 U L2 F' B' F' R' L2 U' F2 B2"
+  },
+  {
+    "case_id": "holdout_12_097",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 97,
+    "scramble": "L2 B2 L2 D2 R B2 U' D' R2 F2 D R2"
+  },
+  {
+    "case_id": "holdout_12_098",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 98,
+    "scramble": "R2 L R2 L U' D' U2 D' U' D2 F2 L2"
+  },
+  {
+    "case_id": "holdout_12_099",
+    "dataset": "holdout",
+    "k": 12,
+    "sample": 99,
+    "scramble": "R2 D2 B' F' U2 L R2 U D2 R2 F D'"
+  },
+  {
+    "case_id": "holdout_14_000",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 0,
+    "scramble": "F' U F' B U D' F2 R' L B2 R' D' B2 F2"
+  },
+  {
+    "case_id": "holdout_14_001",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 1,
+    "scramble": "B2 R' D F L F D2 B D F' U L2 F R'"
+  },
+  {
+    "case_id": "holdout_14_002",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 2,
+    "scramble": "U2 B' U L2 D2 B2 F' B' R' F' B2 U B' D'"
+  },
+  {
+    "case_id": "holdout_14_003",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 3,
+    "scramble": "F' D B D F2 U B2 D' L2 R2 D' B R U'"
+  },
+  {
+    "case_id": "holdout_14_004",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 4,
+    "scramble": "U' R U' B2 L2 D2 R' L2 R2 F R' D2 B' F2"
+  },
+  {
+    "case_id": "holdout_14_005",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 5,
+    "scramble": "D' U' B' U2 R' U2 L2 U' D L2 R2 D L2 F'"
+  },
+  {
+    "case_id": "holdout_14_006",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 6,
+    "scramble": "L2 U' F U' F D2 R D' R2 B2 U B L2 D'"
+  },
+  {
+    "case_id": "holdout_14_007",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 7,
+    "scramble": "U2 F2 R U' B' U D' F2 B U L' B' L U2"
+  },
+  {
+    "case_id": "holdout_14_008",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 8,
+    "scramble": "B F2 U2 B' L' B' F L F U L2 U' B2 D2"
+  },
+  {
+    "case_id": "holdout_14_009",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 9,
+    "scramble": "U' R U2 B2 D' L2 F' U2 F2 L' F' R L2 B2"
+  },
+  {
+    "case_id": "holdout_14_010",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 10,
+    "scramble": "D2 R2 U B' U2 R2 L R2 F L F' U D F2"
+  },
+  {
+    "case_id": "holdout_14_011",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 11,
+    "scramble": "L2 R' L' U' L F2 D' R B' D' L' U' F2 R2"
+  },
+  {
+    "case_id": "holdout_14_012",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 12,
+    "scramble": "F' R D L F2 D2 B2 L' B2 L B D' F2 R'"
+  },
+  {
+    "case_id": "holdout_14_013",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 13,
+    "scramble": "U F' B' L B2 F2 D' L R U2 B2 R F2 R'"
+  },
+  {
+    "case_id": "holdout_14_014",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 14,
+    "scramble": "B' U L' B F2 U' D F' D2 B F2 R L2 D2"
+  },
+  {
+    "case_id": "holdout_14_015",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 15,
+    "scramble": "U' R L D2 F' B' D2 U' B' R2 F' L F D'"
+  },
+  {
+    "case_id": "holdout_14_016",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 16,
+    "scramble": "B F2 D' B2 F' U' R2 U' F2 B' F L' B' U'"
+  },
+  {
+    "case_id": "holdout_14_017",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 17,
+    "scramble": "U2 L B' R2 F D' B2 L' U B2 D' R D2 L'"
+  },
+  {
+    "case_id": "holdout_14_018",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 18,
+    "scramble": "F2 U' R' D2 U R D' U R2 B2 L2 R B2 D"
+  },
+  {
+    "case_id": "holdout_14_019",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 19,
+    "scramble": "R F R' U B2 U2 D U' B2 U2 L' U2 L2 D'"
+  },
+  {
+    "case_id": "holdout_14_020",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 20,
+    "scramble": "F2 R2 L U B' U2 D2 U2 B2 U' B' D2 L' D'"
+  },
+  {
+    "case_id": "holdout_14_021",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 21,
+    "scramble": "R' F L2 U' R U' R B L D R' D2 R' D'"
+  },
+  {
+    "case_id": "holdout_14_022",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 22,
+    "scramble": "U R2 F' U2 L' R' D B2 L2 F' D' F' B' U2"
+  },
+  {
+    "case_id": "holdout_14_023",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 23,
+    "scramble": "L' F' D L B' U' F2 R D R F' D R B"
+  },
+  {
+    "case_id": "holdout_14_024",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 24,
+    "scramble": "R2 U2 B' U2 F2 U' D R2 F' R B' U' D L'"
+  },
+  {
+    "case_id": "holdout_14_025",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 25,
+    "scramble": "R2 D2 R D' F L' B L2 F2 R B2 U R L'"
+  },
+  {
+    "case_id": "holdout_14_026",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 26,
+    "scramble": "F2 D R2 F L' F2 D F2 L2 D B L2 B R'"
+  },
+  {
+    "case_id": "holdout_14_027",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 27,
+    "scramble": "F' L B2 F' D F2 R2 L F' D B' F' R B"
+  },
+  {
+    "case_id": "holdout_14_028",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 28,
+    "scramble": "R L' R2 B' R' D' R2 B L' B L2 R B2 R2"
+  },
+  {
+    "case_id": "holdout_14_029",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 29,
+    "scramble": "U' D' F2 B R L' F2 L' D2 L F D U F'"
+  },
+  {
+    "case_id": "holdout_14_030",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 30,
+    "scramble": "U R2 B' L U R' L2 D' F L' B2 U2 L B2"
+  },
+  {
+    "case_id": "holdout_14_031",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 31,
+    "scramble": "U' F L2 D2 U' L2 D2 F2 B2 U2 D B2 U2 F'"
+  },
+  {
+    "case_id": "holdout_14_032",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 32,
+    "scramble": "R D R2 B2 D R' F R2 U2 D U2 D' F2 D2"
+  },
+  {
+    "case_id": "holdout_14_033",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 33,
+    "scramble": "R F' B' U' D' L' U2 L R L' D2 L' B2 R2"
+  },
+  {
+    "case_id": "holdout_14_034",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 34,
+    "scramble": "D' U' B' F2 U B2 R2 L2 U2 L U' B D2 B"
+  },
+  {
+    "case_id": "holdout_14_035",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 35,
+    "scramble": "U2 D' U2 L' U' F D B2 R L B2 U D F'"
+  },
+  {
+    "case_id": "holdout_14_036",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 36,
+    "scramble": "L F2 R2 L2 D U B U' B U B' L D' B"
+  },
+  {
+    "case_id": "holdout_14_037",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 37,
+    "scramble": "F' R F' B2 D2 R B' U' B2 R' D' F' B' D'"
+  },
+  {
+    "case_id": "holdout_14_038",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 38,
+    "scramble": "B L2 R2 D2 F' L U F2 R L D L D' R2"
+  },
+  {
+    "case_id": "holdout_14_039",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 39,
+    "scramble": "D2 U F' L2 F2 D' F D' F D B' R B D2"
+  },
+  {
+    "case_id": "holdout_14_040",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 40,
+    "scramble": "B2 L U2 F R2 F R' U R' B' R L2 R' B2"
+  },
+  {
+    "case_id": "holdout_14_041",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 41,
+    "scramble": "L B2 U2 F L B2 D F' B' R' B' U D' L2"
+  },
+  {
+    "case_id": "holdout_14_042",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 42,
+    "scramble": "U L' F' L B2 L R2 B' F2 B R L' D' L2"
+  },
+  {
+    "case_id": "holdout_14_043",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 43,
+    "scramble": "B2 U D F' D2 L' B' U' R L' F' L U2 L2"
+  },
+  {
+    "case_id": "holdout_14_044",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 44,
+    "scramble": "U' B U' D' R2 U' R2 L' R2 F2 B2 L2 B2 D'"
+  },
+  {
+    "case_id": "holdout_14_045",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 45,
+    "scramble": "B2 L2 R' F2 D B2 L' R2 L2 R2 B' L' D2 R"
+  },
+  {
+    "case_id": "holdout_14_046",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 46,
+    "scramble": "B2 R2 U F2 L' U' B2 U F U' D R' F B'"
+  },
+  {
+    "case_id": "holdout_14_047",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 47,
+    "scramble": "F U' B2 D2 B L2 R U F L' F L D' R"
+  },
+  {
+    "case_id": "holdout_14_048",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 48,
+    "scramble": "L' D B2 L D2 F' L B2 D2 B R' D' B2 U'"
+  },
+  {
+    "case_id": "holdout_14_049",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 49,
+    "scramble": "B' L' F' L F' B' L2 D R2 B2 F2 D2 B2 F"
+  },
+  {
+    "case_id": "holdout_14_050",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 50,
+    "scramble": "U' B' U R L' U' L' F2 R D2 F U L' D'"
+  },
+  {
+    "case_id": "holdout_14_051",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 51,
+    "scramble": "D2 B L U D F' R' B D2 B2 F2 D2 L' U2"
+  },
+  {
+    "case_id": "holdout_14_052",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 52,
+    "scramble": "U2 F' L2 F' R' U' D' L F2 D' U' B2 F2 R'"
+  },
+  {
+    "case_id": "holdout_14_053",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 53,
+    "scramble": "L' D' L F B L D B F L2 D' F D2 U2"
+  },
+  {
+    "case_id": "holdout_14_054",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 54,
+    "scramble": "D2 U R' B2 D' U' D2 F' B L2 B2 R2 U R'"
+  },
+  {
+    "case_id": "holdout_14_055",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 55,
+    "scramble": "R2 U2 L2 R U F2 R D L' R' F' R L' B"
+  },
+  {
+    "case_id": "holdout_14_056",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 56,
+    "scramble": "F2 R B D2 B U' F2 B L' U' R' D F B"
+  },
+  {
+    "case_id": "holdout_14_057",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 57,
+    "scramble": "L2 F2 U2 L' R' L' B2 U2 D' F B U2 D2 R'"
+  },
+  {
+    "case_id": "holdout_14_058",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 58,
+    "scramble": "F2 U L2 U2 F B2 L2 B2 L' B' R2 L2 B2 F'"
+  },
+  {
+    "case_id": "holdout_14_059",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 59,
+    "scramble": "L2 B2 U' L2 F D' B2 F' D2 R' L' F' R' F'"
+  },
+  {
+    "case_id": "holdout_14_060",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 60,
+    "scramble": "U' D' R D2 U' D2 B2 F2 B' L2 F2 R2 B R"
+  },
+  {
+    "case_id": "holdout_14_061",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 61,
+    "scramble": "U R' B D B L F' U2 F' R' L2 R U' L'"
+  },
+  {
+    "case_id": "holdout_14_062",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 62,
+    "scramble": "D2 B' U' D B' R U R2 D R' B' F' R2 F2"
+  },
+  {
+    "case_id": "holdout_14_063",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 63,
+    "scramble": "U L D2 L' R L B' U' F2 D2 R' D' R B'"
+  },
+  {
+    "case_id": "holdout_14_064",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 64,
+    "scramble": "R B R2 F B2 L R D2 L' B F' B U L'"
+  },
+  {
+    "case_id": "holdout_14_065",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 65,
+    "scramble": "F R' B L' D' F' U R D B2 U2 L2 D B"
+  },
+  {
+    "case_id": "holdout_14_066",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 66,
+    "scramble": "D' R' U B D F R' F' L' R F L' R D'"
+  },
+  {
+    "case_id": "holdout_14_067",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 67,
+    "scramble": "F R' D' L F2 L D2 R2 U L2 B' F' L' B"
+  },
+  {
+    "case_id": "holdout_14_068",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 68,
+    "scramble": "B' U2 L' U B2 F R2 U' L F R' F D F"
+  },
+  {
+    "case_id": "holdout_14_069",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 69,
+    "scramble": "U B' L R L' B' R2 L R2 U' D2 F' D' U2"
+  },
+  {
+    "case_id": "holdout_14_070",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 70,
+    "scramble": "F L' D U' F2 L' F D' R2 L R' L U' R'"
+  },
+  {
+    "case_id": "holdout_14_071",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 71,
+    "scramble": "D F2 B' U D B2 L2 R2 B' F2 B' D2 F R2"
+  },
+  {
+    "case_id": "holdout_14_072",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 72,
+    "scramble": "F' R' L2 B R' D' B F2 D2 U' B D B R2"
+  },
+  {
+    "case_id": "holdout_14_073",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 73,
+    "scramble": "F2 L2 D2 F U F2 U R2 F D' R' F B L'"
+  },
+  {
+    "case_id": "holdout_14_074",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 74,
+    "scramble": "D L2 F' B L' B2 L2 F D B U' B' D2 B"
+  },
+  {
+    "case_id": "holdout_14_075",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 75,
+    "scramble": "F' R2 L D' F' B2 F2 R F D U2 B' L' U2"
+  },
+  {
+    "case_id": "holdout_14_076",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 76,
+    "scramble": "R2 D2 L' U' D U R2 U' F2 D2 F2 U' D2 B"
+  },
+  {
+    "case_id": "holdout_14_077",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 77,
+    "scramble": "B F2 D' B' U' L B2 R D2 F R B U' R"
+  },
+  {
+    "case_id": "holdout_14_078",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 78,
+    "scramble": "U2 R U2 D2 L' F2 D' L2 R' U B' U2 D2 R'"
+  },
+  {
+    "case_id": "holdout_14_079",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 79,
+    "scramble": "U R2 B R' F R' D2 U' F' L' F2 U2 R B2"
+  },
+  {
+    "case_id": "holdout_14_080",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 80,
+    "scramble": "B D' L D B D' U' F U' F B2 D F2 U2"
+  },
+  {
+    "case_id": "holdout_14_081",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 81,
+    "scramble": "F2 U B U' D2 L' U R2 B F R F U' D2"
+  },
+  {
+    "case_id": "holdout_14_082",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 82,
+    "scramble": "B2 D2 F' D2 R L B R B2 R2 U2 B2 R2 L"
+  },
+  {
+    "case_id": "holdout_14_083",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 83,
+    "scramble": "F2 B U' F U R D R2 D' L' B2 F2 B R2"
+  },
+  {
+    "case_id": "holdout_14_084",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 84,
+    "scramble": "D R L F D2 L' B2 R2 D2 B2 D2 U R' F2"
+  },
+  {
+    "case_id": "holdout_14_085",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 85,
+    "scramble": "U B' D2 U' R2 F' R' D B2 F2 L R2 F' B"
+  },
+  {
+    "case_id": "holdout_14_086",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 86,
+    "scramble": "U F' U2 R F D L2 B2 R' D2 U' F' D' L2"
+  },
+  {
+    "case_id": "holdout_14_087",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 87,
+    "scramble": "B R2 F' R2 U' F' U F' B2 L' U' R' U R'"
+  },
+  {
+    "case_id": "holdout_14_088",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 88,
+    "scramble": "R' F U2 R U2 R2 U B D' B D' L' D L'"
+  },
+  {
+    "case_id": "holdout_14_089",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 89,
+    "scramble": "L' F' D2 L F' R2 L' U' B' R B D R U'"
+  },
+  {
+    "case_id": "holdout_14_090",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 90,
+    "scramble": "U L2 R' F' B2 F B2 U2 D L F' R U' D2"
+  },
+  {
+    "case_id": "holdout_14_091",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 91,
+    "scramble": "D R2 L2 U' D U' L2 U' B' L' U' L' R B"
+  },
+  {
+    "case_id": "holdout_14_092",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 92,
+    "scramble": "B' F2 D' F' D2 R' U2 D B' F2 R U D' R"
+  },
+  {
+    "case_id": "holdout_14_093",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 93,
+    "scramble": "L F2 R L2 U R D F2 B D' B2 D R' F'"
+  },
+  {
+    "case_id": "holdout_14_094",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 94,
+    "scramble": "U2 R L D2 R' B2 F' L2 U' D' U L' U2 D"
+  },
+  {
+    "case_id": "holdout_14_095",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 95,
+    "scramble": "D F2 D2 F' L U' R2 U' R2 L2 B R2 F U2"
+  },
+  {
+    "case_id": "holdout_14_096",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 96,
+    "scramble": "R U' B' L2 R2 D2 F' R' U B' L2 R2 F' R2"
+  },
+  {
+    "case_id": "holdout_14_097",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 97,
+    "scramble": "R2 F2 L' D B L2 U2 F2 L B U2 F U2 R"
+  },
+  {
+    "case_id": "holdout_14_098",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 98,
+    "scramble": "L U R' L2 D U B2 D2 R2 D2 U' D' U B"
+  },
+  {
+    "case_id": "holdout_14_099",
+    "dataset": "holdout",
+    "k": 14,
+    "sample": 99,
+    "scramble": "F2 B2 L2 F2 D B R F2 U B2 L U2 R D'"
+  },
+  {
+    "case_id": "holdout_16_000",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 0,
+    "scramble": "F' U D F2 B R2 D B2 U2 L2 F2 R2 F' L2 D F'"
+  },
+  {
+    "case_id": "holdout_16_001",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 1,
+    "scramble": "R' B' L D2 B' F' L2 D' F' L' U' L2 R' L' B R'"
+  },
+  {
+    "case_id": "holdout_16_002",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 2,
+    "scramble": "F' U' B' F U L R U' L U2 D2 B L2 U R' L2"
+  },
+  {
+    "case_id": "holdout_16_003",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 3,
+    "scramble": "U D L F2 B F D2 R2 U' L R2 F' L2 U F2 R"
+  },
+  {
+    "case_id": "holdout_16_004",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 4,
+    "scramble": "F B R F' U2 R2 B2 U' F' B2 F2 B' R2 B2 D L2"
+  },
+  {
+    "case_id": "holdout_16_005",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 5,
+    "scramble": "F2 D' R L2 F U L F R' B' L U2 R2 L' D L'"
+  },
+  {
+    "case_id": "holdout_16_006",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 6,
+    "scramble": "F B L F2 L' R U D U D2 F R U' D2 R' U'"
+  },
+  {
+    "case_id": "holdout_16_007",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 7,
+    "scramble": "L D R2 D' U2 L2 D2 R F D L' R D R2 D L2"
+  },
+  {
+    "case_id": "holdout_16_008",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 8,
+    "scramble": "B F L2 U' B2 F2 R' U F2 B2 R D' B D' F R2"
+  },
+  {
+    "case_id": "holdout_16_009",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 9,
+    "scramble": "B' U2 D F D L' F' D2 R2 L B R F2 L' U' L"
+  },
+  {
+    "case_id": "holdout_16_010",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 10,
+    "scramble": "R' L' R' U' L U' B' F' R U' D' B U2 B F L'"
+  },
+  {
+    "case_id": "holdout_16_011",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 11,
+    "scramble": "R F' D B L2 B' U R2 U2 D2 L B2 D' F U2 L'"
+  },
+  {
+    "case_id": "holdout_16_012",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 12,
+    "scramble": "L' U' B U2 B' D B2 U L D2 F B' D2 B U D"
+  },
+  {
+    "case_id": "holdout_16_013",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 13,
+    "scramble": "L F R' F2 U F2 B' U L U D R F D2 B R'"
+  },
+  {
+    "case_id": "holdout_16_014",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 14,
+    "scramble": "L U L2 R D2 L' U2 B2 F' B2 L2 R L' B L2 R'"
+  },
+  {
+    "case_id": "holdout_16_015",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 15,
+    "scramble": "B2 D' L' R B R2 U' F D U2 L' F2 R' F' D F2"
+  },
+  {
+    "case_id": "holdout_16_016",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 16,
+    "scramble": "U2 D B R F' D' F D' R D' F2 U2 R' U' L2 B'"
+  },
+  {
+    "case_id": "holdout_16_017",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 17,
+    "scramble": "B2 R2 U B L B' R L B D L U' B2 F2 D' B'"
+  },
+  {
+    "case_id": "holdout_16_018",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 18,
+    "scramble": "U' L' D' F2 B2 F' D F2 R2 D R F2 B' R' B L2"
+  },
+  {
+    "case_id": "holdout_16_019",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 19,
+    "scramble": "R B U D2 F D2 R2 U R B2 F' U2 L' F2 R F'"
+  },
+  {
+    "case_id": "holdout_16_020",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 20,
+    "scramble": "R2 F R' L' R2 F' U B L2 U R2 L R2 D F2 B2"
+  },
+  {
+    "case_id": "holdout_16_021",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 21,
+    "scramble": "L' B2 R2 U' R' B2 D F R' L' F' R2 B2 L F L"
+  },
+  {
+    "case_id": "holdout_16_022",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 22,
+    "scramble": "F2 R D' U2 B' L2 B U2 F' R' F R' B' F' D2 L"
+  },
+  {
+    "case_id": "holdout_16_023",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 23,
+    "scramble": "F' B' R B' D2 R' L' D' U2 F' D2 B F2 U' L F"
+  },
+  {
+    "case_id": "holdout_16_024",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 24,
+    "scramble": "R' L' D' F2 U F' D L' U' D R' D' R' U B2 D'"
+  },
+  {
+    "case_id": "holdout_16_025",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 25,
+    "scramble": "L B L' R2 B2 L' B2 F2 L' B2 D2 R2 F' D' B' D'"
+  },
+  {
+    "case_id": "holdout_16_026",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 26,
+    "scramble": "U' L' B' F2 R2 U' L' F' R' B L' U R U' L2 D2"
+  },
+  {
+    "case_id": "holdout_16_027",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 27,
+    "scramble": "L' B' U' L D2 U' F2 U B' D B2 R B U' F2 D'"
+  },
+  {
+    "case_id": "holdout_16_028",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 28,
+    "scramble": "B' U L U B' D B2 R B' L2 U2 R' D B D F"
+  },
+  {
+    "case_id": "holdout_16_029",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 29,
+    "scramble": "R' U' R' D' B' D' B' D B' U2 D2 F2 D2 F' B2 R2"
+  },
+  {
+    "case_id": "holdout_16_030",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 30,
+    "scramble": "D2 B' F' L D L U' D B L2 R U' L' R L B"
+  },
+  {
+    "case_id": "holdout_16_031",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 31,
+    "scramble": "L2 B R' B' U D2 F2 B' F L2 U' B U D L2 R2"
+  },
+  {
+    "case_id": "holdout_16_032",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 32,
+    "scramble": "F2 D R D L2 U' R2 U2 F' B2 U' R D U2 D R2"
+  },
+  {
+    "case_id": "holdout_16_033",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 33,
+    "scramble": "D L2 B2 R2 B' R L2 R' D' B F2 B' F U2 R D'"
+  },
+  {
+    "case_id": "holdout_16_034",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 34,
+    "scramble": "R L2 D' R2 B2 D2 L F2 R' L B R L' D' R' F"
+  },
+  {
+    "case_id": "holdout_16_035",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 35,
+    "scramble": "F' U B2 U D' U' B L B' U' D B' R D2 B' L2"
+  },
+  {
+    "case_id": "holdout_16_036",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 36,
+    "scramble": "L2 F2 R2 L2 B L B' L' B R U D' U D2 U' B"
+  },
+  {
+    "case_id": "holdout_16_037",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 37,
+    "scramble": "R U D2 R2 L2 B U D B' R2 F' D F R' U R'"
+  },
+  {
+    "case_id": "holdout_16_038",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 38,
+    "scramble": "L' U' B2 R' B2 D U2 F2 U' R' D F2 B2 U R' L2"
+  },
+  {
+    "case_id": "holdout_16_039",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 39,
+    "scramble": "F' B' D B' R L2 D' F2 L' U' D2 F B' F' R2 F2"
+  },
+  {
+    "case_id": "holdout_16_040",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 40,
+    "scramble": "B D' R2 L2 R F' L' R D' U2 D' R2 F' R B' R2"
+  },
+  {
+    "case_id": "holdout_16_041",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 41,
+    "scramble": "L U L2 B' L B R F2 B U' F2 B D F U2 L2"
+  },
+  {
+    "case_id": "holdout_16_042",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 42,
+    "scramble": "R2 L2 U2 F R2 U' F B U2 F U F2 U R2 F2 D"
+  },
+  {
+    "case_id": "holdout_16_043",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 43,
+    "scramble": "U B' F L' B2 R D L D2 F B L2 B F2 L R2"
+  },
+  {
+    "case_id": "holdout_16_044",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 44,
+    "scramble": "L U D U L2 U2 D' R2 F B2 D' R' L F' B2 U2"
+  },
+  {
+    "case_id": "holdout_16_045",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 45,
+    "scramble": "U2 R2 B U2 R2 D2 U2 B' L' B L' D' U' L2 F U2"
+  },
+  {
+    "case_id": "holdout_16_046",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 46,
+    "scramble": "R U B' R D' B2 U L' U L' B U2 D U D2 U'"
+  },
+  {
+    "case_id": "holdout_16_047",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 47,
+    "scramble": "U2 D' U F2 U D U' F2 L R' L D B R2 D R"
+  },
+  {
+    "case_id": "holdout_16_048",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 48,
+    "scramble": "R' L' F B2 L' B' L U' D2 U2 D' F' B' L2 D2 U2"
+  },
+  {
+    "case_id": "holdout_16_049",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 49,
+    "scramble": "F L2 R' L' D L' D2 F' R' L' R U' D2 U2 D U'"
+  },
+  {
+    "case_id": "holdout_16_050",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 50,
+    "scramble": "L2 F2 L2 D' U' R' F2 R D2 B' U' F R' D2 B2 R2"
+  },
+  {
+    "case_id": "holdout_16_051",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 51,
+    "scramble": "D F U F2 R' F' B2 F L2 B L R D L R B2"
+  },
+  {
+    "case_id": "holdout_16_052",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 52,
+    "scramble": "L R' L' F2 R' U B2 U L2 R2 B R2 B L2 F' D"
+  },
+  {
+    "case_id": "holdout_16_053",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 53,
+    "scramble": "R' F U' L' F D F' D' U' D2 R' B' L' U D B'"
+  },
+  {
+    "case_id": "holdout_16_054",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 54,
+    "scramble": "L' R' L B2 U' F' L2 R B2 L2 F R D2 F U B"
+  },
+  {
+    "case_id": "holdout_16_055",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 55,
+    "scramble": "F2 L' F B U' L2 B F' U' D' U2 R D' B' R U2"
+  },
+  {
+    "case_id": "holdout_16_056",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 56,
+    "scramble": "B2 L' U D' B' L F' R2 B' L2 D2 B2 F2 U2 B' U"
+  },
+  {
+    "case_id": "holdout_16_057",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 57,
+    "scramble": "R2 L' R2 U2 B L' R2 L' R2 L U R' F D2 F' L2"
+  },
+  {
+    "case_id": "holdout_16_058",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 58,
+    "scramble": "R2 D2 R U2 D' F' D2 L D' U B2 U2 R' L R2 U'"
+  },
+  {
+    "case_id": "holdout_16_059",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 59,
+    "scramble": "R B2 D' F U F D2 F U B' U2 B' L' B' F2 D'"
+  },
+  {
+    "case_id": "holdout_16_060",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 60,
+    "scramble": "D2 F2 B D F R F' D2 R' L2 F2 D2 B2 F2 B' F'"
+  },
+  {
+    "case_id": "holdout_16_061",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 61,
+    "scramble": "D R' D' F' D B2 L' B' R2 B' L U' B2 L2 R D"
+  },
+  {
+    "case_id": "holdout_16_062",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 62,
+    "scramble": "R2 F' U2 L F' B' U' F R2 D' B D B2 U2 L R'"
+  },
+  {
+    "case_id": "holdout_16_063",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 63,
+    "scramble": "D2 B U2 D' R L2 U' D2 B' U' B2 L2 D R B D"
+  },
+  {
+    "case_id": "holdout_16_064",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 64,
+    "scramble": "D L' B2 F2 B2 U' L U2 D' B' L R D' L2 U' F'"
+  },
+  {
+    "case_id": "holdout_16_065",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 65,
+    "scramble": "U' R2 U B' D' L' D2 L2 B' R' L' B' D' R D' B"
+  },
+  {
+    "case_id": "holdout_16_066",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 66,
+    "scramble": "U R F B L R F2 D2 R2 D' F' R' B' D' U2 R2"
+  },
+  {
+    "case_id": "holdout_16_067",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 67,
+    "scramble": "U' B L2 F U' B' U' B R2 F' U' F R B' L' R'"
+  },
+  {
+    "case_id": "holdout_16_068",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 68,
+    "scramble": "D2 R F U2 F B F B2 U' B2 L R2 F2 U D2 L"
+  },
+  {
+    "case_id": "holdout_16_069",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 69,
+    "scramble": "L2 R2 B L' D R B' R U' R' F2 B F' R2 U2 B"
+  },
+  {
+    "case_id": "holdout_16_070",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 70,
+    "scramble": "U2 D' B D B2 D2 F' U' B2 R U2 R L2 R D2 R2"
+  },
+  {
+    "case_id": "holdout_16_071",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 71,
+    "scramble": "U2 F' D F' D U' R D2 L2 F B' U2 L' F' U2 R'"
+  },
+  {
+    "case_id": "holdout_16_072",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 72,
+    "scramble": "D2 F B2 R D' B' U D2 U2 B2 U L U' L2 D L2"
+  },
+  {
+    "case_id": "holdout_16_073",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 73,
+    "scramble": "D B' U' L' D' U' B L2 R' L2 B D2 L' R F' B2"
+  },
+  {
+    "case_id": "holdout_16_074",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 74,
+    "scramble": "U R' D2 B' L2 D2 U2 L2 D' U2 D' R2 D U L2 F2"
+  },
+  {
+    "case_id": "holdout_16_075",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 75,
+    "scramble": "L2 D B R U' B2 F L R' U2 L F2 B' R2 L2 R"
+  },
+  {
+    "case_id": "holdout_16_076",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 76,
+    "scramble": "F2 L F R2 U F2 B2 L' U2 R U L2 D F' L2 U'"
+  },
+  {
+    "case_id": "holdout_16_077",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 77,
+    "scramble": "D' F D2 F2 U R U' D2 L2 B R U' L B' R U"
+  },
+  {
+    "case_id": "holdout_16_078",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 78,
+    "scramble": "F' B' U R L2 U' B L2 R2 F' U D2 L2 D' U2 D2"
+  },
+  {
+    "case_id": "holdout_16_079",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 79,
+    "scramble": "B' R2 B' R L B L2 D' B2 U' R' D2 R2 D L' U'"
+  },
+  {
+    "case_id": "holdout_16_080",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 80,
+    "scramble": "R2 U' D F U' R D2 U2 L2 U2 F2 U2 F B R2 F"
+  },
+  {
+    "case_id": "holdout_16_081",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 81,
+    "scramble": "F R U2 B R' D2 F D' R' L R' D R2 L2 B2 D"
+  },
+  {
+    "case_id": "holdout_16_082",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 82,
+    "scramble": "B2 L D2 U D U2 B2 F' B' U2 R' U' F2 R' B U2"
+  },
+  {
+    "case_id": "holdout_16_083",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 83,
+    "scramble": "U' F2 U' B' F D' R U2 F L' F U2 R' B R D"
+  },
+  {
+    "case_id": "holdout_16_084",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 84,
+    "scramble": "L D F' U' L2 F2 R' F D' U R' L' F2 R2 U2 D2"
+  },
+  {
+    "case_id": "holdout_16_085",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 85,
+    "scramble": "U2 L' B2 L D2 U2 D' R' L F2 B' R B' U L' D"
+  },
+  {
+    "case_id": "holdout_16_086",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 86,
+    "scramble": "B2 R B D R' D2 R' U' B' U' L F2 R B' F R'"
+  },
+  {
+    "case_id": "holdout_16_087",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 87,
+    "scramble": "F' B L U R' D2 R L' U2 D F' B2 U' R' D B"
+  },
+  {
+    "case_id": "holdout_16_088",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 88,
+    "scramble": "L' F2 D' F' L' F2 R' B2 D2 F2 R2 F' L U' F L2"
+  },
+  {
+    "case_id": "holdout_16_089",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 89,
+    "scramble": "F2 U R U F' D2 U' F U R' D' R2 L R B' L"
+  },
+  {
+    "case_id": "holdout_16_090",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 90,
+    "scramble": "U' D' B U2 R' D2 U' L' R2 U R2 B2 D' B2 D B"
+  },
+  {
+    "case_id": "holdout_16_091",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 91,
+    "scramble": "L' F2 B' U D' L U' R B' U' R2 F2 R D F' U"
+  },
+  {
+    "case_id": "holdout_16_092",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 92,
+    "scramble": "F2 L F L F2 B2 R' D' U L' U' F D R2 D2 R2"
+  },
+  {
+    "case_id": "holdout_16_093",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 93,
+    "scramble": "R L2 R2 L' F B' L2 F' R2 L U2 F2 B D2 B R'"
+  },
+  {
+    "case_id": "holdout_16_094",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 94,
+    "scramble": "R2 L F R2 U' L F' B D2 R U2 R F D' U L'"
+  },
+  {
+    "case_id": "holdout_16_095",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 95,
+    "scramble": "F2 U2 L F D F B R D' B' R' D2 B2 U2 B' U"
+  },
+  {
+    "case_id": "holdout_16_096",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 96,
+    "scramble": "U2 F' B R F2 L' R' D2 L' F U2 F2 D R' D2 F2"
+  },
+  {
+    "case_id": "holdout_16_097",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 97,
+    "scramble": "U' B' D L' U' R' F R2 U' B D R U2 B L F"
+  },
+  {
+    "case_id": "holdout_16_098",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 98,
+    "scramble": "L' D B2 D B' D2 R' L R' B R B' L R B2 F2"
+  },
+  {
+    "case_id": "holdout_16_099",
+    "dataset": "holdout",
+    "k": 16,
+    "sample": 99,
+    "scramble": "R D2 U F' U B' F2 B2 D' F2 B D' U2 B' D2 L"
+  },
+  {
+    "case_id": "holdout_18_000",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 0,
+    "scramble": "R F2 D L2 R2 L' F2 R2 F2 D B F B U' F R2 F' B'"
+  },
+  {
+    "case_id": "holdout_18_001",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 1,
+    "scramble": "L B R U R' F' R' D2 F2 B2 U B L2 F L' F' U' L"
+  },
+  {
+    "case_id": "holdout_18_002",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 2,
+    "scramble": "B2 R' U2 F B2 F' D R B' D' B' R2 F D R L2 B2 L2"
+  },
+  {
+    "case_id": "holdout_18_003",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 3,
+    "scramble": "B' U' F2 U2 B' R2 B' F2 R' U2 B F2 L2 R' D2 F2 D U"
+  },
+  {
+    "case_id": "holdout_18_004",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 4,
+    "scramble": "L U2 L D2 B2 D2 F' B2 D R' B2 L D2 R2 F B' D' F"
+  },
+  {
+    "case_id": "holdout_18_005",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 5,
+    "scramble": "L2 F2 D' F' D U F U' B2 U' F U2 R' U' B2 U2 R U2"
+  },
+  {
+    "case_id": "holdout_18_006",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 6,
+    "scramble": "R2 D' U B L' B' D' R2 U R F2 R2 B' R' L U2 D2 U"
+  },
+  {
+    "case_id": "holdout_18_007",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 7,
+    "scramble": "F R' D2 L B L B2 L' U B2 U' F R B D2 B2 R U"
+  },
+  {
+    "case_id": "holdout_18_008",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 8,
+    "scramble": "U2 R2 F2 D' F2 D F B2 U' R' F B' U F' R F' U2 B'"
+  },
+  {
+    "case_id": "holdout_18_009",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 9,
+    "scramble": "F' D R L' D2 U D2 R2 F2 B' R F' B2 U' L2 U L' U'"
+  },
+  {
+    "case_id": "holdout_18_010",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 10,
+    "scramble": "U2 D2 U2 R2 B2 L B2 R' L U2 B2 U2 L F' R F2 D' L"
+  },
+  {
+    "case_id": "holdout_18_011",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 11,
+    "scramble": "B' R' B' R U2 B' D' B2 D R' D F R L B L2 U2 F'"
+  },
+  {
+    "case_id": "holdout_18_012",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 12,
+    "scramble": "R F L F2 D2 R2 U' D' B' D B2 D' U R U2 D' U2 D"
+  },
+  {
+    "case_id": "holdout_18_013",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 13,
+    "scramble": "L2 D2 L D L' U2 B L2 B2 F2 D F' L B D' U2 R' L'"
+  },
+  {
+    "case_id": "holdout_18_014",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 14,
+    "scramble": "B' R L2 U' F R' L' R' D' B' D' R' L R' U R B2 R'"
+  },
+  {
+    "case_id": "holdout_18_015",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 15,
+    "scramble": "D' B F2 D2 R' B' L2 D' B F' L D L' F2 B U' R2 L2"
+  },
+  {
+    "case_id": "holdout_18_016",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 16,
+    "scramble": "D' B' U B U' D2 R L B2 L R2 D' U R' B' L D L"
+  },
+  {
+    "case_id": "holdout_18_017",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 17,
+    "scramble": "U D2 L2 D2 B2 U2 R' L2 F2 D L D' F' D' B' D2 F L2"
+  },
+  {
+    "case_id": "holdout_18_018",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 18,
+    "scramble": "U R2 U2 D2 F2 U L2 F' R U' D L U' R U' R' U' B2"
+  },
+  {
+    "case_id": "holdout_18_019",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 19,
+    "scramble": "U' F2 L2 R' L U' F B D B' U' B2 R2 L U' L' F D'"
+  },
+  {
+    "case_id": "holdout_18_020",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 20,
+    "scramble": "F B D2 B2 L' D' R2 L U' L' B2 D' F2 D2 B D2 F L'"
+  },
+  {
+    "case_id": "holdout_18_021",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 21,
+    "scramble": "D F' B' D L2 U F2 R' B' L2 U' B2 R L F2 R D2 F2"
+  },
+  {
+    "case_id": "holdout_18_022",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 22,
+    "scramble": "F' L' U2 D2 B U2 F D U' L' D B2 D' F' B' U B F'"
+  },
+  {
+    "case_id": "holdout_18_023",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 23,
+    "scramble": "R' L D2 R F2 L2 D F L R F D' B' R L' F2 R D'"
+  },
+  {
+    "case_id": "holdout_18_024",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 24,
+    "scramble": "B D2 U L2 D' R' B2 R' D2 R' F' B' F R2 D2 L' U' F'"
+  },
+  {
+    "case_id": "holdout_18_025",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 25,
+    "scramble": "L B L' F D2 B2 U D B F' D' F R' F U' F B L"
+  },
+  {
+    "case_id": "holdout_18_026",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 26,
+    "scramble": "R2 U2 B2 F R2 B' R2 U' L B L R D' L R2 B2 D2 L2"
+  },
+  {
+    "case_id": "holdout_18_027",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 27,
+    "scramble": "U2 F' D' U F L R' B2 L F' D2 U' D' F' U' D2 U2 L'"
+  },
+  {
+    "case_id": "holdout_18_028",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 28,
+    "scramble": "R' B D' L B' F2 U' L2 R' D2 B L U' L' R' U2 F' D2"
+  },
+  {
+    "case_id": "holdout_18_029",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 29,
+    "scramble": "B2 F' U' R' B2 F' R' D' F2 L' R' B2 D2 B' U' B' R' B"
+  },
+  {
+    "case_id": "holdout_18_030",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 30,
+    "scramble": "U F2 D' B R2 F B F2 D2 U2 D L' B2 D2 F' D B L'"
+  },
+  {
+    "case_id": "holdout_18_031",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 31,
+    "scramble": "R2 B' R F2 B' D B F2 D2 F' B' R L' R' F2 R2 B' D2"
+  },
+  {
+    "case_id": "holdout_18_032",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 32,
+    "scramble": "B' R2 U F' L D' L' U F2 R' D' R U L' D B U2 D'"
+  },
+  {
+    "case_id": "holdout_18_033",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 33,
+    "scramble": "U' B2 U2 F B' F2 R2 U B L2 B' F B2 U2 R' U2 B L2"
+  },
+  {
+    "case_id": "holdout_18_034",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 34,
+    "scramble": "R2 L2 F' B' U2 L' F U2 L' F' B' U R U' D B D2 U2"
+  },
+  {
+    "case_id": "holdout_18_035",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 35,
+    "scramble": "D B U' B2 F L2 F2 U' F2 U' F2 D2 R2 B' D' R U R"
+  },
+  {
+    "case_id": "holdout_18_036",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 36,
+    "scramble": "R' L' B2 F2 B' U2 F U B U2 F D2 L2 R2 U' R' B L'"
+  },
+  {
+    "case_id": "holdout_18_037",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 37,
+    "scramble": "D2 B2 F' D' F B' F D' B2 U B R B2 L' U D2 F' L'"
+  },
+  {
+    "case_id": "holdout_18_038",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 38,
+    "scramble": "L U2 D2 U2 F' R U L F' U2 L2 F' U' D' R' D' F2 U'"
+  },
+  {
+    "case_id": "holdout_18_039",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 39,
+    "scramble": "B2 L' B' D2 F2 R2 L2 B' R' F2 D L B F R2 B' L2 R'"
+  },
+  {
+    "case_id": "holdout_18_040",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 40,
+    "scramble": "F' D2 B' R' F' U D2 L2 U2 R F B' F L F2 L2 F2 U"
+  },
+  {
+    "case_id": "holdout_18_041",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 41,
+    "scramble": "L2 D' U2 D F' L R F B' R L2 D2 U F L U B' R2"
+  },
+  {
+    "case_id": "holdout_18_042",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 42,
+    "scramble": "F' L D' R D' B2 D2 F D L D' R' B' U F L' D2 F"
+  },
+  {
+    "case_id": "holdout_18_043",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 43,
+    "scramble": "L' D' F' L' R B2 R2 D2 L2 D2 F2 U B F' U2 R' L' R'"
+  },
+  {
+    "case_id": "holdout_18_044",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 44,
+    "scramble": "L2 B D' R' U' F2 U' L F2 U2 B' D F2 U D2 U2 L U"
+  },
+  {
+    "case_id": "holdout_18_045",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 45,
+    "scramble": "R' B2 L B' F2 D' R2 D2 R' B U F2 U L' D' B' L' D2"
+  },
+  {
+    "case_id": "holdout_18_046",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 46,
+    "scramble": "B2 D' R2 D2 R2 L' B2 R2 L2 U2 D R U B F' R2 L' B2"
+  },
+  {
+    "case_id": "holdout_18_047",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 47,
+    "scramble": "U' D' L2 R' F L2 F' B2 D2 F R2 U B2 U2 L2 F2 D R'"
+  },
+  {
+    "case_id": "holdout_18_048",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 48,
+    "scramble": "L2 B U' F2 U D F D' R D2 L F' R' D' L' F' B2 D'"
+  },
+  {
+    "case_id": "holdout_18_049",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 49,
+    "scramble": "F2 L2 U2 R2 L2 F' U2 F2 R' U' L F2 B R B' U2 D2 B'"
+  },
+  {
+    "case_id": "holdout_18_050",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 50,
+    "scramble": "L' D2 L' B U2 B' L U' F' D2 U2 B' U2 D2 U2 B F2 B'"
+  },
+  {
+    "case_id": "holdout_18_051",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 51,
+    "scramble": "D2 B' R F' B F2 L B2 R' D' F' L D2 F' R' U D F'"
+  },
+  {
+    "case_id": "holdout_18_052",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 52,
+    "scramble": "L U2 F D' B' R B2 F D' F2 R2 F' U' B2 F' B' F2 D2"
+  },
+  {
+    "case_id": "holdout_18_053",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 53,
+    "scramble": "F B D' B2 D U L D F U' B L' R' U2 B' F2 L F'"
+  },
+  {
+    "case_id": "holdout_18_054",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 54,
+    "scramble": "B' R U B' U' F' L F2 D U F2 L F D B U F' B2"
+  },
+  {
+    "case_id": "holdout_18_055",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 55,
+    "scramble": "U2 B' R' L B2 F2 B2 D' B L' U L2 D L2 B' L' D B2"
+  },
+  {
+    "case_id": "holdout_18_056",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 56,
+    "scramble": "F U' L D2 R L' U' F B2 R' L' F B' R2 U' L D2 R"
+  },
+  {
+    "case_id": "holdout_18_057",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 57,
+    "scramble": "F2 R L' F U2 B2 F2 B' U B2 R2 D U' R' D U' B F'"
+  },
+  {
+    "case_id": "holdout_18_058",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 58,
+    "scramble": "D R' L F D L' D' F2 R2 D L R D' F2 U2 R2 D F'"
+  },
+  {
+    "case_id": "holdout_18_059",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 59,
+    "scramble": "F2 R2 F2 D2 F2 B2 F R' U B' F2 R2 L' F2 U2 F' D2 R2"
+  },
+  {
+    "case_id": "holdout_18_060",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 60,
+    "scramble": "R U2 F2 L2 B' F2 D' R B' D2 U2 D' U D' R' D B2 R"
+  },
+  {
+    "case_id": "holdout_18_061",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 61,
+    "scramble": "R2 U2 R' L U2 L' U' F D' L U D' B2 U2 L B' D2 L"
+  },
+  {
+    "case_id": "holdout_18_062",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 62,
+    "scramble": "L U2 R F2 B U' R D2 F2 D2 B D L R' L' B' D' F'"
+  },
+  {
+    "case_id": "holdout_18_063",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 63,
+    "scramble": "U2 D F' D' R' U B2 D L F2 L D2 F' B2 U2 L' R L2"
+  },
+  {
+    "case_id": "holdout_18_064",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 64,
+    "scramble": "D2 F2 L2 B2 L B2 R2 D' R2 U B' L2 R2 L2 U2 R D R"
+  },
+  {
+    "case_id": "holdout_18_065",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 65,
+    "scramble": "B L' B2 R2 B' U B2 U D' R' F' R2 U2 R B F R F2"
+  },
+  {
+    "case_id": "holdout_18_066",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 66,
+    "scramble": "F' L2 B' F D' B2 U' L' F R L R2 D B' L B' U2 F"
+  },
+  {
+    "case_id": "holdout_18_067",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 67,
+    "scramble": "B' R' D' F2 D F2 L2 B' U D U F B' D2 U D' B U'"
+  },
+  {
+    "case_id": "holdout_18_068",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 68,
+    "scramble": "F' L2 F U R2 U2 F' U' L B' R B D R U' B2 U' R'"
+  },
+  {
+    "case_id": "holdout_18_069",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 69,
+    "scramble": "B U' D U' L' R' L' D U' L' D' L2 B2 L' D L' F' L2"
+  },
+  {
+    "case_id": "holdout_18_070",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 70,
+    "scramble": "D' F' B' D2 F2 R2 F' R2 F2 B U' D' U2 B2 U F2 L' B2"
+  },
+  {
+    "case_id": "holdout_18_071",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 71,
+    "scramble": "F2 B2 U2 B2 D' B U R F B L R2 L' F2 L D F2 R"
+  },
+  {
+    "case_id": "holdout_18_072",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 72,
+    "scramble": "B' L2 D B D' L' U' F2 U' F U' F' B2 R L' U' F U2"
+  },
+  {
+    "case_id": "holdout_18_073",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 73,
+    "scramble": "R2 U2 F' R' D' F2 R' F2 L B' L F L2 B L' B' R F"
+  },
+  {
+    "case_id": "holdout_18_074",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 74,
+    "scramble": "D' L2 F2 B' L' U R' F L D' B2 R' F' L2 D' F2 R2 B"
+  },
+  {
+    "case_id": "holdout_18_075",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 75,
+    "scramble": "F2 R' D2 F B D' R' D2 U2 D2 L2 F' D L' R L' F2 R'"
+  },
+  {
+    "case_id": "holdout_18_076",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 76,
+    "scramble": "U' L' R' D F R2 L D U' F' U B2 L' R U2 B' F D2"
+  },
+  {
+    "case_id": "holdout_18_077",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 77,
+    "scramble": "F U2 D R B2 R U2 B' D U R' L R' D' F L2 R D2"
+  },
+  {
+    "case_id": "holdout_18_078",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 78,
+    "scramble": "B' U2 R' U' B' D' U' D2 U2 B2 L' U' R2 U' L2 F B U'"
+  },
+  {
+    "case_id": "holdout_18_079",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 79,
+    "scramble": "F' B D' L2 B' R B' U F L F B U2 R2 B U B2 F"
+  },
+  {
+    "case_id": "holdout_18_080",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 80,
+    "scramble": "F' D2 U' R U2 B U' R2 U' D' R L B' F L B D B2"
+  },
+  {
+    "case_id": "holdout_18_081",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 81,
+    "scramble": "B2 F' R2 F R2 F2 B U B L' B U' B2 F D' L' R2 D'"
+  },
+  {
+    "case_id": "holdout_18_082",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 82,
+    "scramble": "U' R L U' L' F L D2 L R U2 R F B2 D U2 L' F'"
+  },
+  {
+    "case_id": "holdout_18_083",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 83,
+    "scramble": "B' R' L B' F R' L' R' U2 D2 F R2 F2 B2 D' F B' L2"
+  },
+  {
+    "case_id": "holdout_18_084",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 84,
+    "scramble": "L2 B' U' R F' U' F L2 U' B' U L' D B' U R' U2 F'"
+  },
+  {
+    "case_id": "holdout_18_085",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 85,
+    "scramble": "R2 B' R' F U2 D' L' F' B2 R' B F2 L U D2 F R B'"
+  },
+  {
+    "case_id": "holdout_18_086",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 86,
+    "scramble": "R L' U' B2 D2 B2 U' R2 D2 R L' R L' R' U' D' R2 U2"
+  },
+  {
+    "case_id": "holdout_18_087",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 87,
+    "scramble": "B' U2 B' U2 L' D2 B2 F' L2 U2 F2 D2 L R2 U B' L' U2"
+  },
+  {
+    "case_id": "holdout_18_088",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 88,
+    "scramble": "B' D B2 U D2 B' U2 B' U L2 D' U' R B2 D B U B'"
+  },
+  {
+    "case_id": "holdout_18_089",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 89,
+    "scramble": "B2 R2 F2 L F2 D F U' L2 F' L2 D' R F2 D F' B2 U'"
+  },
+  {
+    "case_id": "holdout_18_090",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 90,
+    "scramble": "D B2 R' B2 D2 B' R' D U' L F2 R2 L F' U' B U D'"
+  },
+  {
+    "case_id": "holdout_18_091",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 91,
+    "scramble": "B' L R D' U R L D2 L F2 R2 D U2 L' U2 D' F R"
+  },
+  {
+    "case_id": "holdout_18_092",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 92,
+    "scramble": "L' F U L' B D R B' D R2 U' F2 L2 B' D F R2 U'"
+  },
+  {
+    "case_id": "holdout_18_093",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 93,
+    "scramble": "B R B' D R2 F2 R2 L' R F U' F' U' B' R' U R B"
+  },
+  {
+    "case_id": "holdout_18_094",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 94,
+    "scramble": "D' U R' U2 B' L' F' D F U' L' R' B2 U R B2 U' F"
+  },
+  {
+    "case_id": "holdout_18_095",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 95,
+    "scramble": "L R2 U2 F' R' F' L2 R2 F L2 B D2 R L2 R2 L2 D' B'"
+  },
+  {
+    "case_id": "holdout_18_096",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 96,
+    "scramble": "R' F2 L' D2 U D2 B2 D2 B2 R2 L' F' D' L D' R2 B' R2"
+  },
+  {
+    "case_id": "holdout_18_097",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 97,
+    "scramble": "F B D2 F2 D U2 B2 D2 F2 U' L2 F' B' F2 D L R D'"
+  },
+  {
+    "case_id": "holdout_18_098",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 98,
+    "scramble": "B' L2 F2 U2 F' B F2 L' F2 B R B2 U L D2 B' D L2"
+  },
+  {
+    "case_id": "holdout_18_099",
+    "dataset": "holdout",
+    "k": 18,
+    "sample": 99,
+    "scramble": "D' L' U F' D2 U D' L U' F B2 R' U L2 F' L2 R D"
+  },
+  {
+    "case_id": "holdout_20_000",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 0,
+    "scramble": "F L2 F2 D2 R2 F L F' D2 F U F2 B2 D' B2 L2 U B2 D' U"
+  },
+  {
+    "case_id": "holdout_20_001",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 1,
+    "scramble": "U2 D' U D F2 D' L' R2 L2 R' B U B D2 L2 U2 R2 F2 D' R'"
+  },
+  {
+    "case_id": "holdout_20_002",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 2,
+    "scramble": "U B2 U' D' B2 U' F' B2 U2 B2 U' R D F2 B2 D2 B2 F' R F'"
+  },
+  {
+    "case_id": "holdout_20_003",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 3,
+    "scramble": "R2 F' R' L U2 F2 B L2 U2 F2 L' B2 R U' D R' L2 R2 U' D'"
+  },
+  {
+    "case_id": "holdout_20_004",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 4,
+    "scramble": "D2 R2 U2 F2 D2 R2 F L F L2 D2 L2 U2 F B' U2 F2 D U L"
+  },
+  {
+    "case_id": "holdout_20_005",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 5,
+    "scramble": "B R B2 D R2 B U' D2 U B2 L F R D2 F' D2 B U2 D' U'"
+  },
+  {
+    "case_id": "holdout_20_006",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 6,
+    "scramble": "D' R' F' B' F B2 U' D2 U D' U' R D' B R2 L2 D' F B F'"
+  },
+  {
+    "case_id": "holdout_20_007",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 7,
+    "scramble": "F R U' R' L2 D' B' U' D L' B' U R2 D2 U2 R L F' B L'"
+  },
+  {
+    "case_id": "holdout_20_008",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 8,
+    "scramble": "U2 D2 L B' F2 B' F2 D' B2 R F2 B' U' R2 L F B2 L R2 D'"
+  },
+  {
+    "case_id": "holdout_20_009",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 9,
+    "scramble": "L2 R U2 F2 B2 U R2 L B U F U2 L B D' B R' U B U'"
+  },
+  {
+    "case_id": "holdout_20_010",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 10,
+    "scramble": "R' U R2 U' D L F R U2 D R' D2 U' R F' B2 R F D2 B2"
+  },
+  {
+    "case_id": "holdout_20_011",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 11,
+    "scramble": "D' L D' B2 L2 D F U2 B2 R' U B' L' F' U' R2 L D L2 B"
+  },
+  {
+    "case_id": "holdout_20_012",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 12,
+    "scramble": "F2 D R' F' B' F2 D' R2 F' U2 F L' B R U2 L2 B R L' F'"
+  },
+  {
+    "case_id": "holdout_20_013",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 13,
+    "scramble": "L' R2 D F B' L B2 R' B R2 F2 D R2 U D2 U2 D' F U F'"
+  },
+  {
+    "case_id": "holdout_20_014",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 14,
+    "scramble": "B2 F2 B' R L2 U D' R' D R F B2 F B' R2 D U F D' L"
+  },
+  {
+    "case_id": "holdout_20_015",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 15,
+    "scramble": "L2 R2 F2 B' F2 B D2 F R' L' U' R2 U' B' L2 U' R F' L' R'"
+  },
+  {
+    "case_id": "holdout_20_016",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 16,
+    "scramble": "D U2 B2 D' U D' B D2 F' L2 B' F' U R' L B' U' B2 L' F"
+  },
+  {
+    "case_id": "holdout_20_017",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 17,
+    "scramble": "D' B' D2 F' R2 U R L D B' R2 F' L' R' U2 F2 L' R F' B'"
+  },
+  {
+    "case_id": "holdout_20_018",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 18,
+    "scramble": "L F U B2 L2 U' R2 F' R L2 U' B L' B D F D U2 D' U"
+  },
+  {
+    "case_id": "holdout_20_019",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 19,
+    "scramble": "F R' D L' R B2 U' F U2 F L F2 B' R' U B2 F' R2 U2 L"
+  },
+  {
+    "case_id": "holdout_20_020",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 20,
+    "scramble": "L D F2 B2 F' U D F' U' B2 U2 L2 U F' B2 D' F2 D2 B U"
+  },
+  {
+    "case_id": "holdout_20_021",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 21,
+    "scramble": "L F2 L U' R U L' R2 F L B F U2 F' R F2 D' U2 R' F"
+  },
+  {
+    "case_id": "holdout_20_022",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 22,
+    "scramble": "L R D R B2 D2 F' L' R B' R B L' D' L' F L U2 D' L'"
+  },
+  {
+    "case_id": "holdout_20_023",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 23,
+    "scramble": "U2 L2 B L F R' D R B2 F L F D' B' L' U2 D F2 D' B2"
+  },
+  {
+    "case_id": "holdout_20_024",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 24,
+    "scramble": "R' L2 F U B' D F' D U B U' D' L2 F L2 D2 U R2 L2 R'"
+  },
+  {
+    "case_id": "holdout_20_025",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 25,
+    "scramble": "D R F' R' U2 B U B D' L' D F2 B U L' R F U2 B2 U2"
+  },
+  {
+    "case_id": "holdout_20_026",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 26,
+    "scramble": "L F2 R2 U' L' R2 F' L' U' B F U2 R F D F2 D2 B L2 D"
+  },
+  {
+    "case_id": "holdout_20_027",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 27,
+    "scramble": "R2 F' U2 L2 F' L' F2 L U B2 D' U2 B' D B2 R2 U2 R2 F2 U2"
+  },
+  {
+    "case_id": "holdout_20_028",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 28,
+    "scramble": "D' R2 B2 D2 L U2 B' U' F' R2 B' U' L2 U2 D2 L' U L D' B"
+  },
+  {
+    "case_id": "holdout_20_029",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 29,
+    "scramble": "U' R2 D2 U' L' U2 L F D2 R U' L U2 R L2 R' B2 L' F' R'"
+  },
+  {
+    "case_id": "holdout_20_030",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 30,
+    "scramble": "U F' R2 F' U' L' D F B D' B' F' R' U2 B2 D' L' U2 L2 D"
+  },
+  {
+    "case_id": "holdout_20_031",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 31,
+    "scramble": "B' R2 L2 U2 D' R2 D U' R L D' U' D' R B R' U2 R2 U' L'"
+  },
+  {
+    "case_id": "holdout_20_032",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 32,
+    "scramble": "U' R2 U2 D L' U F L' R2 F R U B' F L' F R' B' U' F"
+  },
+  {
+    "case_id": "holdout_20_033",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 33,
+    "scramble": "L2 B' D' B' R2 B D2 R' U' B2 F2 L' F U2 F2 U L B L' D"
+  },
+  {
+    "case_id": "holdout_20_034",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 34,
+    "scramble": "F L R2 D L F2 D' R2 F U2 D B2 U B L B D' L' F2 L'"
+  },
+  {
+    "case_id": "holdout_20_035",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 35,
+    "scramble": "B U2 R2 B2 R B D' U2 F L R2 F' D2 R' D' F R' D U2 F"
+  },
+  {
+    "case_id": "holdout_20_036",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 36,
+    "scramble": "F' U D' R2 U' D B2 F2 D2 R2 U' D F U B2 D2 L U L2 F2"
+  },
+  {
+    "case_id": "holdout_20_037",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 37,
+    "scramble": "D2 L D' F' L2 U' D2 R' D2 L2 B D' L U2 R' D2 B' U F D2"
+  },
+  {
+    "case_id": "holdout_20_038",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 38,
+    "scramble": "L2 U2 D' R' U F D B U2 L2 B D' F2 R' L' R' B' U D R2"
+  },
+  {
+    "case_id": "holdout_20_039",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 39,
+    "scramble": "L R B U' B F2 D' F' B2 R2 D R L' F' R L2 B2 R L R2"
+  },
+  {
+    "case_id": "holdout_20_040",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 40,
+    "scramble": "U' F D' B' D B' R F' D2 U L R F2 B2 R2 U' B2 F' B2 F'"
+  },
+  {
+    "case_id": "holdout_20_041",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 41,
+    "scramble": "B U B U F' L2 R B' R2 B' F R2 L2 D R U2 F2 D L2 D2"
+  },
+  {
+    "case_id": "holdout_20_042",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 42,
+    "scramble": "B' U R2 U D R2 U L2 U L' U' B' U2 L2 F' L D2 L R' B2"
+  },
+  {
+    "case_id": "holdout_20_043",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 43,
+    "scramble": "U' F' B2 U F2 B' U2 R2 B' R U D L2 D2 F2 R2 L' F2 U' F2"
+  },
+  {
+    "case_id": "holdout_20_044",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 44,
+    "scramble": "F L' B2 F2 U' D' F' D R' D2 L' R U D2 F' L2 F2 L B L'"
+  },
+  {
+    "case_id": "holdout_20_045",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 45,
+    "scramble": "D U R' D2 F2 L' U' L2 D' U2 D B' R D U D' B R U F2"
+  },
+  {
+    "case_id": "holdout_20_046",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 46,
+    "scramble": "F2 L2 D R B' D' R L R' L' U2 F' L2 U2 D R2 U2 L R' U"
+  },
+  {
+    "case_id": "holdout_20_047",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 47,
+    "scramble": "F2 R2 U2 R L' D' U' F2 U2 L R F U F' U2 R2 B2 D' L2 U2"
+  },
+  {
+    "case_id": "holdout_20_048",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 48,
+    "scramble": "D' F U' B' F' U F' R2 D B2 L' D2 L2 D2 U2 L B2 L' D2 F2"
+  },
+  {
+    "case_id": "holdout_20_049",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 49,
+    "scramble": "L D' F2 B' R' U R D2 F' L R' F' L' D U F U' B D R2"
+  },
+  {
+    "case_id": "holdout_20_050",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 50,
+    "scramble": "D F D R' U' R' U D' R L' F' L2 F' U' R' B2 F D R' D2"
+  },
+  {
+    "case_id": "holdout_20_051",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 51,
+    "scramble": "R2 F2 L' F R F D2 L2 U' R2 B' D' B2 F' R2 D F L D' U'"
+  },
+  {
+    "case_id": "holdout_20_052",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 52,
+    "scramble": "R' D2 U2 B' D2 U B' R2 F2 D2 L2 F' U F2 B L2 D R' D2 L"
+  },
+  {
+    "case_id": "holdout_20_053",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 53,
+    "scramble": "L R U D L' D2 U R2 F R' B' R2 L' D2 U' R' L' B2 F' D'"
+  },
+  {
+    "case_id": "holdout_20_054",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 54,
+    "scramble": "F D' L2 U L D2 B U' D2 R D2 L F2 L U L2 B' L' U' R2"
+  },
+  {
+    "case_id": "holdout_20_055",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 55,
+    "scramble": "D R D2 U' R2 L R B2 F L2 U' B' F2 L' F2 B2 L F B F"
+  },
+  {
+    "case_id": "holdout_20_056",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 56,
+    "scramble": "B' U2 D2 B U2 R' F' R2 L D U F' L' U2 F2 L2 F U B R'"
+  },
+  {
+    "case_id": "holdout_20_057",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 57,
+    "scramble": "U2 F L D' R B2 L2 B F B D B2 F' U R' F' B' L2 F B2"
+  },
+  {
+    "case_id": "holdout_20_058",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 58,
+    "scramble": "R2 L' R2 F' D2 B2 U L' B D2 L B' D' U D' U2 B' L U2 L"
+  },
+  {
+    "case_id": "holdout_20_059",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 59,
+    "scramble": "B2 F2 L2 D2 L' B D F U L' D' F D2 R' U B' U2 F B2 R2"
+  },
+  {
+    "case_id": "holdout_20_060",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 60,
+    "scramble": "R D2 F2 D2 R2 D L2 R2 F U' R2 F' U B2 F' D U' R' B U"
+  },
+  {
+    "case_id": "holdout_20_061",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 61,
+    "scramble": "F2 B F2 L2 F2 L' D2 R' B2 U2 D' U' B U2 B L R L' R2 L'"
+  },
+  {
+    "case_id": "holdout_20_062",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 62,
+    "scramble": "D2 B' F' R B F L B R B' R D2 F B2 F' D2 U F L U"
+  },
+  {
+    "case_id": "holdout_20_063",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 63,
+    "scramble": "F2 U' D2 U' F R' F' B2 U' L' F' B' L F U L' U R2 F' D"
+  },
+  {
+    "case_id": "holdout_20_064",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 64,
+    "scramble": "B2 F U F' D' L' D' L R B' F' L' B2 D' F' R' D2 R2 F L2"
+  },
+  {
+    "case_id": "holdout_20_065",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 65,
+    "scramble": "F' L U2 R B F U' R' F2 L D2 L D' L2 D U2 R' F R2 B'"
+  },
+  {
+    "case_id": "holdout_20_066",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 66,
+    "scramble": "D B' D' U' F B R2 B R2 B2 R' U B2 D U' R' D' B U' B2"
+  },
+  {
+    "case_id": "holdout_20_067",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 67,
+    "scramble": "D2 B' L R' B' F' D' L' F D R' L2 U' D' B2 D L2 R D' F"
+  },
+  {
+    "case_id": "holdout_20_068",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 68,
+    "scramble": "U R2 D' R F L2 B2 F' B R2 U2 B L B2 F' B F U D2 F'"
+  },
+  {
+    "case_id": "holdout_20_069",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 69,
+    "scramble": "R B' R2 D R2 U' L D' U F2 D2 B2 R' D2 L R' F B F2 R"
+  },
+  {
+    "case_id": "holdout_20_070",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 70,
+    "scramble": "L R' B L' R L2 D' L F L' D' L B' U2 F R' D' U L U2"
+  },
+  {
+    "case_id": "holdout_20_071",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 71,
+    "scramble": "B' F2 D L' B2 D' B L2 B' D R U' D2 B R2 B2 R' B2 F L'"
+  },
+  {
+    "case_id": "holdout_20_072",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 72,
+    "scramble": "D' R' U L U D B2 L2 F D2 R' F2 R2 U B L2 R2 F' U2 L'"
+  },
+  {
+    "case_id": "holdout_20_073",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 73,
+    "scramble": "D U' L' R' U B D' R2 F2 R2 F L U2 R U2 F' R2 B' L D'"
+  },
+  {
+    "case_id": "holdout_20_074",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 74,
+    "scramble": "F' U2 D U' L B2 U' R2 F B F R2 U' R B2 F2 D' F' R' L"
+  },
+  {
+    "case_id": "holdout_20_075",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 75,
+    "scramble": "F B' F' R2 D2 F2 D2 R2 L' U F R B' F R D' F L' D' L'"
+  },
+  {
+    "case_id": "holdout_20_076",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 76,
+    "scramble": "B2 L D' R' U2 L D' B' L U' F2 L2 U2 F U2 F' L' U' B' D'"
+  },
+  {
+    "case_id": "holdout_20_077",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 77,
+    "scramble": "L' U' D' R' L R2 B F B L' U2 B' U' R2 F U2 F' B2 D' L"
+  },
+  {
+    "case_id": "holdout_20_078",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 78,
+    "scramble": "D F' U' F D F U' L2 R L2 R' D U R F' D R' U2 D2 U"
+  },
+  {
+    "case_id": "holdout_20_079",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 79,
+    "scramble": "R2 U' F B2 L2 F' D' L' B F' L B' L' U' D2 L U' D2 F' R'"
+  },
+  {
+    "case_id": "holdout_20_080",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 80,
+    "scramble": "F D U' L' F2 L' U2 D U2 D' L2 R L2 F2 U2 R2 F' D' B F"
+  },
+  {
+    "case_id": "holdout_20_081",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 81,
+    "scramble": "F' D B2 L D R D' U L2 R U L B2 F2 L' U2 F2 U' L R2"
+  },
+  {
+    "case_id": "holdout_20_082",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 82,
+    "scramble": "B' R U' F U' R2 D B2 U B2 R2 B2 U R D2 L' U' F U D2"
+  },
+  {
+    "case_id": "holdout_20_083",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 83,
+    "scramble": "U B L' R' F D2 F B L R U' D' F2 U' R2 L R U D2 F'"
+  },
+  {
+    "case_id": "holdout_20_084",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 84,
+    "scramble": "R' B2 D R' U F' B U' D2 L' B' R' D' L B R2 F U2 F' R"
+  },
+  {
+    "case_id": "holdout_20_085",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 85,
+    "scramble": "D' R U' D' B U' R2 U D' B2 D R' D F' B' U D' U' B F2"
+  },
+  {
+    "case_id": "holdout_20_086",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 86,
+    "scramble": "F2 U R L' U' B U2 D B2 D L' D' L F2 D2 R B' R U2 D2"
+  },
+  {
+    "case_id": "holdout_20_087",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 87,
+    "scramble": "B L2 R D2 B D' B2 F2 L R' L' B' F U2 L' R2 L2 F2 B L2"
+  },
+  {
+    "case_id": "holdout_20_088",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 88,
+    "scramble": "F' D' B R' D' F2 L' R U2 F2 D' B' L F U R2 D B U2 B2"
+  },
+  {
+    "case_id": "holdout_20_089",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 89,
+    "scramble": "L F2 L' R B' R' D' R2 L2 F2 R' D L' F2 D' R' B2 F2 R B'"
+  },
+  {
+    "case_id": "holdout_20_090",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 90,
+    "scramble": "F B' R2 D R U' L' F' R' U' D2 F B2 F' U F L' D2 F' D'"
+  },
+  {
+    "case_id": "holdout_20_091",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 91,
+    "scramble": "L R' U R U R' D2 U' B2 U' F D2 U D' F' D2 L D' B L2"
+  },
+  {
+    "case_id": "holdout_20_092",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 92,
+    "scramble": "L D B' L2 B U' B D U' R' D U2 R' D2 U2 D B2 U L2 B2"
+  },
+  {
+    "case_id": "holdout_20_093",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 93,
+    "scramble": "B2 D B F2 D2 B R' D' R' B' L2 U2 D L F' L2 F2 R2 B D"
+  },
+  {
+    "case_id": "holdout_20_094",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 94,
+    "scramble": "B R2 F2 B U2 B F' D2 L D' B F' U L' B U' D2 R2 L2 D'"
+  },
+  {
+    "case_id": "holdout_20_095",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 95,
+    "scramble": "F' R2 D2 R' L2 U R2 L' R U L2 D2 L' U2 L' D2 B2 U D2 U'"
+  },
+  {
+    "case_id": "holdout_20_096",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 96,
+    "scramble": "L' D2 L2 D2 B' F2 R2 L D2 R2 F2 B' U D' R U F' D U B2"
+  },
+  {
+    "case_id": "holdout_20_097",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 97,
+    "scramble": "U F U L' F2 U' F U2 F B R2 D2 R' D2 B' R' L B2 U2 D'"
+  },
+  {
+    "case_id": "holdout_20_098",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 98,
+    "scramble": "R L2 B L2 D2 F' D B' R2 L2 R' F2 B' U2 B2 D U R' U' D'"
+  },
+  {
+    "case_id": "holdout_20_099",
+    "dataset": "holdout",
+    "k": 20,
+    "sample": 99,
+    "scramble": "B U B2 D' L R F2 R' D2 R' B' D F2 D F' B F2 B2 L2 D2"
+  }
+]

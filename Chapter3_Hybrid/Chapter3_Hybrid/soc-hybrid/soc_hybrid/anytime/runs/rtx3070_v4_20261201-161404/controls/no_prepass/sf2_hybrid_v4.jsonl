@@ -1,0 +1,13 @@
+{"event": "prepass", "process_elapsed": 4.758189099986339, "lower": 0, "upper": null}
+{"event": "verified_incumbent", "process_elapsed": 7.535880799987353, "source": "beam1024", "solution": ["R2", "B2", "U2", "R", "L'", "B2", "R2", "D2", "R2", "U", "B", "F", "R'", "F2", "D2", "F2", "D2", "F2", "D2", "L", "U'", "D'", "B"]}
+{"event": "verified_incumbent", "process_elapsed": 8.793070899992017, "source": "two_phase", "solution": ["R", "L", "F", "U2", "L2", "D'", "U'", "F2", "L'", "B", "F", "U", "R2", "B2", "D2", "L2", "D'", "R2", "D", "B2", "D"]}
+{"event": "contour", "process_elapsed": 13.665060700004688, "orientation": "forward", "bound": 7, "outcome": "exhausted", "credited": true, "lower": 8}
+{"event": "contour", "process_elapsed": 13.67316690000007, "orientation": "forward", "bound": 8, "outcome": "exhausted", "credited": true, "lower": 9}
+{"event": "contour", "process_elapsed": 13.678620699996827, "orientation": "forward", "bound": 9, "outcome": "exhausted", "credited": true, "lower": 10}
+{"event": "contour", "process_elapsed": 13.68446240000776, "orientation": "forward", "bound": 10, "outcome": "exhausted", "credited": true, "lower": 11}
+{"event": "contour", "process_elapsed": 13.690616499981843, "orientation": "forward", "bound": 11, "outcome": "exhausted", "credited": true, "lower": 12}
+{"event": "contour", "process_elapsed": 13.704780300002312, "orientation": "forward", "bound": 12, "outcome": "exhausted", "credited": true, "lower": 13}
+{"event": "contour", "process_elapsed": 13.809022600005846, "orientation": "forward", "bound": 13, "outcome": "exhausted", "credited": true, "lower": 14}
+{"event": "contour", "process_elapsed": 15.08612669998547, "orientation": "forward", "bound": 14, "outcome": "exhausted", "credited": true, "lower": 15}
+{"event": "contour", "process_elapsed": 31.86764869999024, "orientation": "forward", "bound": 15, "outcome": "exhausted", "credited": true, "lower": 16}
+{"event": "contour", "process_elapsed": 58.500977399991825, "orientation": "forward", "bound": 16, "outcome": "interrupted", "credited": false, "lower": 16}

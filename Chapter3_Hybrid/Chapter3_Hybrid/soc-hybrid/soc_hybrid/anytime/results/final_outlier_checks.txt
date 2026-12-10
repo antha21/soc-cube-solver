@@ -1,0 +1,2 @@
+PASS results/cpu_outlier_serial/chapter1_017_hybrid_fixed.json
+PASS results/ordered_chapter1_017.json

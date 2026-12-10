@@ -1,0 +1,77 @@
+{
+  "source": "benchmark.json",
+  "pdb_enabled": false,
+  "settings_inferred_from_supplied_script": {
+    "max_records": 100000,
+    "max_expansions": 10000
+  },
+  "rows": [
+    {
+      "k": 0,
+      "samples": 20,
+      "solved": 20,
+      "outcomes": {
+        "solved": 20
+      },
+      "median_seconds": 3.2500000088475645e-05
+    },
+    {
+      "k": 4,
+      "samples": 20,
+      "solved": 20,
+      "outcomes": {
+        "solved": 20
+      },
+      "median_seconds": 6.294999911915511e-05
+    },
+    {
+      "k": 8,
+      "samples": 20,
+      "solved": 20,
+      "outcomes": {
+        "solved": 20
+      },
+      "median_seconds": 0.00823965000017779
+    },
+    {
+      "k": 14,
+      "samples": 20,
+      "solved": 9,
+      "outcomes": {
+        "memory_budget": 11,
+        "solved": 9
+      },
+      "median_seconds": 0.9216145499995037
+    },
+    {
+      "k": 16,
+      "samples": 20,
+      "solved": 5,
+      "outcomes": {
+        "memory_budget": 15,
+        "solved": 5
+      },
+      "median_seconds": 1.0243738999997731
+    },
+    {
+      "k": 18,
+      "samples": 20,
+      "solved": 1,
+      "outcomes": {
+        "memory_budget": 19,
+        "solved": 1
+      },
+      "median_seconds": 1.0464616999979626
+    },
+    {
+      "k": 20,
+      "samples": 20,
+      "solved": 1,
+      "outcomes": {
+        "memory_budget": 19,
+        "solved": 1
+      },
+      "median_seconds": 1.047634950000429
+    }
+  ]
+}

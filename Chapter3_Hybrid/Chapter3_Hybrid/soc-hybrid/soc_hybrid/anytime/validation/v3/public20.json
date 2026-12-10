@@ -1,0 +1,65 @@
+{
+  "source": "https://www.cube20.org/distance20s/random10.txt",
+  "positions": [
+    {
+      "id": "cube20_random10_1",
+      "line": 1,
+      "cubies": "05040307010600020002020100000100040002090a0106030b050807010101000101010101000101",
+      "proper_rotation_stabilizer_order": 1
+    },
+    {
+      "id": "cube20_random10_2",
+      "line": 2,
+      "cubies": "0605040002010307010102020102020104060501000702030a090b08010000010101010101010101",
+      "proper_rotation_stabilizer_order": 1
+    },
+    {
+      "id": "cube20_random10_3",
+      "line": 3,
+      "cubies": "01050002060704030200010202010202010602000408030509070a0b010101010100010101000101",
+      "proper_rotation_stabilizer_order": 1
+    },
+    {
+      "id": "cube20_random10_4",
+      "line": 4,
+      "cubies": "020104060307050001010201010101010706010b02030400050a0908010101010101000100010101",
+      "proper_rotation_stabilizer_order": 1
+    },
+    {
+      "id": "cube20_random10_5",
+      "line": 5,
+      "cubies": "060702040100030502010202010102010602040103000507090b080a010101000101010100010101",
+      "proper_rotation_stabilizer_order": 1
+    },
+    {
+      "id": "cube20_random10_6",
+      "line": 6,
+      "cubies": "05060403070200010101020202010201000b050306040201070a0809010101010100010100010101",
+      "proper_rotation_stabilizer_order": 1
+    },
+    {
+      "id": "cube20_random10_7",
+      "line": 7,
+      "cubies": "01000302040507060000020102010201020100030407060508090b0a010101000100010101010101",
+      "proper_rotation_stabilizer_order": 1
+    },
+    {
+      "id": "cube20_random10_8",
+      "line": 8,
+      "cubies": "070600040302010500000102020100000b06040008090a0207030105000101010000000100000000",
+      "proper_rotation_stabilizer_order": 1
+    },
+    {
+      "id": "cube20_random10_9",
+      "line": 9,
+      "cubies": "0702050406030100010201020102010202030704010a00060b050908000101010100010100000101",
+      "proper_rotation_stabilizer_order": 1
+    },
+    {
+      "id": "cube20_random10_10",
+      "line": 10,
+      "cubies": "06040201030005070002010202010001090406020b000a0503010807010101010101010101000100",
+      "proper_rotation_stabilizer_order": 1
+    }
+  ]
+}

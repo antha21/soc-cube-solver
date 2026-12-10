@@ -1,0 +1,113 @@
+{
+  "schema": "soc-chapter2-benchmark-v1",
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "chapter1_cases_sha256": "08d89885caf68bf4c5687d823718d6f3ca203682232b11fd337ef485c9408ac4",
+  "evaluation_cases_sha256": "3b2f46961311f25e2f2fac5a9493295f64f338ed5833f2099c96faade2a805b7",
+  "settings": {
+    "worker": false,
+    "weights": "/workspace/scratch/fc2f4efc077b/work/Chapter2_Machine_Learning/deepcube_soc_checkpoint.pt",
+    "cases": "/workspace/scratch/fc2f4efc077b/work/Chapter2_Machine_Learning/data/cases.json",
+    "output": "/tmp/chapter2_smoke.json",
+    "device": "cpu",
+    "beam_depth": 28,
+    "beam_width": 32,
+    "eval_chunk": 128,
+    "sims": 5000,
+    "beam_only": false,
+    "seconds": 2.0,
+    "max_evaluations": 10000,
+    "heldout_per_depth": 0,
+    "seed": 20261117,
+    "regimes": [
+      "fixed",
+      "time"
+    ],
+    "limit": 1
+  },
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "rows": [
+    {
+      "k": 4,
+      "sample": 0,
+      "scramble": "F' B' F2 L'",
+      "case_id": "chapter1_000",
+      "dataset": "chapter1",
+      "regime": "fixed",
+      "status": "solved",
+      "solution": [
+        "L",
+        "B",
+        "F'"
+      ],
+      "solution_length": 3,
+      "independent_replay": {
+        "stickers_solved": true,
+        "u_center": 0,
+        "passed": true
+      },
+      "initialization_wall_seconds": 2.323242629000106,
+      "search_wall_seconds": 0.04566381199992975,
+      "evaluated_states": 262,
+      "method": "beam",
+      "reason": "goal",
+      "optimality_certified": false,
+      "cap_overrun_seconds": null,
+      "peak_rss_bytes": 379809792,
+      "peak_cuda_allocated_bytes": null,
+      "peak_cuda_reserved_bytes": null,
+      "worker_wall_seconds": 2.36980798400009,
+      "torch_version": "2.15.0+cpu",
+      "device": "cpu",
+      "gpu_name": null,
+      "process_wall_seconds": 2.8167220919999636
+    },
+    {
+      "k": 4,
+      "sample": 0,
+      "scramble": "F' B' F2 L'",
+      "case_id": "chapter1_000",
+      "dataset": "chapter1",
+      "regime": "time",
+      "status": "solved",
+      "solution": [
+        "L",
+        "B",
+        "F'"
+      ],
+      "solution_length": 3,
+      "independent_replay": {
+        "stickers_solved": true,
+        "u_center": 0,
+        "passed": true
+      },
+      "initialization_wall_seconds": 1.6043197080000482,
+      "search_wall_seconds": 0.04827789399996618,
+      "evaluated_states": 262,
+      "method": "beam",
+      "reason": "goal",
+      "optimality_certified": false,
+      "cap_overrun_seconds": 0,
+      "peak_rss_bytes": 379801600,
+      "peak_cuda_allocated_bytes": null,
+      "peak_cuda_reserved_bytes": null,
+      "worker_wall_seconds": 1.6532070219998332,
+      "torch_version": "2.15.0+cpu",
+      "device": "cpu",
+      "gpu_name": null,
+      "process_wall_seconds": 1.9754847030001201
+    }
+  ],
+  "total_wall_seconds": 4.794473518000132,
+  "sum_trial_wall_seconds": 4.792206795000084,
+  "summary": {
+    "fixed": {
+      "trials": 1,
+      "solved": 1
+    },
+    "time": {
+      "trials": 1,
+      "solved": 1
+    }
+  }
+}

@@ -1,0 +1,1 @@
+PASS: 7616 distinct three-turn substitutions; exceptional windows {1: 8, 3: 8}; SOC HTM diameter <= 30 given ordinary HTM diameter 20.

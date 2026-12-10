@@ -1,0 +1,68 @@
+{
+  "manifest_files": 96,
+  "verified_rows": 39,
+  "primary": {
+    "expected": 35,
+    "observed": 35,
+    "errors": 0,
+    "solved": 35,
+    "certified": 23,
+    "mean_length": 13.428571428571429,
+    "mean_search_s": 30.17348798285072,
+    "total_process_s": 1247.010472399852,
+    "ida_visits": 9173116866,
+    "peak_rss_mib": 4765.65234375,
+    "peak_allocated_mib": 224.5205078125,
+    "peak_reserved_mib": 292.0
+  },
+  "diameter": {
+    "cube20_random10_8_0": {
+      "outcome": "interrupted",
+      "visits": 1317303477
+    },
+    "cube20_random10_8_1": {
+      "outcome": "interrupted",
+      "visits": 1321988885
+    },
+    "cube20_random10_8_2": {
+      "outcome": "interrupted",
+      "visits": 1312060902
+    },
+    "cube20_random10_8_3": {
+      "outcome": "interrupted",
+      "visits": 1316040041
+    },
+    "cube20_random10_9_0": {
+      "outcome": "interrupted",
+      "visits": 1291187900
+    },
+    "cube20_random10_9_1": {
+      "outcome": "interrupted",
+      "visits": 1331511882
+    },
+    "cube20_random10_9_2": {
+      "outcome": "interrupted",
+      "visits": 1326138860
+    },
+    "cube20_random10_9_3": {
+      "outcome": "interrupted",
+      "visits": 1325179910
+    },
+    "deep_26_37_0": {
+      "outcome": "found",
+      "visits": 686578043
+    },
+    "deep_26_37_1": {
+      "outcome": "found",
+      "visits": 1264678765
+    },
+    "deep_26_37_2": {
+      "outcome": "interrupted",
+      "visits": 1318634497
+    },
+    "deep_26_37_3": {
+      "outcome": "interrupted",
+      "visits": 1315706403
+    }
+  }
+}

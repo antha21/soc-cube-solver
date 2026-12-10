@@ -1,0 +1,48 @@
+{
+  "case_id": "superflip_exact",
+  "optimal_distance_soc": 20,
+  "chapter1_dual_ida_10m": {
+    "status": "timeout",
+    "bound_reached": 14,
+    "nodes": 10000000,
+    "elapsed_seconds": 4.22
+  },
+  "chapter2_adi_beam": {
+    "status": "solved",
+    "method": "beam",
+    "beam_width": 1024,
+    "beam_depth": 28,
+    "solution_length": 23,
+    "solution": [
+      "L2",
+      "F2",
+      "U2",
+      "L'",
+      "R",
+      "B2",
+      "R2",
+      "U2",
+      "L2",
+      "U",
+      "B",
+      "F",
+      "R'",
+      "F2",
+      "D2",
+      "F2",
+      "D2",
+      "F2",
+      "D2",
+      "L",
+      "U'",
+      "D'",
+      "B"
+    ],
+    "search_wall_seconds": 1.4643,
+    "independent_replay_involution": {
+      "stickers_solved": true,
+      "u_center": 0,
+      "passed": true
+    }
+  }
+}

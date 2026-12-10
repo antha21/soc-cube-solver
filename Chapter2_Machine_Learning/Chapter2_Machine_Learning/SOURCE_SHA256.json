@@ -1,0 +1,23 @@
+{
+  "CHANGES.patch": "d2fda7b95137ecb38f974e0d50bf8369d712c2c8e4e5fc6452290a78f8b6303b",
+  "README.md": "e7352f08ecede51379158af6c4089ffcded0b38528cbc3d366913bb355654935",
+  "VALIDATION.md": "b1f52d532bd965e1560c30555e7ba627525eac308b7734328e5d6afb38d4bd58",
+  "data/cases.json": "08d89885caf68bf4c5687d823718d6f3ca203682232b11fd337ef485c9408ac4",
+  "data/evaluation_cases_default.json": "004633f1ee623b29d9b39f51be163399ed03cad585bcc6a18c45415311ed5497",
+  "deepcube/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "deepcube/adi_train.py": "e646945e8c0b27e4df7ec9c88bb4e0bd49759f9f9112906bef1169a791b747d8",
+  "deepcube/benchmark.py": "33891b9063dc474387e26e30bf1c92c068d6117fb9bab72848495fde27003dd4",
+  "deepcube/geometry.py": "99bdf5e9e2dbe63bc25e8b7d1a42e2b8708aebacbcf7f8d584d9b29632280da8",
+  "deepcube/mcts_solver.py": "425003574e716d587bdb28366329dcdd17084b1b6d46532c308683b469c5a515",
+  "deepcube/model.py": "185b04da2870e4fb35b2ff954e1db23f0f3e995db2d89bca065d0b62c9eae5f0",
+  "deepcube/selftest.py": "1d5ccb5481a15aafed79a3961fb1324347b348377ec4f3824cc5f922b96cad9c",
+  "deepcube/soc_env.py": "b1bc0340da4094a82990c600b76fdca697f8d302dc2df166c2055696af834854",
+  "deepcube/solve.py": "d8a2aeead7afeb1255b8caa474bda9c49588a8552f071a181f46fa3add85f764",
+  "deepcube_soc_checkpoint.pt": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "requirements.txt": "2082cb38b5d168c6e79cbdd431540535ff0141053a094b699b09380cb7ef14fe",
+  "tests/test_updates.py": "5c3146f5a778b59f6c8a87d96ee05042f568da9ad67c18fdaf41bf26f7ce0bb8",
+  "validation/cpu_failure_smoke.json": "a4c9e112600c84d250cbb80f4caa0a764860a3531eaddc27d87844483ab4d459",
+  "validation/cpu_success_smoke.json": "b12caefebe127d7b885905802ef2fed657e953eafc9987d04557f70c7ad4c2e2",
+  "validation/selftest.log": "e521eb4e2f0725040279f6bd7da8301382dee728211a98d1a2f826da9253f220",
+  "validation/update_tests.log": "966c35390491e0f9651d8df64c742d2906e9918c7e46aab84912c5322383efe2"
+}

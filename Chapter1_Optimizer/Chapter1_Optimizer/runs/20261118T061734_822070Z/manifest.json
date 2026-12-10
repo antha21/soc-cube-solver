@@ -1,0 +1,101 @@
+{
+  "schema": "soc-chapter1-pdb-v2",
+  "env_version": 2,
+  "metric": "HTM",
+  "status": "verified",
+  "created_utc": "20261118T061734_822070Z",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "settings": {
+    "bin_dir": "build\\Release",
+    "samples": 5,
+    "depths": [
+      4,
+      8,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "seconds": 60.0,
+    "nodes": 500000000,
+    "max_depth": 24
+  },
+  "source_manifest_sha256": "4cbec4fe9bf9e64af0c65cd0e3daf8c4dd0c87547678f6c4fac8e00bcf5dd5aa",
+  "binaries": {
+    "soc_cube.exe": "96cd145da3c1e459102420580c2efa4e99233d46029121014302d0bbdbf4d13d",
+    "soc_pdb_generate.exe": "6fbe2477ce67c797ddd810e99a6f8a07060f0c88c08c7d7ed1ee2598598d2bd0"
+  },
+  "move_signature_sha256": "3ba0ec48629da238187f2ff03c54c20b72ce5e8282527d1c875637b58866ee5e",
+  "generator_process_wall_seconds": 10.294998800032772,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3070",
+    "total_global_bytes": 8589410304,
+    "compute_major": 8,
+    "compute_minor": 6
+  },
+  "tables": {
+    "corner_center": {
+      "bytes": 176359680,
+      "sha256": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "histogram": [
+        1,
+        18,
+        243,
+        3000,
+        33303,
+        319870,
+        2579011,
+        16487100,
+        77357574,
+        188874112,
+        66792408,
+        272720,
+        0,
+        0,
+        0,
+        0
+      ],
+      "zero_count": 1,
+      "sentinel_count": 0,
+      "states": 352719360,
+      "generation_wall_seconds": 8.7039576,
+      "bfs_wall_seconds": 1.8357131,
+      "cuda_event_bfs_seconds": 1.8356529541015625
+    },
+    "edge": {
+      "bytes": 21288960,
+      "sha256": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42",
+      "histogram": [
+        1,
+        18,
+        230,
+        2747,
+        30847,
+        308783,
+        2508618,
+        13189082,
+        23497569,
+        3039786,
+        239,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "zero_count": 1,
+      "sentinel_count": 0,
+      "states": 42577920,
+      "generation_wall_seconds": 1.3487298,
+      "bfs_wall_seconds": 0.5501572,
+      "cuda_event_bfs_seconds": 0.550109130859375
+    }
+  },
+  "single_move_checks": {
+    "moves": 18,
+    "corner_center_equals_one": true,
+    "edge_equals_one": true
+  }
+}

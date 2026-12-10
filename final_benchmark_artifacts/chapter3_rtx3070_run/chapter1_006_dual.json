@@ -1,0 +1,90 @@
+{
+  "mode": "dual",
+  "state": "030002050104060702010000000001020b040806020105030009070a00000000000000000000000000",
+  "solution": [
+    "B2",
+    "R'",
+    "L'",
+    "F2",
+    "L",
+    "D'"
+  ],
+  "upper": 6,
+  "lower": 6,
+  "optimal": true,
+  "proof": {
+    "root_probes": [
+      [
+        5,
+        5,
+        5,
+        6
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": null,
+    "tt_slots": 0,
+    "orders_hex": "",
+    "native_sha256": "27a7b2ea32da0c5f717a6f383426074e3faa3cf149db67220c3a3397f55f1377",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [
+      {
+        "bound": 6,
+        "outcome": "found",
+        "seconds": 5.959998816251755e-05,
+        "nodes": 87,
+        "pdb_cut": 78,
+        "tt_cut": 0,
+        "canonical_cut": 15,
+        "expanded": 8,
+        "leaf": 0,
+        "trace": 3581944382936338919,
+        "solution": [
+          "B2",
+          "R'",
+          "L'",
+          "F2",
+          "L",
+          "D'"
+        ],
+        "credited": true
+      }
+    ],
+    "lower": 6,
+    "upper": 6,
+    "solution": [
+      "B2",
+      "R'",
+      "L'",
+      "F2",
+      "L",
+      "D'"
+    ],
+    "optimal": true
+  },
+  "search_seconds": 0.014213999966159463,
+  "wall_cap_seconds": 60.0,
+  "cap_overrun_seconds": 0.0,
+  "first_verified_seconds": 0.010123299900442362,
+  "initialization_seconds": 0.35561160009820014,
+  "worker_seconds": 0.369889400084503,
+  "neural_search_seconds": null,
+  "ordering_seconds": 0.0,
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "peak_rss_bytes": 240451584,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "network_evaluations": 0,
+  "hardware": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_version": null,
+  "checkpoint_sha256": null,
+  "id": "chapter1_006",
+  "k": 8,
+  "process_seconds": 0.6134922999190167
+}

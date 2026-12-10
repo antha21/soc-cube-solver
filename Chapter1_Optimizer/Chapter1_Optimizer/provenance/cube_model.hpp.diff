@@ -1,0 +1,66 @@
+--- Optimizer/include/cube_model.hpp
++++ native/include/cube_model.hpp
+@@ -32,17 +32,8 @@
+ //   - Edge flip in {0,1}: unaffected by every move except quarter turns
+ //     of F/B, which flip (add 1 mod 2) to all 4 edges in that cycle.
+ //
+-// The *chirality* of each face (which of the two quarter turns we call
+-// "CW" vs "CCW") is fixed by the tables below via first-principles
+-// geometric reasoning, but was not independently cross-checked against
+-// a physical cube or a reference implementation. This does not affect
+-// correctness of the solver: the 18 generators still form a group
+-// isomorphic to the real cube's move group (same cycle structure, same
+-// orientation-affecting subset, same invariants), which is all that PDB
+-// admissibility and IDA* optimality depend on. If bit-for-bit move
+-// compatibility with an external tool is required, swap the base tables
+-// below for that tool's convention -- nothing else in the codebase
+-// depends on the specific choice.
++// Hybrid revision: R twists and B cycles/twists match Python ENV_VERSION=2.
++// Legacy PDBs MUST NOT be used with these tables.
+ #pragma once
+ 
+ #include "common.hpp"
+@@ -93,7 +84,7 @@
+     return m;
+ }
+ 
+-inline CornerMove composeCorner(const CornerMove& second, const CornerMove& first) {
++HD CornerMove composeCorner(const CornerMove& second, const CornerMove& first) {
+     // Apply `first`, then `second` (i.e. second-of-first).
+     CornerMove r{};
+     for (int slot = 0; slot < 8; ++slot) {
+@@ -104,7 +95,7 @@
+     }
+     return r;
+ }
+-inline EdgeMove composeEdge(const EdgeMove& second, const EdgeMove& first) {
++HD EdgeMove composeEdge(const EdgeMove& second, const EdgeMove& first) {
+     EdgeMove r{};
+     for (int slot = 0; slot < 12; ++slot) {
+         uint8_t mid = second.perm[slot];
+@@ -182,13 +173,13 @@
+         const uint8_t cD[4] = { DFR, DLF, DBL, DRB };
+         const uint8_t tD[4] = { 0, 0, 0, 0 };
+         const uint8_t cR[4] = { URF, DFR, DRB, UBR };
+-        const uint8_t tR[4] = { 2, 1, 2, 1 };
++        const uint8_t tR[4] = { 1, 2, 1, 2 };
+         const uint8_t cL[4] = { UFL, ULB, DBL, DLF };
+         const uint8_t tL[4] = { 2, 1, 2, 1 };
+         const uint8_t cF[4] = { URF, UFL, DLF, DFR };
+         const uint8_t tF[4] = { 2, 1, 2, 1 };
+-        const uint8_t cB[4] = { UBR, ULB, DBL, DRB };
+-        const uint8_t tB[4] = { 2, 1, 2, 1 };
++        const uint8_t cB[4] = { UBR, DRB, DBL, ULB };
++        const uint8_t tB[4] = { 1, 2, 1, 2 };
+ 
+         // Edge 4-cycles; flip pattern is all-1 for F/B, all-0 elsewhere.
+         const uint8_t eU[4] = { UR, UB, UL, UF };
+@@ -196,7 +187,7 @@
+         const uint8_t eR[4] = { UR, FR, DR, BR };
+         const uint8_t eL[4] = { UL, BL, DL, FL };
+         const uint8_t eF[4] = { UF, FL, DF, FR };
+-        const uint8_t eB[4] = { UB, BL, DB, BR };
++        const uint8_t eB[4] = { UB, BR, DB, BL };
+         const uint8_t f0[4] = { 0, 0, 0, 0 };
+         const uint8_t f1[4] = { 1, 1, 1, 1 };
+ 

@@ -1,0 +1,5 @@
+PASS: independent radius-3 BFS 3502 states, all replayed; 144 randomized order/TT certificates; interrupted and falsified proofs; four Superflip lifts.
+0 1
+1 18
+2 243
+PASS: exact B2 membership across all 3,502 states of B3; native branch replay, timeout, tamper, yaw and beam joins.

@@ -1,0 +1,2 @@
+{"event": "verified_incumbent", "process_elapsed": 4.7495382000051904, "source": "exact_prepass", "solution": ["R2", "B", "U", "L", "B2", "L", "U2", "D'", "R", "F2", "L'", "F"]}
+{"event": "prepass", "process_elapsed": 4.756778900016798, "lower": 12, "upper": 12}

@@ -1,0 +1,41 @@
+﻿Sat Nov 21 18:23:22 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 621.01                 KMD Version: 621.01        CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3070      WDDM  |   00000000:02:00.0  On |                  N/A |
+| 35%   30C    P8             18W /  220W |    1390MiB /   8192MiB |      6%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            1944    C+G   ...t\Edge\Application\msedge.exe      N/A      |
+|    0   N/A  N/A            7596    C+G   ...cw5n1h2txyewy\WidgetBoard.exe      N/A      |
+|    0   N/A  N/A           10000    C+G   ....0.4341.60\msedgewebview2.exe      N/A      |
+|    0   N/A  N/A           10392    C+G   ...5n1h2txyewy\TextInputHost.exe      N/A      |
+|    0   N/A  N/A           11404    C+G   ...xyewy\ShellExperienceHost.exe      N/A      |
+|    0   N/A  N/A           13348    C+G   ...b6jyjzte8ga\PSExpressCore.exe      N/A      |
+|    0   N/A  N/A           18152    C+G   ...\Creative Cloud UI Helper.exe      N/A      |
+|    0   N/A  N/A           19616    C+G   ...y\StartMenuExperienceHost.exe      N/A      |
+|    0   N/A  N/A           19816    C+G   ...8bbwe\PhoneExperienceHost.exe      N/A      |
+|    0   N/A  N/A           25628    C+G   ..._cw5n1h2txyewy\SearchHost.exe      N/A      |
+|    0   N/A  N/A           30432    C+G   ...t\Edge\Application\msedge.exe      N/A      |
+|    0   N/A  N/A           35700    C+G   ...ocal\Programs\Opera\opera.exe      N/A      |
+|    0   N/A  N/A           36868    C+G   ....0.4341.60\msedgewebview2.exe      N/A      |
+|    0   N/A  N/A           39656    C+G   C:\Windows\explorer.exe               N/A      |
+|    0   N/A  N/A           42812    C+G   ...indows\System32\ShellHost.exe      N/A      |
+|    0   N/A  N/A           45480    C+G   ...4__8wekyb3d8bbwe\ms-teams.exe      N/A      |
+|    0   N/A  N/A           46184    C+G   ...ntrolPanel\SystemSettings.exe      N/A      |
+|    0   N/A  N/A           46528    C+G   ...em32\ApplicationFrameHost.exe      N/A      |
+|    0   N/A  N/A           46964    C+G   ...2txyewy\CrossDeviceResume.exe      N/A      |
+|    0   N/A  N/A           47604    C+G   ...ocal\Programs\Opera\opera.exe      N/A      |
+|    0   N/A  N/A           47828    C+G   ...4__8wekyb3d8bbwe\ms-teams.exe      N/A      |
+|    0   N/A  N/A           48120    C+G   ...4__8wekyb3d8bbwe\Video.UI.exe      N/A      |
++-----------------------------------------------------------------------------------------+

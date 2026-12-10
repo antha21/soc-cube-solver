@@ -1,0 +1,2 @@
+{"event": "verified_incumbent", "process_elapsed": 4.788276699982816, "source": "exact_root_ball", "solution": ["U'", "F'", "U2", "F2"]}
+{"event": "prepass", "process_elapsed": 4.797799699997995, "lower": 4, "upper": 4}

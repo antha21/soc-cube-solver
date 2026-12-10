@@ -1,0 +1,350 @@
+{
+  "mode": "hybrid_v3",
+  "state": "030406000205010701010102020201020009080a0b0607020401030501000101010100010001010001",
+  "proof": {
+    "root_probes": [
+      [
+        6,
+        6,
+        6,
+        8
+      ],
+      [
+        6,
+        6,
+        6,
+        8
+      ],
+      [
+        6,
+        6,
+        6,
+        8
+      ],
+      [
+        6,
+        6,
+        6,
+        8
+      ]
+    ],
+    "root_in_time": true,
+    "initial_incumbent": [
+      "R2",
+      "U'",
+      "R",
+      "B",
+      "F'",
+      "D",
+      "L'",
+      "R2"
+    ],
+    "tt_slots": 0,
+    "orders_hex": "",
+    "native_sha256": "2a7a4787dcd4a3943d1aa40e61e83546f41bd9884f8a4722b02b0937bd8449c0",
+    "pdb_sha256": {
+      "corner_center": "7ef556b457ccaa24f3afb618c2a5bee2aa32c90ee93d4365d5402e38c0aaeec6",
+      "edge": "a17c2e113cdc363eb69578969ffa8424ca58cc3361dce18dd37945d279d15d42"
+    },
+    "contours": [],
+    "perimeter": {
+      "format": "SOC-V3-prefix2",
+      "radius": 7,
+      "sha256": "ae27a04ec136c75573d863dc8910649994da58623b7252a009cfc50163687dbf",
+      "threads": 8,
+      "boundary_sha256": "ea10ed90a96d7282b20b0a28a57d80535b9bc4ba54caaf819fbd5bbc4d13f5e4",
+      "tt_mib": 512
+    },
+    "lower": 8,
+    "upper": 8,
+    "solution": [
+      "R2",
+      "U'",
+      "R",
+      "B",
+      "F'",
+      "D",
+      "L'",
+      "R2"
+    ],
+    "optimal": true
+  },
+  "device": "cpu",
+  "hardware": "x86_64",
+  "backend": "numpy-fp32",
+  "search_seconds": 8.066382996000357,
+  "process_origin_seconds": 5384.908694759,
+  "initialization_seconds": 5.434346178999476,
+  "wall_cap_seconds": 60.0,
+  "search_deadline_seconds": 58.5,
+  "first_verified_seconds": 10.576936513999499,
+  "stage1_seconds": 8.063944945000003,
+  "incumbents": [
+    [
+      "two_phase",
+      8
+    ]
+  ],
+  "bidirectional": {
+    "beam_width": 2048,
+    "max_depth": 24,
+    "plies": [
+      [
+        0,
+        0,
+        1,
+        18
+      ],
+      [
+        0,
+        1,
+        1,
+        18
+      ],
+      [
+        0,
+        0,
+        2,
+        243
+      ],
+      [
+        0,
+        1,
+        2,
+        243
+      ],
+      [
+        0,
+        0,
+        3,
+        2048
+      ],
+      [
+        0,
+        1,
+        3,
+        2048
+      ],
+      [
+        1,
+        0,
+        1,
+        18
+      ],
+      [
+        1,
+        1,
+        1,
+        18
+      ],
+      [
+        1,
+        0,
+        2,
+        243
+      ],
+      [
+        1,
+        1,
+        2,
+        243
+      ],
+      [
+        1,
+        0,
+        3,
+        2048
+      ],
+      [
+        1,
+        1,
+        3,
+        2048
+      ],
+      [
+        2,
+        0,
+        1,
+        18
+      ],
+      [
+        2,
+        1,
+        1,
+        18
+      ],
+      [
+        2,
+        0,
+        2,
+        243
+      ],
+      [
+        2,
+        1,
+        2,
+        243
+      ],
+      [
+        2,
+        0,
+        3,
+        2048
+      ],
+      [
+        2,
+        1,
+        3,
+        2048
+      ],
+      [
+        3,
+        0,
+        1,
+        18
+      ],
+      [
+        3,
+        1,
+        1,
+        18
+      ],
+      [
+        3,
+        0,
+        2,
+        243
+      ],
+      [
+        3,
+        1,
+        2,
+        243
+      ],
+      [
+        3,
+        0,
+        3,
+        2048
+      ],
+      [
+        3,
+        1,
+        3,
+        2048
+      ]
+    ],
+    "orbit_collisions": 0,
+    "yaw_roots": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ball_probes": 9236,
+    "ball_hits": 76,
+    "ball_plies": [
+      [
+        0,
+        1,
+        18,
+        1
+      ],
+      [
+        0,
+        2,
+        243,
+        3
+      ],
+      [
+        0,
+        3,
+        2048,
+        15
+      ],
+      [
+        1,
+        1,
+        18,
+        1
+      ],
+      [
+        1,
+        2,
+        243,
+        3
+      ],
+      [
+        1,
+        3,
+        2048,
+        15
+      ],
+      [
+        2,
+        1,
+        18,
+        1
+      ],
+      [
+        2,
+        2,
+        243,
+        3
+      ],
+      [
+        2,
+        3,
+        2048,
+        15
+      ],
+      [
+        3,
+        1,
+        18,
+        1
+      ],
+      [
+        3,
+        2,
+        243,
+        3
+      ],
+      [
+        3,
+        3,
+        2048,
+        15
+      ]
+    ],
+    "retained_orbits": [
+      2661,
+      891
+    ]
+  },
+  "phase_visits": 149570048,
+  "network_evaluations": 6960,
+  "peak_rss_bytes": 3615588352,
+  "peak_cuda_allocated_bytes": 0,
+  "peak_cuda_reserved_bytes": 0,
+  "torch_version": null,
+  "checkpoint_sha256": "dc17dc1f98f512aeee97e735bd7db6c5ba663af16d3d1e68d0f55d0aecf571f0",
+  "verified_stickers": true,
+  "verified_cubies": true,
+  "lower": 8,
+  "upper": 8,
+  "solution": [
+    "R2",
+    "U'",
+    "R",
+    "B",
+    "F'",
+    "D",
+    "L'",
+    "R2"
+  ],
+  "optimal": true,
+  "id": "chapter1_008",
+  "k": 8,
+  "process_seconds": 13.594371397999566
+}

@@ -1,0 +1,13 @@
+{"event": "prepass", "process_elapsed": 4.7671489999920595, "lower": 0, "upper": null}
+{"event": "verified_incumbent", "process_elapsed": 7.658914799976628, "source": "beam1024", "solution": ["L2", "B2", "F2", "D", "U", "B'", "R", "L'", "D2", "B2", "D'", "F'", "B'", "R'", "F2", "R'", "F2", "R'", "D2", "L", "R'", "D2", "L'", "D2", "F2", "U2", "D2"]}
+{"event": "verified_incumbent", "process_elapsed": 8.775498199975118, "source": "two_phase", "solution": ["R", "L'", "F'", "U2", "L2", "F", "D'", "U'", "L'", "B'", "F", "L2", "U2", "B2", "R2", "U", "B2", "D'", "R2", "U'", "B2"]}
+{"event": "contour", "process_elapsed": 13.730223299993668, "orientation": "forward", "bound": 7, "outcome": "exhausted", "credited": true, "lower": 8}
+{"event": "contour", "process_elapsed": 13.737559399974998, "orientation": "forward", "bound": 8, "outcome": "exhausted", "credited": true, "lower": 9}
+{"event": "contour", "process_elapsed": 13.743189399974653, "orientation": "forward", "bound": 9, "outcome": "exhausted", "credited": true, "lower": 10}
+{"event": "contour", "process_elapsed": 13.748316899989732, "orientation": "forward", "bound": 10, "outcome": "exhausted", "credited": true, "lower": 11}
+{"event": "contour", "process_elapsed": 13.754542099981336, "orientation": "forward", "bound": 11, "outcome": "exhausted", "credited": true, "lower": 12}
+{"event": "contour", "process_elapsed": 13.767963199992664, "orientation": "forward", "bound": 12, "outcome": "exhausted", "credited": true, "lower": 13}
+{"event": "contour", "process_elapsed": 13.871277899976121, "orientation": "forward", "bound": 13, "outcome": "exhausted", "credited": true, "lower": 14}
+{"event": "contour", "process_elapsed": 15.151722199982032, "orientation": "forward", "bound": 14, "outcome": "exhausted", "credited": true, "lower": 15}
+{"event": "contour", "process_elapsed": 31.957792399975006, "orientation": "forward", "bound": 15, "outcome": "exhausted", "credited": true, "lower": 16}
+{"event": "contour", "process_elapsed": 58.501032999978634, "orientation": "forward", "bound": 16, "outcome": "interrupted", "credited": false, "lower": 16}
