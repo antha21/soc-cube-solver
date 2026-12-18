@@ -1,4 +1,4 @@
-# Chapter II — targeted ADI/search update
+# Chapter II: Targeted ADI/search update
 
 This standalone package derives from `Machine Learning Model.zip`. The original model architecture, env-v2 transitions, and 50,000-iteration weights are preserved. No retraining was performed for this deliverable.
 
