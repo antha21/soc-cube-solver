@@ -50,10 +50,6 @@ Evaluated on 35 matched states (5 scrambles at each generating depth $`K \in \{4
 | **Ch. III Hybrid V4 (final)** | **35/35 (100%)** | **23/35 (65.7%)** | **13.43** | **20.946** | **912.30** | **14,037.88** |
 | V4 width-8,192 control | 35/35 (100%) | 24/35 (68.6%) | 13.23 | 19.312 | 853.10 | 13,256.47 |
 
-<sup>a</sup> Dual IDA\* mean turns reflect its 20 solved states; mean search time covers all 35 attempts.
-
-* **Blind Superflip lifts ($`k = 0, 1, 2, 3`$):** Exact distance is `20` for all four lifts. V4 proved `[16, 21]` on all four lifts (53.71 s mean search); disabling $`F_8`$ dropped the certified lower bound to `[15, 21]` (53.75 s).
-
 ---
 
 ## Setup & Pinned Artifacts
