@@ -1,7 +1,5 @@
-# soc-cube-solver
+# A Single-Oriented-Center Rubik's Cube: Exact Distance and Hybrid Neural–Symbolic Search
 Exact and neural-guided solvers for the Single-Oriented-Center ($H = G \times \mathbb{Z}_4$) 3x3x3 Rubik's Cube: C++/CUDA Dual IDA*, PyTorch Autodidactic Iteration, and Anytime Hybrid V4 Search.
-
-Accompanying research manuscript: **[The Single-Oriented-Center Rubik's Cube: A Hybrid Neural–Symbolic Search]**
 
 ---
 
