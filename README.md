@@ -20,7 +20,7 @@ This repository organizes the exact group-theoretic census, the three solver fam
 | Path | Description | Documentation |
 | :--- | :--- | :--- |
 | `Chapter1_Optimizer/` | CUDA pattern database generators (corners+arrow, six edges) and C++17 Dual IDA\* exact solver | [Chapter1_Optimizer/README.md](Chapter1_Optimizer/README.md) |
-| `Chapter2_Machine_Learning/` | PyTorch `DeepCubeSOCNet` trained with Autodidactic Iteration (ADI) and batched GPU beam search | [Chapter2_Machine_Learning/README.md](Chapter2_Machine_Learning/README.md) |
+| `Chapter2_Machine_Learning/` | PyTorch `DeepCubeSOCNet` trained with Autodidactic Iteration (ADI) and batched GPU beam search | [Chapter2_Machine_Learning/README.md](Chapter2_Machine_Learning/Chapter2_Machine_Learning/README.md) |
 | `Chapter3_Hybrid/` | Three-stage V4 anytime neural–symbolic solver (CPU pre-pass, wide FP16 beam + $`B^H_7`$ join, OpenMP prover with $`F_8`$ and Zobrist TT) | [Chapter3_Hybrid/README.md](Chapter3_Hybrid/Chapter3_Hybrid/soc-hybrid/README.md) |
 | `docs/` | Research notes and full paper | - |
 | `final_benchmark_artifacts/` | Saved evaluation outputs and benchmark logs | - |
