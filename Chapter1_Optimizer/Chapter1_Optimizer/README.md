@@ -1,4 +1,4 @@
-# Chapter I — Combinatorial Optimizer, env-v2 freeze candidate
+# Model I: Combinatorial Optimizer, env-v2 freeze candidate
 
 This is the standalone Chapter I source archive derived from `Optimizer.zip`. It contains no neural model, PyTorch, hybrid search, HTML, or legacy PDB binaries. The original indexing/ranking is retained; corrected env-v2 transitions and CUDA host/device annotations are recorded in `provenance/*.diff`. The original archive and source SHA-256 values are in `provenance/origin.json`. This is a code freeze candidate pending your RTX 3070 generation logs, not a claim of newly verified GPU performance. The LaTeX is unchanged.
 
