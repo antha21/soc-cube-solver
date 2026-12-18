@@ -30,11 +30,10 @@ This repository organizes the exact group-theoretic census, the three solver fam
 
 ## Exact Metric Results (HTM)
 
-* **Fiber birth radii:** $`(r_1, r_2, r_3, r_4) = (0, 5, 8, 8)`$
-* **Pure-center kernel norms:** $`(c_0, c_1, c_2, c_3) = (0, 14, 10, 14)`$ (maximum marking penalty: **14 moves**, attained at $`e_G`$)
-* **Diameter bounds:** $`20 \le \operatorname{diam}(H) \le 28`$
-* **All four Superflip lifts:** $`\ell_H(g_{\mathrm{SF}}, k) = 20`$ for $`k \in \{0, 1, 2, 3\}`$
-
+- **Fiber birth radii:** $(r_1, r_2, r_3, r_4) = (0, 5, 8, 8)$
+- **Pure-center kernel norms:** $(c_0, c_1, c_2, c_3) = (0, 14, 10, 14)$ (maximum marking penalty: **14 moves**, attained at $e_G$)
+- **Diameter bounds:** $20 \le \mathrm{diam}(H) \le 28$
+- **All four Superflip lifts:** $\ell_H(g_{\mathrm{SF}}, k) = 20$ for $k \in \{0, 1, 2, 3\}$
 ---
 
 ## Solver Benchmark Summary (35 Matched States)
