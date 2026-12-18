@@ -1,22 +1,18 @@
-# Chapter III HybridV4
+# Model III: HybridV4
 
 Use the [Windows V4 guide](soc_hybrid/anytime/V4_WINDOWS.md) for the 39-state RTX 3070 benchmark. The [research report](soc_hybrid/anytime/Chapter3_Report_Final.pdf) contains the audited Windows V3 results, fiber and Superflip proofs, and the V4 comparison protocol.
 
 ## Earlier versions
 
-# SOC Chapter III release v2
+# SOC Model III release v2
 
 The Windows launcher, solver, and test entry points are in [soc_hybrid/anytime/V2_WINDOWS.md](soc_hybrid/anytime/V2_WINDOWS.md). The single Chapter3_Hybrid.zip includes the frozen checkpoint and both pattern databases. Build the 2 GiB reverse ball locally using the launcher.
 
 The [research note](soc_hybrid/anytime/validation/Research_Note.pdf) gives a constructive upper bound of 30 face turns for the single-oriented-center cube. Run the independent [sticker checker](soc_hybrid/anytime/verify_diameter30.py) from any directory with Python 3. The uploaded RTX 3070 benchmark and the new CPU reference results are preserved under [runs](soc_hybrid/anytime/runs). The matched v2 CUDA experiment is ready for workstation replication.
 
-## Earlier Chapter III release
+## Earlier Model III release
 
-# Chapter III — Anytime optimal hybrid search
-
-Start with [the Chapter III report](soc_hybrid/anytime/Chapter3_Report.pdf) and [the workstation instructions](soc_hybrid/anytime/README.md). The frozen weights and PDBs are included. Use the provided state-only entry point for the new experiments. The original engine is described below.
-
-# SOC Cube — Hierarchical Hybrid Solver
+# SOC Cube: Hierarchical Hybrid Solver
 
 **Revision 3 / package 0.2.0:** Start with [docs/NEXT_STEPS_WINDOWS.md](docs/NEXT_STEPS_WINDOWS.md) for your CUDA generation and matched benchmark commands. [docs/REVISION_3.md](docs/REVISION_3.md) explains the actual uploaded results, memory changes and current validation.
 
